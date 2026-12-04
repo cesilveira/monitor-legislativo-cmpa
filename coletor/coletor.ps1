@@ -160,8 +160,9 @@ function NormalizarMesmoTamanho([string]$s) {
     if ([int]$c -lt 128) { $ch[$i] = [char]::ToUpperInvariant($c); continue }
     $n = $MapaNorm[$c]
     if ($null -eq $n) {
-      $f = ([string]$c).Normalize([Text.NormalizationForm]::FormD)[0]
-      $n = if ('ºª°'.Contains($c)) { ' ' } elseif ([char]::IsWhiteSpace($c)) { ' ' } else { [char]::ToUpperInvariant($f) }
+      $f = $c
+      if (-not [char]::IsSurrogate($c)) { try { $f = ([string]$c).Normalize([Text.NormalizationForm]::FormD)[0] } catch { } }
+      $n = if ([char]::IsSurrogate($c)) { ' ' } elseif ('ºª°'.Contains($c)) { ' ' } elseif ([char]::IsWhiteSpace($c)) { ' ' } else { [char]::ToUpperInvariant($f) }
       $MapaNorm[$c] = $n
     }
     $ch[$i] = $n
