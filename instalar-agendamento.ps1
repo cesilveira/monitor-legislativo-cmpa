@@ -8,11 +8,11 @@ if ($Remover) {
   Write-Host "Tarefa '$nome' removida."
   return
 }
-$script = Join-Path $PSScriptRoot 'coletor\coletor.ps1'
+$script = Join-Path $PSScriptRoot 'coletar-e-publicar.ps1'
 $acao = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$script`"" -WorkingDirectory $PSScriptRoot
 $gatilho = New-ScheduledTaskTrigger -Daily -At $Hora
 # StartWhenAvailable: se o computador estiver desligado no horário, roda assim que for ligado.
 $config = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RunOnlyIfNetworkAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2)
-Register-ScheduledTask -TaskName $nome -Action $acao -Trigger $gatilho -Settings $config -Description 'Coleta diária dos processos em tramitação na Câmara Municipal de Porto Alegre (Monitor Legislativo).' -Force | Out-Null
+Register-ScheduledTask -TaskName $nome -Action $acao -Trigger $gatilho -Settings $config -Description 'Coleta diária dos processos da Câmara Municipal de Porto Alegre e envio ao painel online (Monitor Legislativo).' -Force | Out-Null
 $t = Get-ScheduledTask -TaskName $nome
 Write-Host "Tarefa '$nome' agendada para todos os dias às $Hora. Estado: $($t.State)"

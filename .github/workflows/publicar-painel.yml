@@ -1,0 +1,47 @@
+name: Publicação do painel
+
+# O site da Câmara não aceita conexões dos servidores do GitHub. Por isso a coleta roda no
+# computador (coletar-e-publicar.ps1, agendado diariamente), que envia a pasta dados/ para cá.
+# Este fluxo apenas monta o painel a partir desses dados e o publica no GitHub Pages.
+
+on:
+  push:
+    branches: [main]
+    paths: ['dados/**', 'painel/**', 'config/**', 'coletor/**', '.github/workflows/**']
+  workflow_dispatch:       # permite republicar manualmente (aba Actions > Run workflow)
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  montar:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Montar os dados do painel (sem acessar a Câmara)
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File coletor/coletor.ps1 -SoReclassificar
+
+      - name: Preparar publicação
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: painel
+
+  publicar:
+    needs: montar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

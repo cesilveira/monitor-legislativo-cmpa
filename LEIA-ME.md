@@ -8,30 +8,28 @@ de interesse da **Procuradoria-Geral do Município (PGM)**.
 
 **Painel:** <https://cesilveira.github.io/monitor-legislativo-cmpa/>
 
-O sistema está hospedado no GitHub (repositório `cesilveira/monitor-legislativo-cmpa`).
-Todos os dias às **07:00 (Brasília)** o GitHub Actions executa o coletor, guarda o estado
-atualizado no repositório (pasta `dados/`) e republica o painel no GitHub Pages.
-Não depende do computador ligado.
+O painel fica hospedado no GitHub Pages (repositório `cesilveira/monitor-legislativo-cmpa`)
+e pode ser aberto de qualquer lugar (computador ou celular).
+
+**Como a atualização funciona:** o site da Câmara recusa conexões vindas dos servidores do
+GitHub (testado em 04/12/2026). Por isso a **coleta roda neste computador**: todos os dias às
+**07:00** a tarefa do Windows "Monitor Legislativo CMPA" executa `coletar-e-publicar.ps1`, que
+coleta os dados, extrai os textos e envia a pasta `dados/` ao GitHub; o GitHub então monta e
+republica o painel em ~3 minutos. Se o computador estiver desligado às 07:00, a coleta roda
+assim que ele for ligado (o painel online continua acessível, só não atualiza nesse intervalo).
 
 | O que fazer | Como |
 |---|---|
-| Ver o painel | Abrir o endereço acima (computador ou celular) |
-| Atualizar agora | No GitHub: aba **Actions** → "Coleta diária e publicação do painel" → **Run workflow** (leva ~10–20 min) |
-| Ver se a coleta deu certo | Aba **Actions**: cada execução mostra ✓ ou ✗ e o registro completo |
+| Ver o painel | Abrir o endereço acima |
+| Atualizar agora | Duplo clique em **`Atualizar-agora.bat`** (coleta + envio; ~10 min) |
+| Ver se a publicação deu certo | Aba **Actions** do repositório (✓ ou ✗) e `dados\logs\publicacao-AAAA-MM-DD.log` |
 | Exportar | Botões **Excel** e **Word** no painel: exportam exatamente a lista filtrada na tela |
-| Mudar o horário | Editar o `cron` em `.github/workflows/coleta-diaria.yml` (horário em UTC = Brasília + 3h) |
+| Mudar o horário | `powershell -ExecutionPolicy Bypass -File instalar-agendamento.ps1 -Hora 06:30` |
+| Remover o agendamento | `powershell -ExecutionPolicy Bypass -File instalar-agendamento.ps1 -Remover` |
 
 A lista de projetos "Acompanhando" fica guardada no navegador de cada pessoa
 (use "Salvar lista"/"Carregar lista" para levá-la a outro navegador).
-
-## Uso local (opcional)
-
-Também funciona no computador, sem instalar nada (só PowerShell e navegador):
-`Abrir-painel.bat` abre o painel local e `Atualizar-agora.bat` faz uma coleta.
-Com o GitHub ativo, **não use o agendamento local** (geraria coletas duplicadas e conflito
-com o estado do repositório). Para removê-lo:
-`powershell -ExecutionPolicy Bypass -File instalar-agendamento.ps1 -Remover`.
-Antes de coletar localmente, faça `git pull` para trazer o estado mais recente.
+`Abrir-painel.bat` abre a cópia local do painel (funciona sem internet).
 
 ## O painel
 
