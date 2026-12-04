@@ -12,10 +12,10 @@ O painel fica hospedado no GitHub Pages (repositório `cesilveira/monitor-legisl
 e pode ser aberto de qualquer lugar (computador ou celular).
 
 **Como a atualização funciona:** o site da Câmara recusa conexões vindas dos servidores do
-GitHub (testado em 04/12/2026). Por isso a **coleta roda neste computador**: todos os dias às
-**07:00** a tarefa do Windows "Monitor Legislativo CMPA" executa `coletar-e-publicar.ps1`, que
+GitHub (testado em 04/12/2026). Por isso a **coleta roda neste computador**: de segunda a sexta, às
+**09:00** a tarefa do Windows "Monitor Legislativo CMPA" executa `coletar-e-publicar.ps1`, que
 coleta os dados, extrai os textos e envia a pasta `dados/` ao GitHub; o GitHub então monta e
-republica o painel em ~3 minutos. Se o computador estiver desligado às 07:00, a coleta roda
+republica o painel em ~3 minutos. Se o computador estiver desligado às 09:00, a coleta roda
 assim que ele for ligado (o painel online continua acessível, só não atualiza nesse intervalo).
 
 | O que fazer | Como |
@@ -24,7 +24,7 @@ assim que ele for ligado (o painel online continua acessível, só não atualiza
 | Atualizar agora | Duplo clique em **`Atualizar-agora.bat`** (coleta + envio; ~10 min) |
 | Ver se a publicação deu certo | Aba **Actions** do repositório (✓ ou ✗) e `dados\logs\publicacao-AAAA-MM-DD.log` |
 | Exportar | Botões **Excel** e **Word** no painel: exportam exatamente a lista filtrada na tela |
-| Mudar o horário | `powershell -ExecutionPolicy Bypass -File instalar-agendamento.ps1 -Hora 06:30` |
+| Mudar o horário | `powershell -ExecutionPolicy Bypass -File instalar-agendamento.ps1 -Hora 08:30` |
 | Remover o agendamento | `powershell -ExecutionPolicy Bypass -File instalar-agendamento.ps1 -Remover` |
 
 A lista de projetos "Acompanhando" fica guardada no navegador de cada pessoa
