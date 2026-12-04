@@ -1,0 +1,174 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+Apresento, para apreciação desta Casa Legislativa, o Projeto de Lei que tem por objetivo a proteção integral
+de crianças e adolescentes tanto no ambiente físico quanto no digital, com foco especial na esfera educacional e nos
+serviços públicos municipais.
+A ação surge da necessidade premente de fortalecer e modernizar os procedimentos de prevenção,
+identificação e resposta a casos de violência, abuso e exploração sexual contra crianças e adolescentes. Isso foi
+evidenciado por incidentes graves de grande repercussão nacional, como o “caso Felca”, no qual um servidor público e
+educador foi condenado por crimes de abuso sexual contra menores. Esse incidente destacou deficiências na
+identificação precoce de comportamentos criminosos e lacunas na implementação de protocolos de segurança, tanto
+no atendimento presencial quanto no uso de tecnologias.
+Apesar de o episódio ter acontecido fora do contexto municipal, seus desdobramentos evidenciam os
+desafios enfrentados em Porto Alegre. Os relatórios mais recentes do Conselho Tutelar e da Delegacia de Proteção à
+Criança e ao Adolescente (DPCA) apontam um crescimento no número de denúncias de abuso, aliciamento e
+exploração sexual, incluindo casos que ocorrem por meio de plataformas virtuais. O ambiente digital, que está se
+tornando cada vez mais presente na vida escolar e social das crianças, tornou-se um vetor crescente para a ocorrência
+desses delitos, o que exige que o Município implemente medidas preventivas e protetivas mais eficazes e integradas.
+No contexto da rede municipal de ensino, nota-se a ampla utilização de recursos digitais e plataformas
+educacionais, frequentemente sem as devidas medidas de segurança, sem a formação adequada dos profissionais para
+reconhecer sinais de risco e sem cláusulas contratuais específicas que garantam a proteção dos dados e a integridade
+dos alunos. Além disso, vários serviços públicos municipais, principalmente nas áreas de educação, saúde e assistência
+social, lidam com dados sensíveis de menores, o que exige total conformidade com a Lei Federal nº 13.709, de 14 de
+agosto de 2018, a Lei Geral de Proteção de Dados (LGPD), e mecanismos eficientes de prevenção e resposta a
+incidentes.
+Este Projeto de Lei está respaldado pela Constituição Federal, cujo art. 227 estabelece que é dever da
+família, da sociedade e do Estado garantir às crianças e aos adolescentes, com prioridade absoluta, o direito à vida, à
+dignidade, à segurança e à proteção contra qualquer tipo de violência e exploração. Esses princípios são reafirmados
+pela Lei Federal nº 8.069, de 13 de julho de 1990, o Estatuto da Criança e do Adolescente (ECA), que exige que o
+governo desenvolva políticas de proteção e assistência integradas. O Marco Civil da Internet, criado pela Lei Federal
+nº 12.965, de 23 de abril de 2014, assegura a inviolabilidade da intimidade e da vida privada, estabelecendo que os
+provedores de serviços devem proteger dados e comunicações privadas.
+A LGPD determina orientações específicas para o manejo de dados de crianças e adolescentes, o que inclui a
+exigência de autorização dos pais ou responsáveis, a coleta mínima de dados e a implementação de medidas de
+segurança técnicas e administrativas. Além disso, a regulamentação municipal da LGPD, já em vigor em Porto Alegre,
+destaca a importância de ajustar os processos administrativos e pedagógicos às exigências legais.
+O “caso Felca” evidencia que as leis nacionais, isoladamente, não são suficientes. É fundamental que o
+Município implemente protocolos claros e eficientes, garanta formação continuada para os profissionais que trabalham
+com crianças e adolescentes, crie canais de denúncia que sejam seguros e acessíveis, estabeleça responsabilidades
+administrativas e contratuais e fomente uma cultura de vigilância e proteção institucional, tanto nos espaços físicos
+quanto no ambiente digital.
+Portanto, é imprescindível a aprovação de uma lei municipal que, de maneira integrada, proteja crianças e
+jovens de Porto Alegre de todas as formas de violência e exploração, assegurando que nossas escolas e serviços
+públicos sejam ambientes seguros, éticos e que respeitem a dignidade de seus usuários.
+Sala das Sessões, 14 de agosto de 2025.
+PROJETO DE LEI Nº 429/25
+Dispõe sobre o estabelecimento de diretrizes, programas e
+ações voltadas à proteção de crianças e adolescentes no uso de
+tecnologias digitais e com foco na educação pública municipal e
+na oferta de serviços públicos municipais que impliquem
+tratamento ou coleta de dados pessoais de menores.
+Projeto de Lei 1096636 SEI 210.00446/2025-52 / pg. 1
+Art. 1º 
+Ficam estabelecidas diretrizes, programas e ações voltadas à proteção de crianças e adolescentes
+no uso de tecnologias digitais, com foco na educação pública municipal e na oferta de serviços públicos municipais que
+impliquem tratamento ou coleta de dados pessoais de menores.
+Parágrafo único. 
+Esta Lei é aplicável às entidades e órgãos do Município de Porto Alegre, incluindo
+escolas da rede municipal de ensino, instituições conveniadas e fornecedores de serviços por ele contratados.
+Art. 2º 
+Os princípios desta Lei são:
+I – a proteção integral da criança e do adolescente;
+II – a primazia do interesse da criança e do adolescente;
+III – a garantia de privacidade e dignidade; e
+IV – a prevenção de danos e responsabilização administrativa e contratual baseadas na Lei Federal 8.069, de
+13 de julho de 1990, Estatuto da Criança e do Adolescente (ECA).
+Art. 3º
+Para os fins desta Lei, entende-se por:
+I – criança o indivíduo com até 12 (doze) anos de idade incompletos;
+II – adolescente o indivíduo com idade entre 12 (doze) e 18 (dezoito) anos;
+III – dados pessoais de crianças e adolescentes quaisquer informações que possam identificar ou ser
+relacionadas a crianças e adolescentes; e
+IV – serviços digitais educacionais as plataformas, os aplicativos, os sistemas e as ferramentas digitais
+empregadas no processo de ensino-aprendizagem ou na administração escolar.
+Art. 4º
+O Executivo Municipal, por meio das secretarias responsáveis, principalmente a Secretaria
+Municipal de Educação (SMED), deverá:
+I – elaborar e supervisionar política municipal de proteção digital voltada para crianças e adolescentes;
+II – demandar que acordos e contratos com fornecedores de tecnologia e plataformas educacionais incluam
+cláusulas de proteção de dados, bem como garantias de segurança técnica e organizacional;
+III – implementar programas de prevenção, alfabetização digital crítica e capacitação contínua para
+docentes, funcionários e famílias a respeito dos perigos e cuidados no meio digital; e
+IV – estabelecer procedimentos de notificação, assistência e direcionamento de casos de violência ou
+exploração de crianças e adolescentes que ocorram por meio digital, em colaboração com Conselhos Tutelares, Polícia
+Civil e outras autoridades competentes.
+Art. 5º
+As instituições de ensino da rede municipal deverão:
+I – obter a aprovação do Conselho Escolar para a Política Escolar de Uso de Tecnologia (PEUT), que abrange
+segurança digital, limites de uso, diretrizes para o uso de dispositivos pessoais e estratégias de prevenção contra
+assédio e 
+cyberbullying
+;
+II – oferecer meios claros e de fácil acesso para relatar incidentes digitais que envolvam estudantes; e
+III – conduzir, antes de implementar novas ferramentas ou plataformas que lidem com dados de crianças ou
+adolescentes, uma avaliação de impacto à Proteção de Dados Pessoais (DPIA).
+Art. 6º
+O tratamento de dados pessoais de crianças e adolescentes deverá respeitar, no mínimo:
+I – os princípios e as normas estabelecidos pela Lei Federal nº 13.709, de 14 de agosto de 2018, Lei Geral de
+Proteção de Dados (LGPD), que incluem a necessidade de bases legais apropriadas, minimização de dados,
+transparência e direitos dos titulares;
+II – o consentimento específico e esclarecido dos pais ou responsáveis para o tratamento de dados de
+crianças e, para os adolescentes, as diretrizes estabelecidas pela LGPD e as orientações estabelecidas pelo Município;
+III – a implementação de medidas técnicas e administrativas para garantir a segurança, tais como
+criptografia, quando pertinente, controle de acesso e registros de auditoria; e
+IV – a vedação do compartilhamento ou do direcionamento de publicidade a crianças sem autorização
+explícita.
+Art. 7º
+Fica criada, na estrutura municipal, a Unidade de Proteção de Dados e Segurança Infantil Digital
+(UPDS-ID), ligada à Procuradoria-Geral do Município e às secretarias encarregadas.
+Projeto de Lei 1096636 SEI 210.00446/2025-52 / pg. 2
+Parágrafo único.
+A UPDS-ID terá as seguintes responsabilidades:
+I – orientar e supervisionar a observância desta Lei;
+II – monitorar avaliações de impacto;
+III – auxiliar na criação de cláusulas contratuais padrão para a contratação de fornecedores; e
+IV – receber relatórios e fornecer recomendações.
+Art. 8º
+O Executivo Municipal ajustará sua política interna de proteção de dados às determinações da
+LGPD e suas regulamentações no Município de Porto Alegre.
+Art. 9º
+Serão promovidas as seguintes ações de prevenção e de segurança:
+I – programas de ensino sobre o uso responsável da 
+internet
+incorporados ao currículo da rede municipal de
+ensino;
+II – formação continuada obrigatória em proteção digital para professores e equipe técnica;
+III – métodos de acolhimento e assistência psicológica para vítimas de 
+cyberbullying
+, 
+sexting
+não autorizado
+ou exploração sexual na 
+internet
+; e
+IV – estabelecimento de protocolos de colaboração com órgãos de proteção, tais como Conselho Tutelar,
+Ministério Público e Polícia Civil, para investigação e responsabilização.
+Art. 10. 
+Nos casos em que houver indícios de crime cometido por meio digital envolvendo criança ou
+adolescente, a instituição de ensino e o órgão municipal deverão reportar o caso imediatamente ao Conselho Tutelar e
+às autoridades competentes, mantendo a integridade das provas digitais de acordo com as normas legais e técnicas.
+Art. 11.
+As chamadas públicas, os editais e os contratos municipais relacionados a serviços digitais
+educacionais deverão conter:
+I – cláusulas referentes à proteção de dados, ao sigilo e às responsabilidades em caso de vazamento;
+II – exigências de auditoria de segurança e direito de fiscalização municipal; e
+III – multas contratuais por violação de deveres de proteção de dados e de garantia dos direitos de crianças
+e adolescentes.
+Art. 12.
+O descumprimento desta Lei sujeitará o infrator, pessoa física, jurídica, fornecedor ou órgão, às
+sanções administrativas previstas em regulamentos municipais e às demais sanções previstas em legislação federal,
+incluindo a LGPD, sem prejuízo das responsabilidades civis e penais cabíveis.
+Art. 13.
+O Município garantirá recursos orçamentários para a execução das medidas estabelecidas por
+meio de dotação específica a ser contemplada no Plano Plurianual e nas leis orçamentárias anuais.
+Art. 14.
+Esta Lei entra em vigor em 180 (cento e oitenta) dias, contados da data de sua publicação.
+Documento assinado eletronicamente por 
+Jonas Tarcísio Reis
+, 
+Vereador(a), voto SIM
+, em 09/06/2026, às 11:40,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+1096636
+e o código CRC 
+27330729
+.
+Referência:
+Processo nº 210.00446/2025-52
+SEI nº 1096636
+Projeto de Lei 1096636 SEI 210.00446/2025-52 / pg. 3

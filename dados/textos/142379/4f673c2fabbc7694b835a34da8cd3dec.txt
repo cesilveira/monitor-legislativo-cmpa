@@ -1,0 +1,244 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+A compensação é modalidade de extinção de obrigações pela qual duas pessoas, reciprocamente credoras
+e devedoras, extinguem suas dívidas até onde se compensam. No âmbito da Administração Pública, a lógica da
+legalidade impõe que tal instituto dependa sempre de lei expressa autorizadora, razão pela qual a lei municipal é
+indispensável para viabilizar esse encontro de contas entre o contribuinte e o Fisco Municipal.
+A Lei nº 12.003, de 27 de janeiro de 2016, em seu art. 22, autorizou a possibilidade de compensação de
+precatórios com débitos inscritos em dívida ativa, mas o fez com duas restrições que hoje se revelam inconstitucionais
+e incompatíveis com o ordenamento vigente:
+a) limitação temporal: a referida Lei restringe a compensação a débitos inscritos em dívida ativa até 25 de
+março de 2015. Tal corte estava alinhado ao regime transitório da Emenda Constitucional nº 94/2016, cujo art. 105 do
+ADCT condicionava a compensação a débitos inscritos naquela data. Com o advento da 
+Emenda Constitucional nº 113
+,
+de 8 de dezembro de 2021, que revogou aquele regime transitório e introduziu o § 11 ao art. 100 da Constituição
+Federal, não existe mais qualquer limitação temporal. A manutenção do corte de 2015 inviabiliza praticamente toda
+compensação, já que a maioria dos débitos em dívida ativa dos contribuintes foi inscrita após aquela data.
+b) vedação à cessão de crédito de precatório: a Constituição Federal, desde a 
+Emenda Constitucional nº
+62/2009
+, expressamente autoriza a cessão, total ou parcial, de créditos de precatório a terceiros, independentemente
+da concordância do devedor (art. 100, § 13, CF). Proibir a cessão para fins de compensação
+contraria diretamente a
+Constituição e inviabiliza a circulação desse crédito no mercado, prejudicando tanto o credor originário, que não pode
+monetizar seu precatório antes de aguardar anos por seu pagamento, quanto o contribuinte cessionário, que perderia
+a possibilidade de utilizar o título adquirido para quitar seus débitos.
+Como se não bastasse, a Proposta não é inédita nesta Casa. Em 19 de julho de 2019, o então vereador
+Felipe Camozzato, hoje deputado estadual, apresentou o 
+PLL nº 164/2019
+, com propósito idêntico: alterar o 
+caput 
+do
+art. 22 da Lei nº 12.003, de 2016, para remover o corte temporal de 2015, permitir a compensação parcial e admitir o
+cessionário como legitimado, além de revogar o §2º que vedava a cessão. O referido Projeto tramitou regularmente e
+obteve pareceres favoráveis na 
+Procuradoria da Câmara Municipal
+, bem como na 
+Comissão de Constituição e Justiça
+(CCJ) e na 
+Comissão de Economia, Finanças, Orçamento e do Mercosul
+(CEFOR), apenas não tendo sido levado ao
+Plenário, pelo arquivamento da Proposição por força do encerramento da legislatura. Ou seja, o tema já foi examinado
+e aprovado pelas instâncias técnicas desta Casa, restando apenas a retomada da iniciativa nesta nova legislatura.
+Desde o arquivamento do PLL nº 164/2019, sobreveio novo fundamento constitucional ainda mais robusto.
+A 
+EC nº 113/2021
+acrescentou o § 11 ao art. 100 da Constituição Federal, expressamente facultando ao credor a
+utilização de créditos de precatórios, próprios ou adquiridos de terceiros, para a quitação de débitos inscritos em
+dívida ativa, parcelados ou em transação com o ente federativo devedor. A norma constitucional delega a cada ente a
+edição de lei regulamentadora e, desde 2021, o Município de Porto Alegre permanece omisso.
+Ainda cabe destacar, por oportuno, que o presente Projeto de Lei se inspira no bem-sucedido COMPENSA-
+RS, instituído pela 
+Lei Estadual nº 15.038, de 16 de novembro de 2017
+. Desde sua criação, o Programa do Estado do
+Rio Grande do Sul proporcionou mais de R$ 1,36 bilhão em compensações, gerando receita imediata ao erário (via
+entrada mínima em dinheiro), reduzindo o passivo de precatórios e permitindo a regularização fiscal de inúmeros
+contribuintes. O mecanismo central, a exigência de 10% de entrada em dinheiro como condição da compensação (art.
+3º, inc. II, al. 
+c
+), foi o principal responsável pela geração de caixa imediato no modelo gaúcho, ao mesmo tempo que
+viabiliza a operação do Programa sem impacto orçamentário negativo para o Município.
+Por fim, é de ressaltar que a matéria tributária não integra o rol de competências privativas do Chefe do
+Poder Executivo, previstas no art. 94 da Lei Orgânica do Município, consoante reconhecido de forma uníssona não só
+pela Procuradoria desta Câmara, mas assentada pelo Pleno do Supremo Tribunal Federal, por meio do 
+Tema 682
+,
+quando do julgamento do Recurso Extraordinário com Agravo nº 743.480/MG, o qual possuía repercussão geral
+declarada, restou fixada a seguinte tese:
+Inexiste, na Constituição Federal de 1988, reserva de iniciativa para leis de natureza tributária, inclusive para as que
+concedem renúncia fiscal.
+O julgado citado restou assim ementado:
+Projeto de Lei 1103950 SEI 197.00064/2026-52 / pg. 1
+Tributário. Processo legislativo. Iniciativa de lei. 2. Reserva de iniciativa em matéria tributária. Inexistência. 3. Lei
+municipal que revoga tributo. Iniciativa parlamentar. Constitucionalidade. 4. Iniciativa geral. Inexiste, no atual texto
+constitucional, previsão de iniciativa exclusiva do Chefe do Executivo em matéria tributária. 5. Repercussão geral
+reconhecida. 6. Recurso provido. Reafirmação de jurisprudência.”
+(ARE 743480 RG, Relator(a): GILMAR MENDES, Tribunal Pleno, julgado em 10/10/2013, ACÓRDÃO ELETRÔNICO
+REPERCUSSÃO GERAL - MÉRITO DJe-228 DIVULG 19-11-2013 PUBLIC 20-11-2013)
+Assim, a matéria tributária não integra o rol de competências privativas do Chefe do Poder Executivo,
+previstas no art. 94 da Lei Orgânica do Município, consoante reconhecido de forma uníssona não só pela Procuradoria
+desta Câmara, mas confirmado pelo Pretório Excelso, conforme acima mencionado. O Poder Legislativo Municipal
+tem plena competência para legislar sobre a matéria. A regulamentação operacional, procedimentos, formulários,
+prazo de análise e sistemática de comunicação com o TJRS – é integralmente delegada ao Poder Executivo (art. 7º),
+em estrita observância à separação de poderes.
+Diante de todas as considerações expostas, solicito o apoio dos colegas parlamentares para a aprovação
+da presente Proposição
+.
+Sala das Sessões, 13 de maio de 2026.
+PROJETO DE LEI Nº 230/26
+Cria o Programa CompensaPOA;
+altera o 
+caput
+do 
+art. 22 da Lei
+nº 12.003, de 8 de setembro de
+2016, retirando a l
+imitação de
+débitos inscritos em dívida ativa;
+e revoga o § 2º do art. 22 da Lei
+nº 12.003, de 2016
+.
+Art. 1º 
+Fica criado o Programa CompensaPOA, para a compensação de débitos de natureza tributária ou
+não tributária, inscritos em dívida ativa do Município, de suas autarquias e fundações, ajuizados ou não, com
+precatórios vencidos ou vincendos do Município, de suas autarquias ou fundações, próprios ou de terceiros.
+Parágrafo único. 
+Para fins desta Lei, a compensação de precatórios expedidos em face de autarquias ou
+fundações municipais será assumida pela Fazenda Pública Municipal.
+Art. 2º 
+A compensação de que trata esta Lei será realizada entre o valor atualizado do débito inscrito em
+dívida ativa e o valor líquido atualizado do crédito de precatório efetivamente titulado pelo requerente.
+§ 1º
+O débito poderá ser objeto de compensação até o limite de 90% (noventa por cento) de seu valor
+atualizado, incidindo o percentual proporcionalmente sobre o principal, a multa, os juros e a correção monetária.
+§ 2º 
+O valor correspondente a 10% (dez por cento) do montante atualizado deverá ser pago em dinheiro,
+em até 6 (seis) parcelas mensais, devendo a primeira parcela ser adimplida no ato do requerimento.
+§ 3º 
+O interessado poderá utilizar mais de um precatório para a compensação de um mesmo débito.
+§ 4º 
+Subsistindo saldo credor de precatório, o valor remanescente permanecerá sujeito às regras comuns
+previstas em lei.
+Art. 3º
+A compensação de que trata esta Lei é condicionada ao cumprimento cumulativo dos seguintes
+requisitos:
+I – o precatório não poderá:
+a) estar bloqueado ou penhorado; e
+b) servir de garantia de débito diverso do indicado para compensação; e
+II – o débito não poderá:
+a) ser objeto de impugnação ou recurso sem solução definitiva, ou, se for, que haja expressa renúncia pelo
+contribuinte; e
+b) estar com exigibilidade suspensa, exceto na hipótese de parcelamento.
+Art. 4º 
+Para fins da compensação de que trata esta Lei, é admitido o precatório adquirido por cessão de
+crédito, formalizada por instrumento público ou particular com firma reconhecida, desde que o cessionário esteja
+regularmente habilitado nos autos do precatório perante o Tribunal de Justiça do Estado do Rio Grande do Sul (TJRS),
+Projeto de Lei 1103950 SEI 197.00064/2026-52 / pg. 2
+comprovada mediante certidão expedida pelo TJRS.
+Parágrafo único. 
+Os honorários advocatícios inseridos no precatório somente serão incluídos na
+compensação mediante anuência do advogado habilitado.
+Art. 5º 
+A compensação de que trata esta Lei implica confissão irretratável do débito e da responsabilidade
+do devedor, e não abrange as custas processuais e os honorários advocatícios incidentes sobre o débito, os quais
+deverão ser quitados ou parcelados no prazo de 30 (trinta) dias, contados da homologação.
+Parágrafo único.
+Os honorários advocatícios de que trata o
+caput
+deste artigo ficam fixados em 2% (dois
+por cento) do valor atualizado do débito, ainda que arbitrados judicialmente em percentual superior, podendo ser
+parcelados nas mesmas condições do débito principal.
+Art. 6º
+A iniciativa da compensação de que trata esta Lei não suspende a exigibilidade do débito nem a
+fluência de juros e acréscimos legais.
+Parágrafo único. 
+Enquanto o pedido permanecer pendente de análise, os atos de cobrança ficam
+suspensos, ressalvados o ajuizamento da ação e a citação do devedor, sendo cabível a expedição de certidão positiva
+com efeitos de negativa a requerimento do contribuinte.
+Art. 7º 
+Fica autorizada a redução de 30% (trinta por cento) sobre o valor das multas e dos juros incidentes
+sobre os débitos objeto de compensação de que trata esta Lei, para os requerimentos de compensação protocolados no
+prazo de 150 (cento e cinquenta) dias, contados da data de sua publicação.
+Parágrafo único.
+O benefício previsto no 
+caput
+deste artigo fica condicionado ao pagamento à vista, no
+ato do protocolo, do valor correspondente a 10% (dez por cento) de que trata o § 2º do art. 2º desta Lei, não se
+aplicando, nesta hipótese, o parcelamento em até 6 (seis) parcelas ali previsto.
+Art. 8º 
+Fica alterado o 
+caput
+do art. 22 da Lei nº 12.003, de 8 de setembro de 2016, conforme segue:
+“Art. 22. 
+Fica autorizada a compensação de débitos tributários e não tributários, líquidos e certos, inscritos
+em dívida ativa pela Fazenda Pública Municipal, incluindo a Administração Direta e a Administração Indireta, com
+respectivos créditos provenientes de precatórios, a requerimento do credor originário ou de seus sucessores causa
+mortis, nos termos de decreto regulamentador.
+……………………………………………………………………………….” (NR)
+Art. 9º
+Esta Lei entra em vigor na data de sua publicação.
+Art. 10.
+Fica revogado o § 2º do art. 22 da Lei nº 12.003, de 8 de setembro de 2016.
+Documento assinado eletronicamente por 
+Ramiro Stallbaum Rosario
+, 
+Vereador
+, em 11/08/2026, às 16:26,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por 
+Marcelo Ustra da Silva Soares
+, 
+Vereador (a)
+, em 19/08/2026, às
+11:37, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e
+nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por 
+Vera Regina Rodrigues de Armando
+, 
+Vereador (a)
+, em 19/08/2026,
+às 14:40, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-
+2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por 
+Fernanda da Cunha Barth
+, 
+Vereador (a)
+, em 19/08/2026, às 15:07,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por 
+Mauro Roberto Pinheiro
+, 
+Vereador
+, em 19/08/2026, às 15:46,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por 
+Gilsomar da Silva
+, 
+Vereador
+, em 20/08/2026, às 14:29, conforme
+horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções
+de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por 
+Hamilton Sossmeier
+, 
+Vereador
+, em 21/08/2026, às 14:13, conforme
+horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções
+de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+Projeto de Lei 1103950 SEI 197.00064/2026-52 / pg. 3
+verificador 
+1103950
+e o código CRC 
+3485F13F
+.
+Referência:
+Processo nº 197.00064/2026-52
+SEI nº 1103950
+Projeto de Lei 1103950 SEI 197.00064/2026-52 / pg. 4

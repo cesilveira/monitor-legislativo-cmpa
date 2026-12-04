@@ -1,0 +1,564 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+A presente Proposição tem por objetivo regulamentar o uso de câmeras corporais por agentes públicos do
+Município, a partir dos achados, recomendações e lacunas identificadas no Relatório Final da Subcomissão das
+Câmeras Corporais, instituída no âmbito da Comissão de Segurança, Serviços Públicos e Modernização do Estado da
+Assembleia Legislativa do Rio Grande do Sul
+[1]
+. Trata-se de iniciativa que está sendo protocolada, de forma conjunta,
+em nível municipal (pelo vereador Roberto Robaina, em Porto Alegre), estadual (pela Deputada Estadual Luciana
+Genro), e federal (pela Deputada Federal Fernanda Melchionna).
+A Subcomissão foi criada com a finalidade de acompanhar a fase inicial de implementação das câmeras
+corporais no Estado, avaliar seus impactos e oferecer recomendações técnicas para o aprimoramento da política
+pública. O trabalho desenvolvido teve caráter suprapartidário e interinstitucional, baseando-se em extensa revisão da
+literatura científica, análise comparada de experiências nacionais, interlocução com especialistas e órgãos de controle,
+bem como na observação direta da implementação local.
+A Proposição é resultado de um processo coletivo e institucionalmente qualificado de construção normativa,
+desenvolvido no âmbito do Comitê de Acompanhamento das Câmeras Corporais (ComCOP), um colegiado instituído por
+recomendação do referido Relatório Final como instância permanente de diálogo, monitoramento e aperfeiçoamento da
+política pública. O texto foi elaborado de forma conjunta, com a participação de representantes indicados pela
+Defensoria Pública, pelo Tribunal de Contas, pela Ordem dos Advogados do Brasil e pela Assembleia Legislativa do
+Estado do Rio Grande do Sul, assegurando pluralidade institucional, rigor técnico e respeito às diferentes perspectivas
+envolvidas na implementação e no controle da política de câmeras corporais.
+A construção colaborativa da Proposta responde diretamente à recomendação expressa da Subcomissão no
+sentido de que a regulamentação da política de câmeras corporais seja conduzida de maneira interinstitucional,
+transparente e orientada à proteção de direitos fundamentais, tendo em vista os impactos relevantes da política sobre a
+atuação policial, o acesso à justiça, a produção de provas, a proteção de dados pessoais e o controle democrático da
+atividade estatal. Os dispositivos finais foram todos submetidos à dialética da realidade local, tendo sido ajustados para
+garantir a continuidade da política em curso e permitir que eventuais reformas e aprimoramentos sejam compatíveis
+com o que a máquina pública pode de fato fazer. O anteprojeto resultante foi apresentado, ainda em 2025, à
+Administração Estadual.
+Com efeito, os estudos analisados pela Subcomissão demonstram, de forma consistente, que o uso de
+câmeras corporais está associado à redução significativa do uso da força policial, à diminuição de mortes decorrentes
+de intervenção policial e à queda expressiva no número de reclamações contra agentes de segurança, sem evidências
+robustas de efeitos negativos como despoliciamento ou retração da atividade policial. Em experiências brasileiras, como
+as de São Paulo e Santa Catarina, foram observadas reduções superiores a 50% em indicadores críticos relacionados à
+violência institucional, especialmente quando a política de câmeras corporais é acompanhada de protocolos claros e
+baixa margem de discricionariedade no acionamento dos equipamentos.
+Não obstante o reconhecimento dos potenciais benefícios da política, o Relatório Final identificou
+fragilidades relevantes na implementação estadual, especialmente no que se refere à ausência de regulamentação legal
+clara sobre aspectos centrais da política. Entre os principais pontos destacados estão: definição imprecisa das
+finalidades do uso das câmeras; a inexistência de regras legais sobre hipóteses obrigatórias de acionamento; lacunas
+quanto à gestão, à integridade e à cadeia de custódia das evidências digitais; ausência de parâmetros uniformes de
+acesso aos registros por órgãos de controle, sistema de justiça, advocacia e defesa; e riscos associados à proteção de
+dados pessoais e à segurança da informação.
+O diagnóstico apontou, ainda, que a política estadual vem sendo estruturada majoritariamente por meio de
+atos infralegais e contratos administrativos, o que gera insegurança jurídica tanto para os agentes públicos quanto para
+a população, além de fragilizar os mecanismos de controle interno, externo e social. A própria Subcomissão ressaltou
+que temas sensíveis, como acesso à justiça, privacidade, gestão de evidências digitais e bem-estar dos trabalhadores,
+demandam maior densidade normativa, sendo recomendável que seus contornos gerais sejam positivados em lei, e não
+deixados exclusivamente à regulamentação administrativa.
+Nesse contexto, a minuta de Projeto de Lei ora apresentada traduz, em linguagem normativa, as principais
+recomendações do Relatório Final, alinhando-se às melhores práticas nacionais e internacionais e às diretrizes
+estabelecidas pela Portaria nº 648/2024 do Ministério da Justiça e Segurança Pública, sem prejuízo da autonomia
+normativa do Estado.
+O texto propõe um marco legal que define finalidades claras para o uso das câmeras corporais, orientadas à
+proteção de direitos fundamentais, à qualificação da atuação estatal, à transparência e ao fortalecimento da produção
+de provas. Estabelece princípios que regem a política, incluindo proporcionalidade, necessidade, segurança da
+informação, reconhecimento da vulnerabilidade digital e respeito à legislação de proteção de dados pessoais. Também
+disciplina de forma detalhada as hipóteses obrigatórias de uso, os modos de gravação, os requisitos técnicos mínimos
+dos equipamentos, os prazos de retenção dos registros, a gestão das evidências digitais, os mecanismos de auditoria e a
+cadeia de custódia, em consonância com o Código de Processo Penal e normas técnicas aplicáveis.
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 1
+Além disso, a Proposição avança ao regulamentar o acesso aos registros de forma objetiva, transparente e
+isonômica, garantindo celeridade em situações sensíveis – como prisões e cumprimento de mandados – e assegurando
+prerrogativas institucionais do Ministério Público, da Defensoria Pública, da advocacia e dos órgãos de controle
+externo. Ao fazê-lo, busca reduzir conflitos de narrativa, prevenir nulidades processuais e fortalecer a confiança nas
+instituições públicas.
+Por fim, a Proposta incorpora salvaguardas específicas de proteção de dados pessoais, prevendo a
+elaboração periódica de relatórios de impacto à proteção de dados, em consonância com a Lei Geral de Proteção de
+Dados Pessoais, diante da sensibilidade dos registros coletados por meio das câmeras corporais.
+Dessa forma, a iniciativa não cria uma política pública do zero, tampouco substitui a atuação administrativa
+do Poder Executivo, mas cumpre o papel constitucional do Parlamento de conferir segurança jurídica, transparência,
+controle democrático e proteção de direitos a uma política pública já em curso, cujos impactos sobre a vida, a liberdade
+e a integridade das pessoas exigem balizas legais claras e estáveis.
+À vista do exposto, resta evidente a pertinência, a necessidade e a oportunidade da presente Proposição
+legislativa, que representa um marco inicial para impulsionar a formulação de uma política de Estado com segurança
+jurídica e continuidade, razão pela qual se submete o Projeto de Lei à apreciação dos colegas e das colegas
+parlamentares.
+Sala das Sessões, 5 de março de 2026.
+[1]
+Rio Grande do Sul, Assembleia Legislativa. Relatório Final da Subcomissão das Câmeras Corporais. Relatoria: Deputada Luciana Genro;
+coordenação técnica: Conrado Klöckner. Porto Alegre: Assembleia Legislativa do Estado do Rio Grande do Sul, 2024.
+PROJETO DE LEI Nº 078/26
+Regulamenta o uso de câmeras corporais por agentes públicos do
+Município de Porto Alegre.
+CAPÍTULO I
+DISPOSIÇÕES PRELIMINARES
+Art. 1º 
+Fica regulamentado o uso de câmeras corporais por agentes públicos do Município de Porto Alegre.
+Art. 2º 
+Para os fins desta Lei, considera-se:
+I – anonimização o processo assim definido nos termos do inc. XI do art. 5º da Lei Federal nº 13.709, de 14
+de agosto de 2018 – Lei Geral de Proteção de Dados Pessoais;
+II – autenticidade a garantia de que as informações são genuínas e confiáveis, de que foram criadas,
+modificadas ou transmitidas por uma fonte confiável
+e de 
+que não foram corrompidas durante o processo;
+III – cadeia de custódia o conjunto de todos os procedimentos utilizados para manter e documentar a
+história cronológica do registro coletado durante todo o seu tratamento;
+IV – câmera corporal o dispositivo portátil que capta registros audiovisuais das interações com o ambiente e
+com outras pessoas e que se acopla ao uniforme do usuário;
+V – dado pessoal aquele assim definido nos termos do inc. I do art. 5º da Lei Federal nº 13.709, de 2018;
+VI – disponibilidade a capacidade de acessar e utilizar os dados ou sistemas quando necessário, preservada
+a cadeia de custódia;
+VII – evento a sequência de ações estatais vinculadas a uma mesma situação de interesse público,
+delimitada no tempo e no espaço, tal como um atendimento a ocorrência policial ou o cumprimento de mandado de
+busca e apreensão;
+VIII – 
+pré-buffer
+o recurso que possibilita a gravação temporária do registro audiovisual por um período
+predeterminado antes do acionamento;
+IX – 
+hash
+a função que converte dados de entrada de comprimento variável em uma saída de comprimento
+fixo;
+X – integridade a qualidade da informação que não foi modificada quanto à origem, ao trânsito e ao destino;
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 2
+XI – inteligência artificial o sistema computacional desenvolvido com base em lógica, em representação do
+conhecimento ou em aprendizagem de máquina, obtendo arquitetura que o habilita a utilizar dados de entrada
+provenientes de máquinas ou seres humanos para, com maior ou menor grau de autonomia, produzir conteúdos
+sintéticos, previsões, recomendações ou decisões que atendam objetivos previamente definidos e sejam aptos a
+influenciar ambientes virtuais ou reais;
+XII – 
+log
+o registro informacional cronológico de todas as ações que ocorrem em um sistema, aplicativo ou
+ambiente específico;
+XIII – metadados o conjunto de dados que descrevem e disponibilizam informações sobre outros dados;
+XIV – registro o arquivo digital individual de gravação contínua de imagem, com ou sem dados de áudio e
+geolocalização, acompanhado de seus metadados e 
+logs
+a ele relacionados, sendo sempre considerado dado pessoal;
+XV – relatório de impacto à proteção de dados pessoais a documentação assim definida nos termos do inc.
+XVII do art. 5º da Lei Federal nº 13.709, de 2018;
+XVI – sistema de gestão o conjunto de ferramentas e processos usados para acessar, armazenar, autenticar,
+gerenciar e preservar registros de forma segura e confiável, garantindo sua disponibilidade, integridade, autenticidade
+e confidencialidade;
+XVII – tratamento a ação assim definida nos termos do inc. X do art. 5º da Lei Federal nº 13.709, de 2018; e
+XVIII – usuário o agente público que porta a câmera corporal.
+CAPÍTULO II
+FINALIDADES E PRINCÍPIOS
+Art. 3º 
+O uso de câmeras corporais tem como finalidades:
+I – fortalecer a proteção de direitos e garantias da população afetada pela atuação de agentes públicos;
+II – promover maior conformidade da população em situações de interação direta com os agentes públicos,
+dissuadindo comportamentos que possam colocar em risco a integridade física e moral dos envolvidos;
+III – qualificar, padronizar e aumentar a conformidade da atuação de agentes públicos;
+IV – aperfeiçoar a produção de provas e a preservação de sua cadeia de custódia;
+V – dar maior celeridade e economicidade a processos administrativos e criminais;
+VI – promover maior transparência e fortalecer os mecanismos de controle interno, externo e social do
+serviço público;
+VII – diminuir o volume de denúncias falsas a respeito da irregularidade da atuação de agentes públicos; e
+VIII – promover estudos para o aprimoramento de políticas públicas.
+Art. 4º 
+O uso das câmeras corporais seguirá os seguintes princípios:
+I – legalidade;
+II – proteção dos direitos fundamentais;
+III – primado da não violência;
+IV – proporcionalidade e necessidade;
+V – publicidade e transparência;
+VI – eficiência administrativa;
+VII – responsabilidade e prestação de contas;
+VIII – segurança da informação;
+IX – participação e controle social; e
+X – reconhecimento da vulnerabilidade digital.
+Parágrafo único. 
+O tratamento de dados relacionados à política de câmeras corporais deverá observar os
+princípios arrolados no art. 6º da Lei Federal nº 13.709, de 2018.
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 3
+CAPÍTULO III
+HIPÓTESES DE USO
+Art. 5º 
+Os agentes públicos deverão utilizar câmeras corporais nas atividades da Guarda Civil
+Metropolitana:
+I – em que haja potencial de contato direto com a população; e
+II – que, mesmo sem contato direto com a população, envolvam procedimentos de busca ou apreensão.
+§ 1º 
+Entre as atividades incluídas no inc. I do 
+caput 
+deste artigo, estão:
+I – o atendimento de ocorrências, incluindo a proteção do patrimônio público e de equipamentos urbanos;
+II – o patrulhamento;
+III – a busca pessoal;
+IV – a prisão e a escolta de custodiado; e
+V – a ação operacional que envolva:
+a) acompanhamento de manifestação;
+b) controle de distúrbio civil;
+c) interdição; e
+d) reintegração possessória.
+§ 2º 
+A utilização de câmeras corporais fica dispensada nas atividades:
+I – de natureza meramente administrativa;
+II – realizadas dentro do recinto administrativo; e
+III – que exijam o sigilo da identidade do agente público, sempre com justificativa escrita, nos termos do
+regulamento.
+CAPÍTULO IV
+ATRIBUIÇÃO DA CÂMERA CORPORAL
+Art. 6º
+A atribuição da câmera corporal ao usuário deverá ser realizada mediante autenticação biométrica.
+Parágrafo único.
+Na hipótese de erro na atribuição de uma câmera corporal, a retificação deverá ser
+realizada por meio de procedimento administrativo, sob responsabilidade do órgão de controle interno, observadas as
+seguintes diretrizes:
+I – o ato deverá ser justificado de forma expressa e assinado por todos os usuários envolvidos; e
+II – a correção não implicará a exclusão ou a sobrescrição do metadado original, devendo o sistema de
+gestão:
+a) manter registro do usuário originalmente atribuído, com marcação explícita de sua condição como
+atribuição inicial;
+b) registrar o novo usuário, com indicação de sua condição como atribuição corrigida; e
+c) permitir a recuperação do registro em consultas realizadas por 
+quaisquer 
+nomes, com a devida distinção
+entre os dois vínculos.
+Art. 7º 
+A posição da câmera corporal no uniforme deverá ser padronizada em regulamento.
+CAPÍTULO V
+COLETA DE REGISTROS
+Art. 8º 
+A captura de dados deverá ser iniciada automaticamente quando da retirada da câmera corporal da
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 4
+base de carregamento, sendo interrompida somente quando de seu retorno.
+Art. 9º
+A captura de dados deverá ser realizada por meio de um dos seguintes modos:
+I – rotina, 
+em que
+há gravação contínua de vídeo, com coleta de dados de georreferenciamento em tempo
+real; ou
+II – intencional, 
+em que
+há gravação de vídeo e áudio, com coleta de dados de georreferenciamento em
+tempo real, ativada sempre que houver risco de uso da força ou possibilidade de contato físico ou verbal com a
+população.
+§ 1º 
+Quando da retirada da base de carregamento, o dispositivo deverá estar no modo rotina.
+§ 2º 
+Entre as situações que exigem o acionamento do modo intencional, incluem-se, obrigatoriamente:
+I – a abordagem;
+II – a busca pessoal;
+III – a prisão;
+IV – a ocorrência de uso da força; e
+V – a resistência à atuação dos órgãos de segurança pública.
+Art. 10. 
+O modo intencional de captura de dados, de que trata o inc.
+II
+do art. 9º desta Lei, será acionado:
+I – pelo usuário;
+II – de forma remota, por decisão da autoridade competente ou quando a situação assim exigir; ou
+III – de forma automática, quando:
+a) houver ativação por outro usuário presente no mesmo evento; ou
+b) houver programação para resposta a determinadas ações, eventos, sinais específicos ou geolocalização, a
+ser definida em regulamento.
+Parágrafo único.
+Na hipótese do inc. II do 
+caput
+deste artigo, o usuário deverá ser comunicado.
+Art. 11. 
+As câmeras corporais utilizadas devem possuir:
+I – capacidade de realizar gravação 
+pré-buffer
+dos 60 (sessenta) segundos que antecedem o acionamento,
+com as mesmas qualidades e características do modo intencional;
+II – mecanismo luminoso que permita às pessoas próximas identificar modo de gravação ativado;
+III – mecanismo para comunicar o usuário na hipótese de acionamento remoto; e
+IV – capacidade de transmissão dos registros em tempo real.
+Parágrafo único. 
+É admitido o uso de modo discreto de gravação, mediante fundamentação expressa,
+quando a exposição do mecanismo luminoso comprometer a segurança da operação ou dos envolvidos.
+Art. 12. 
+Serão definidos por regulamento, em conformidade com o disposto nesta Lei, os procedimentos
+necessários para garantir a privacidade do usuário durante períodos de descanso, pausas ou realização de atividades
+não enquadradas no art. 5º desta Lei.
+CAPÍTULO VI
+ARMAZENAMENTO DOS REGISTROS
+Art. 13. 
+O prazo de armazenamento dos registros
+será:
+I – de 3 (três) meses, no modo rotina; e
+II – de 1 (um) ano, no modo intencional.
+Art. 14. 
+O prazo de armazenamento dos registros será prorrogado nas seguintes hipóteses:
+I – quando da abertura de procedimento administrativo ou judicial relacionado ao evento ao qual estiver
+vinculado o registro, até o trânsito em julgado; e
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 5
+II – para fins de formação, comunicação institucional ou estudo, pelo tempo necessário ao atendimento
+dessas finalidades, devendo o registro ser previamente anonimizado.
+Parágrafo único. 
+Na hipótese do inc. II deste artigo, a decisão de prorrogação deverá ser tomada pela
+chefia do órgão de controle interno, mediante justificativa expressa e com prazo definido.
+Art. 15.
+O prazo de armazenamento dos registros ficará suspenso nas seguintes hipóteses:
+I – quando houver solicitação de acesso ao registro;
+II – enquanto estiver pendente de julgamento recurso administrativo ou judicial que discuta a concessão do
+acesso ao registro; e
+III – quando instaurado procedimento administrativo disciplinar relacionado ao registro.
+Parágrafo único.
+A suspensão de que trata o inc. I do 
+caput 
+deste 
+artigo 
+deverá 
+ser executada em até 48
+(quarenta e oito) horas após a solicitação.
+Art. 16. 
+A prorrogação de que trata o inc. I do art. 14 e a suspensão de que trata o art. 15 desta Lei
+estendem-se a todos os registros vinculados ao mesmo evento.
+CAPÍTULO VII
+GESTÃO DOS REGISTROS
+Art. 17. 
+A gestão dos registros observará as seguintes diretrizes:
+I – padronização e interoperabilidade; e
+II – fortalecimento da autonomia tecnológica do Poder Público.
+Art. 18. 
+A gestão dos registros deverá observar, no mínimo, os seguintes requisitos:
+I – o sistema de gestão não permitirá:
+a) a exclusão de dados antes de encerrado o prazo de retenção; e
+b) a edição de data, hora, local da gravação ou da identificação do usuário responsável pela captura do
+registro;
+II – concluída a captura do registro, deverá ser gerado 
+hash
+assinado digitalmente por meio de certificado
+emitido pela Infraestrutura de Chaves Públicas Brasileira, nos termos da Lei Federal nº 14.063, de 23 de setembro de
+2020;
+III – todo acesso ou tratamento de dados deverá ser registrado em 
+logs
+, compondo trilha de auditoria
+vinculada ao registro; e
+IV – todo registro deverá estar vinculado a um evento, a uma câmera corporal e a um usuário, sendo
+identificados por números únicos:
+a) o usuário;
+b) a câmera corporal;
+c) o evento; e
+d) o registro.
+Parágrafo único. 
+O detalhamento dos padrões técnicos de coleta, transmissão, armazenamento e proteção
+dos dados 
+será definido
+em regulamento, devendo-se, em qualquer caso, seguir a norma técnica ABNT NBR ISO/IEC
+27.037/2013 
+ou outra que venha a lhe suceder 
+dispondo sobre tratamento de evidências digitais. 
+CAPÍTULO VIII
+ACESSO AOS REGISTROS
+Art. 19. 
+O acesso aos registros somente será permitido nas seguintes hipóteses:
+I – para instruir ações penais, inquéritos policiais, procedimentos investigatórios e judiciais de apuração de
+ato infracional, ações de representação ou processos administrativos, mediante:
+a) requisição dos seguintes agentes vinculados ao procedimento:
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 6
+1. magistrado;
+2. membro do Ministério Público Federal ou Estadual;
+3. membro da Defensoria Pública da União ou dos Estados; ou
+4. autoridade policial ou administrativa que presida o procedimento;
+b) requerimento de advogados regularmente constituídos;
+II – para fins de controle interno, observado o § 1º deste artigo;
+III – para fins de controle externo, observado o § 2º deste artigo;
+IV – para apuração de indícios de violação de direitos humanos, mediante requisição de órgão especializado
+da Defensoria Pública;
+V – para fins de formação, comunicação institucional ou estudo, na forma do regulamento; e
+VI – em outras hipóteses, mediante autorização judicial.
+§ 1º 
+Em relação à hipótese do inc. II do 
+caput
+deste artigo, ficam estabelecidas as seguintes diretrizes:
+I – devem ser realizadas revisões aleatórias de registros por superiores hierárquicos, para fins de controle
+de conformidade da atuação;
+II – todo acesso a registros deverá ser justificado, devendo o fundamento constar no próprio registro, dentro
+do sistema de gestão; e
+III – o acesso a registros capturados no modo rotina, quando realizado fora dos termos do inc. I, dependerá
+de autorização do órgão de controle interno.
+§ 2º 
+Para fins do inc. III do 
+caput
+deste artigo, as promotorias de controle externo do Ministério Público e o
+Tribunal de Contas terão acesso direto e integral ao sistema de gestão, independentemente de requisição ou
+notificação.
+Art. 20.
+Os pedidos de acesso aos registros serão centralizados em plataforma digital única.
+Parágrafo único. 
+O Executivo Municipal deverá estabelecer procedimentos padronizados, critérios
+objetivos e fluxos operacionais claros para o atendimento dos pedidos de acesso, de modo a minimizar a
+discricionariedade dos agentes responsáveis pelo envio, assegurando celeridade, economicidade e isonomia no
+tratamento das demandas.
+Art. 21.
+O compartilhamento de registros armazenados no sistema de gestão deverá ocorrer de forma
+conjunta, abrangendo a totalidade dos registros vinculados ao mesmo evento.
+Art. 22.
+O acesso aos registros deverá ser concedido:
+I – em até 8 (oito) horas, na forma do § 1º deste artigo, quando relacionados:
+a) à prisão de pessoa ainda não submetida à audiência de custódia; ou
+b) ao cumprimento de mandado de busca e apreensão;
+II – em até 24 (vinte e quatro) horas, quando relacionados à prisão de pessoa já submetida à audiência de
+custódia, contadas do protocolo na plataforma de que trata o 
+caput
+do art. 20 desta Lei; e
+III – em até 5 (cinco) dias úteis, nos demais casos, contados do protocolo na plataforma de que trata o 
+caput
+do art. 20 desta Lei.
+§ 1º 
+Para fins de cumprimento do inc. I do 
+caput
+deste artigo, a autoridade deverá juntar os registros do
+evento, independentemente de requerimento das partes ou de ordem judicial, no prazo máximo de 8 (oito) horas, no
+caso de:
+I – prisão em flagrante, nos autos eletrônicos do auto de prisão em flagrante relativo ao evento, a contar da
+distribuição do processo no sistema eletrônico do Poder Judiciário;
+II – prisão decorrente de cumprimento de mandado judicial, nos autos eletrônicos do respectivo mandado, a
+contar da distribuição do processo no sistema eletrônico do Poder Judiciário; e
+III – cumprimento de mandado de busca e apreensão, nos autos eletrônicos em que tiver sido expedido, a
+contar do encerramento da diligência.
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 7
+§ 2º 
+A autoridade policial responsável pelo cumprimento do mandado de busca e apreensão fará constar,
+em termo a ser juntado aos autos eletrônicos, o horário exato de encerramento da diligência.
+§ 3º 
+A negativa de acesso, parcial ou integral, aos registros deverá ser fundamentada e comunicada aos
+requerentes nos mesmos prazos do 
+caput
+deste artigo, sendo admitida apenas nas hipóteses de:
+I – descumprimento dos requisitos do art. 19 desta Lei; e
+II – indisponibilidade dos registros.
+§ 4º 
+Da decisão que indeferir o acesso aos registros caberá recurso à autoridade administrativa superior,
+nos mesmos termos e prazos do 
+caput
+deste artigo.
+Art. 23. 
+As peculiaridades de acesso aos registros por diferentes agentes serão detalhadas por meio de
+convênios.
+§ 1º
+No caso de acesso por advogados, será parte no convênio a seccional do Estado do Rio Grande do Sul
+da Ordem dos Advogados do Brasil.
+§ 2º 
+A celebração de convênios prevista neste artigo terá caráter meramente operacional e não constitui
+condição de eficácia das determinações desta Lei.
+CAPÍTULO IX
+PROTEÇÃO DE DADOS PESSOAIS
+Art. 24
+. O Executivo Municipal encaminhará, anualmente, à Autoridade Nacional de Proteção de Dados,
+relatório de impacto à proteção de dados pessoais referente à política de câmeras corporais, em conformidade com o §
+3º do art. 4º da Lei Federal nº 13.709, de 2018.
+Art. 25. 
+O armazenamento dos registros e de quaisquer informações relacionadas ao uso e à gestão das
+câmeras corporais será realizado exclusivamente em infraestrutura tecnológica localizada em território nacional.
+Parágrafo único. 
+É
+vedada a transferência internacional dos dados referidos no 
+caput
+deste artigo.
+Art. 26. 
+O tratamento de dados por pessoa jurídica de direito privado somente será autorizado sob
+supervisão direta do Executivo Municipal, salvo quando se tratar de entidade integralmente constituída por capital
+público.
+Parágrafo único. 
+O ente federativo deverá adotar medidas de salvaguarda para assegurar que o
+tratamento de dados por pessoa jurídica de direito privado ocorra em estrita conformidade com as finalidades e os
+limites previstos nesta Lei.
+Art. 27. 
+É vedado o uso dos registros para fins de treinamento de sistemas de inteligência artificial sem a
+devida base legal, nos termos da Lei Federal nº 13.709, de 2018.
+CAPÍTULO X
+CONFORMIDADE
+Art. 28. 
+O uso das câmeras corporais e a gestão de seus registros em desacordo com esta Lei e com sua
+regulamentação sujeitarão o servidor público a penalidades administrativas, sem prejuízo das sanções penais cabíveis.
+Parágrafo único. 
+Configuram descumprimento de ordem legal, dentre outras, as seguintes condutas:
+I – deixar de utilizar a câmera corporal quando obrigatório, havendo equipamento disponível;
+II – deixar de acionar o modo intencional quando devido, na forma dos arts. 9º e 10 desta Lei, ou desativá-lo
+indevidamente;
+III – utilizar qualquer meio para impedir ou prejudicar a captação de dados;
+IV – extraviar a câmera corporal;
+V – acessar, divulgar ou compartilhar registros para fins diversos dos previstos no art. 19 desta Lei;
+VI – reter indevidamente registros ou encaminhá-los de forma parcial, sem abranger a integralidade espaço-
+temporal do evento;
+VII – deixar de encaminhar os registros nos prazos previstos no art. 22 desta Lei; e
+VIII – inserir ou facilitar a inserção de dados ou metadados falsos, bem como alterar ou excluir
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 8
+indevidamente dados corretos.
+CAPÍTULO XI
+COMITÊ DE ACOMPANHAMENTO DA POLÍTICA DE CÂMERAS CORPORAIS
+Art. 29.
+Fica instituído o Comitê de Acompanhamento da Política de Câmeras Corporais (ComCOP), órgão
+interinstitucional vinculado à Câmara Municipal de Porto Alegre (CMPA), com as seguintes competências:
+I – expedir recomendações para assegurar o cumprimento desta Lei;
+II – publicar diagnóstico anual sobre a política de câmeras corporais; e
+III – requerer informações necessárias para o exercício de suas funções.
+Parágrafo único.
+O acesso às informações será requerido pelo presidente do ComCOP, após aprovação
+pelo seu plenário, devendo ser garantido, se necessário mediante transferência de sigilo, no prazo improrrogável de 10
+(dez) dias corridos.
+Art. 30. 
+O ComCOP será composto por 14 (catorze) membros, sendo:
+I – 3 (três) indicados pela CMPA;
+II – 1 (um) indicado pelo Poder Judiciário estadual;
+III – 1 (um) indicado pelo Ministério Público do Estado;
+IV – 1 (um) indicado pelo Tribunal de Contas do Estado;
+V – 1 (um) indicado pela Defensoria Pública do Estado; e
+VI – 7 (sete) representantes da sociedade civil, sendo:
+a) 3 (três) indicados pela seccional do Estado do Rio Grande do Sul da Ordem dos Advogados do Brasil;
+b) 2 (dois) representantes de associações e sindicatos de abrangência estadual ou municipal que
+representam servidores que utilizam as câmeras corporais; e
+c) 2 (dois) representantes de organizações da sociedade civil e movimentos sociais com regular
+funcionamento há pelo menos 2 (dois) anos e comprovada atuação em relevantes atividades relacionadas à mobilização,
+organização, promoção e defesa dos direitos humanos.
+Parágrafo único. 
+As representações previstas nas als. 
+b
+e 
+c
+do inc. VI do 
+caput
+deste artigo serão
+escolhidas por meio de edital público.
+Art. 31.
+Ato normativo da CMPA poderá regulamentar o funcionamento do ComCOP.
+CAPÍTULO XII
+DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+Art. 32. 
+O Executivo Municipal terá o prazo de 3 (três) anos, contados da entrada em vigor desta Lei, para
+implementar o uso de câmeras corporais em todas as hipóteses previstas em seu art. 5º, sendo vedada, nesse período, a
+redução do quantitativo de equipamentos em uso.
+Parágrafo único. 
+Enquanto não houver disponibilidade plena de equipamentos para atender à totalidade
+das hipóteses de uso, a prioridade de alocação será definida em regulamento, que terá como critério principal a
+cobertura de atividades com maior risco de uso da força.
+Art. 33. 
+As seguintes disposições aplicam-se apenas aos contratos públicos relacionados à execução da
+política de câmeras que tenham sido iniciados ou renovados após a publicação desta Lei:
+I – o 
+caput
+do art. 6º desta Lei;
+II – o inc. I do art. 9º desta Lei, no que se refere à coleta de dados de georreferenciamento em tempo real;
+III – o inc. III do art. 11 desta Lei; e
+IV – os incs. I e II e o parágrafo único do art. 18 desta Lei, sendo este último no que se refere à necessidade
+de seguir a norma técnica ABNT NBR ISO/IEC 27.037/2013, ou outra que venha a lhe suced
+er di
+spondo sobre
+tratamento de evidências digitais. 
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 9
+Art. 34.
+As normas regulamentares relativas ao uso das câmeras corporais, inclusive os procedimentos
+operacionais padrão, serão de acesso público, devendo ser disponibilizadas em portal digital de fácil acesso.
+Art. 35.
+O Executivo Municipal poderá regulamentar esta Lei para seu fiel cumprimento.
+Art. 36. 
+Esta Lei entra em vigor em 120 (cento e vinte) dias, contados da data de sua publicação.
+Documento assinado eletronicamente por 
+Carlos Roberto de Souza Robaina
+, 
+Vereador (a)
+, em 06/10/2026, às
+15:34, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e
+nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+1065248
+e o código CRC 
+AB29FD99
+.
+Referência:
+Processo nº 050.00021/2026-22
+SEI nº 1065248
+Projeto de Lei 1065248 SEI 050.00021/2026-22 / pg. 10
