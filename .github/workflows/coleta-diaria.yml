@@ -37,6 +37,20 @@ jobs:
             git push
           } else { "Sem alterações a registrar." }
 
+      - name: Registrar o log da coleta com falha (para diagnóstico)
+        if: failure()
+        shell: powershell
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          New-Item -ItemType Directory -Force dados/falhas | Out-Null
+          Get-ChildItem dados/logs/*.log -ErrorAction SilentlyContinue | Copy-Item -Destination dados/falhas/
+          "Teste de acesso ao site:" | Out-File -Append -Encoding utf8 dados/falhas/rede.txt
+          try { $r = Invoke-WebRequest 'https://www.camarapoa.rs.gov.br/processos' -UseBasicParsing -TimeoutSec 60; "HTTP $($r.StatusCode) - $($r.RawContentLength) bytes" } catch { "ERRO: $($_.Exception.Message)" } | Out-File -Append -Encoding utf8 dados/falhas/rede.txt
+          git add -f dados/falhas
+          git commit -m "Log de coleta com falha"
+          git push
+
       - name: Preparar publicação do painel
         uses: actions/upload-pages-artifact@v3
         with:
