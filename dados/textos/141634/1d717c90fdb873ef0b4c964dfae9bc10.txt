@@ -1,0 +1,691 @@
+RELATÓRIO.
+PLANO DIRETOR URBANO SUSTENTÁVEL (PDUS)
+E
+LEI DE USO E OCUPAÇÃO DO SOLO (LUOS)
+RELATÓRIO
+‑
+GERAL DA COMISSÃO ESPECIAL
+Câmara Municipal de Porto Alegre
+Comissão Especial do Plano Diretor
+Legislatura:
+XIX
+Sessão Legislativa:
+1ª
+Resolução de Mesa nº 649, DE 04 DE agosto de 2025.
+Relator
+‑
+Geral:
+Vereador Jessé Sangalli.
+Presidente da Comissão:
+Vereador Idenir Cecchim.
+1º Vice
+‑
+Presidente: 
+Vereador Moisés Barboza
+2º Vice
+‑
+Presidente:
+Vereador Márcio Bins Ely
+Relatores Temáticos:
+• Eixo I — Desenvolvimento Social e Cultural: 
+Vereadora Cláudia Araújo
+• Eixo II — Ambiente Natural: 
+Vereador Ramiro Rosário
+• Eixo III — Patrimônio Cultural: 
+Vereador Márcio Bins Ely
+• Eixo IV — Mobilidade e Transporte: 
+Vereador José Freitas
+• Eixo V — Desempenho, Estrutura e Infraestrutura Urbana: 
+Vereador Marcos Felipi
+• Eixo VI — Desenvolvimento Econômico: 
+Vereador Giovani Culau e Coletivo
+• Eixo VII — Gestão da Cidade: 
+Vereador Mauro Pinheiro
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 1
+Processos SEI (PDUS/LUOS):
+118.00437/2025-83 e 118.00438/2025-28
+Projetos de Lei Complementar:
+• 
+PLCE nº 019/2025
+— PDUS
+• 
+PLCE nº 020/2025
+— LUOS
+Data:
+05 de dezembro de 2025
+Local:
+Porto Alegre — RS — Brasil
+SUMÁRIO
+1. Relatório-síntese do PLCL nº 019/25 (PDUS);
+4
+1.1 Comparação do PLCL nº 019/25 (PDUS) com a Lei Complementar nº 434/1999 (PDDUA)
+5
+1.2 Apontamentos e críticas ao PLCL nº 019 (PDUS)
+8
+2. Relatório-síntese do PLCL nº 020/25 (LUOS);
+9
+2.1 Análise sobre a separação da Lei de Parcelamento do Solo da Lei Complementar nº nº 434, de 1º de dezembro de
+1999 (PDDUA);
+10
+2.2 Apontamentos e críticas ao PLCL nº 020/25 (LUOS);
+10
+3. Análise do Texto Original - PDUS;
+12
+3.1 Estrutura normativa;
+12
+3.2 Sistemas estruturantes e macrozonas;
+13
+3.3 Instrumentos de gestão e participação social;
+14
+4. Análise do Texto Original - LUOS;
+16
+4.1 Arquitetura das Zonas de Ordenamento Territorial (ZOTs)
+16
+4.2 Parâmetros edilícios e urbanísticos (CA, gabarito, afastamentos, permeabilidade)
+17
+4.3 Regime de atividades e EIV/EIA
+18
+5. SÍNTESE DAS DELIBERAÇÕES POR EIXO TEMÁTICO
+20
+5.1 Eixo I – Desenvolvimento Social e Cultural;
+20
+5.1.1 Eixo I - Emendas e Subemendas;
+21
+5.1.2 Eixo I - Conclusão e ajuste redacional
+23
+5.2 Eixo II – Ambiente Natural
+23
+5.2.1 Eixo II - Emendas e Subemendas;
+24
+5.2.2 Eixo II - Conclusão e ajuste redacional
+26
+5.3 Eixo III - Patrimônio Cultural;
+27
+5.3.1 Eixo III - Emendas e Subemendas
+27
+5.3.2 Eixo III - Conclusão e ajuste redacional
+29
+5.4 Eixo IV - Mobilidade e Transporte;
+30
+5.4.1 Eixo IV - Emendas e Subemendas
+30
+5.4.2 Eixo IV - Conclusão e ajuste redacional
+32
+5.5 Eixo V – Desempenho, Estrutura e Infraestrutura Urbana
+33
+5.5.1 Eixo V - Emendas e Subemendas;
+33
+5.5.2 Eixo V - Conclusão e ajuste redacional
+35
+5.6 Eixo VI - Desenvolvimento Econômico;
+36
+5.6.1 Eixo VI - Emendas e Subemendas;
+36
+5.6.2 Eixo VI - Conclusão e ajuste redacional
+37
+5.7 Eixo VII - Gestão da Cidade
+37
+5.7.1 Eixo VII - Emendas e Subemendas;
+38
+5.7.2 Eixo VII - Conclusão e ajuste redacional
+40
+6. Deliberação do relator-geral sobre matéria rejeitada;
+41
+7. CONCLUSÃO E ENCAMINHAMENTOS
+49
+ANEXO – MATRIZ CONSOLIDADA DE EMENDAS APROVADAS
+52
+1. PROJETO DE LEI COMPLEMENTAR Nº 019/25 (PDUS)
+52
+2. PROJETO DE LEI COMPLEMENTAR Nº 020/25 (LUOS)
+58
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 2
+1. Relatório-síntese do PLCL nº 019/25 (PDUS);
+O Projeto de Lei Complementar nº 019/25 propõe a instituição do Plano Diretor Urbano Sustentável (PDUS).
+Diferentemente do modelo anterior, este projeto assume um caráter eminentemente estratégico e diretivo, delegando a
+regulação detalhada para lei específica (a LUOS).
+A nova proposta, em síntese, atua como instrumento básico da política urbana municipal, concebido como um
+processo contínuo de planejamento, execução e gestão, aplicável à totalidade do território do Município. O PDUS passa
+a orientar o ordenamento, o uso e a ocupação do solo, a elaboração dos demais planos urbanísticos e a formulação de
+políticas públicas com impacto territorial.
+De início, o projeto redefine a estrutura até então existente e traz inovações, dividindo em princípios, diretrizes,
+objetivos e estratégias. Destaque para os seguintes pilares:
+Princípios Fundamentais: 
+O texto introduz conceitos modernos como "solidariedade intergeracional",
+"resiliência urbana e climática", "planejamento baseado em evidências" e "justiça espacial";
+Modelo Espacial:
+O território é reorganizado em 3 Setores (Norte, Médio, Sul/Ilhas) e subdividido em 10
+Macrozonas (correspondentes às Regiões de Gestão do Planejamento - RGP);
+Sistemas Estruturantes:
+Substitui as antigas "estratégias" isoladas por quatro sistemas integrados: (I)
+Ecológico; (II) Espaços Abertos; (III) Estrutura e Infraestrutura Urbana; e (IV) Socioeconômico;
+Instrumentos de Gestão:
+Cria o Sistema de Gestão, Controle, Planejamento e Financiamento Urbano
+(SGC), centralizando a inteligência de dados no Centro de Inteligência Territorial (CIT) para monitoramento
+contínuo;
+Iniciativas Prioritárias:
+Define projetos estruturantes obrigatórios, como a Operação Urbana Consorciada
+da Av. Ipiranga, o Plano das Ilhas e a reestruturação do bairro Sarandi (pós-enchentes de 2024).
+O projeto alinha-se ao Art. 182 da Constituição Federal e ao Estatuto da Cidade ao focar na função social da
+propriedade e na sustentabilidade, mas inova ao separar a estratégia da regra construtiva de lote a lote.
+Em síntese, o PDUS desloca o foco do PDDUA de um modelo fortemente organizado em “estratégias e programas”
+para um modelo ancorado em princípios, diretrizes e objetivos estratégicos associados a metas de clima, mobilidade,
+habitação e economia urbana, deixando parte significativa da regulação detalhada para leis específicas — sobretudo a
+LUOS (PLCL nº 020/25) — e para os planos setoriais.
+1.1 Comparação do PLCL nº 019/25 (PDUS) com a Lei Complementar nº 434/1999
+(PDDUA)
+O Plano Diretor de Desenvolvimento Urbano Ambiental (PDDUA) atua como instrumento básico de definição do modelo
+de desenvolvimento do Município, estruturado em sete estratégias integradas: Estruturação Urbana, Mobilidade
+Urbana, Uso do Solo Privado, Qualificação Ambiental, Promoção Econômica, Produção da Cidade e Sistema de
+Planejamento.
+Já o PLCL 019/25 - PDUS - reforça a ideia de processo contínuo de planejamento, execução e gestão, colocando ênfase
+em evidências, monitoramento e avaliação contínua, resiliência climática e economia urbana.
+Em termos de estrutura, o PDUS parece caminhar de um plano “catálogo de programas” para um plano “estratégico e
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 3
+regulatório”, mais sintético em diretrizes centrais e fortemente articulado com leis complementares específicas. Abaixo
+uma análise comparativa:
+Eixo de Análise
+LC 434/1999 (PDDUA Atual)
+PLCL 019/25 (Proposto - PDUS)
+Concepção
+Legal
+Lei Híbrida:
+Contém tanto as diretrizes estratégicas
+quanto as regras detalhadas de regime urbanístico
+(índices, alturas, recuos) no mesmo texto e anexos
+Lei Estratégica:
+Define diretrizes, macrozonas e instrumentos.
+Remove as regras de edificação lote a lote, remetendo-as à
+LUOS (PLCL 020/25)
+Organização
+Espacial
+Baseada em 
+"Cidade Radiocêntrica", "Cidade
+Xadrez", etc.
+e Unidades de Estruturação Urbana
+(UEUs) como base de cálculo .
+Baseada em 
+3 Setores de Ocupação
+e 
+10 Macrozonas
+que
+coincidem com as Regiões de Planejamento, facilitando a gestão
+descentralizada.
+Estratégias
+7 Estratégias Estanques (Estruturação, Mobilidade, Uso
+do Solo, etc.) .
+4 Sistemas Estruturantes Transversais
+(Ecológico, Espaços
+Abertos, Infraestrutura, Socioeconômico) que operam
+simultaneamente sobre o território.
+Gestão e
+Monitoramento
+SMGP (Sistema Municipal de Gestão do Planejamento)
+focado na aplicação da lei e venda de solo criado
+SGC (Sistema de Gestão, Controle, Planejamento e
+Financiamento)
+focado em dados, indicadores de desempenho
+e inteligência territorial (CIT).
+Meio Ambiente
+Foco na proteção de áreas naturais específicas e
+licenciamento ambiental tradicional .
+Foco em 
+Resiliência Climática e Adaptação
+. Introduz
+conceitos de "Infraestrutura Verde" e "Áreas de Risco e
+Vulnerabilidade Ambiental" (ARVA) como elementos
+estruturantes.
+Áreas
+Especiais
+Projetos Especiais de Impacto Urbano (1º, 2º e 3º grau)
+e Áreas de Interesse Cultural
+Mantém Áreas de Interesse Cultural, mas introduz 
+Áreas
+Estruturadoras
+(ex: 4º Distrito, Orla) e 
+Unidades de
+Planejamento Local (UPL)
+baseadas no Orçamento
+Participativo.
+A transição da LC 434/99 para o PLCL 019/25 representa uma mudança de paradigma do "planejamento
+normativo detalhado" para o "planejamento estratégico adaptativo".
+1.2 Apontamentos e críticas ao PLCL nº 019 (PDUS)
+O PDUS apresentado pelo Executivo Municipal traz avanços em relação à modernização de estruturas espelhadas
+nos planos diretores mais modernos do país.
+Destacamos os seguintes pontos:
+Resiliência climática como princípio 
+- A incorporação expressa de resiliência urbana e climática. O texto
+coloca a adaptação às mudanças climáticas no centro do planejamento, superando a visão puramente
+preservacionista do PDDUA de 99;
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 4
+Segurança jurídica - 
+A previsão de proteção às legítimas expectativas (licenciamentos, normas em vigor) e
+de proteção do existente (reformas sem incidência plena de normas posteriores) é um avanço na perspectiva
+da segurança jurídica urbanística, reduzindo o contencioso e reforçando a previsibilidade regulatória;
+Planejamento Baseado em Evidências -
+A criação do Centro de Inteligência Territorial (CIT)
+institucionaliza o uso de dados para a tomada de decisão, reduzindo o "achismo" nas alterações urbana;
+Foco em mobilidade, habitação acessível e integração funções urbanas -
+O incentivo ao adensamento
+qualificado em eixos de transporte e centralidades, a promoção de uso misto e a integração entre moradia,
+emprego e transporte atendem diretamente às diretrizes do Estatuto da Cidade (redução de distâncias,
+combate à segregação socioespacial) e a princípios consolidados de planejamento urbano contemporâneo;
+Revalorização do Lago Guaíba e dos espaços públicos -
+O eixo específico de qualificação dos espaços
+públicos e de potencialização do Lago Guaíba sintetiza uma diretriz territorial clara, com forte apelo urbano,
+ambiental e econômico, e pode orientar projetos estruturantes de médio e longo prazo;
+A par das enormes transformações trazidas pela nova estrutura, há certos pontos de atenção que merecem
+observação, dentre os quais destaco:
+Normas muito programáticas, com baixa densidade regulatória imediata.
+As listas de estratégias e
+ações (arts. 9º a 13) são densas, porém ainda bastante programáticas. O desenho atual depende fortemente
+da LUOS e de planos setoriais para ganhar eficácia regulatória concreta;
+Restrições Ambientais vs. Direito de Propriedade: 
+A definição das Áreas de Risco e Vulnerabilidade
+Ambiental (ARVA) impõe restrições severas. É necessário verificar se o mapa do Anexo 1.1.1 está preciso
+para evitar judicialização em massa por proprietários que se sintam prejudicados sem a devida compensação
+clara.
+Assim, a presente proposta responde a uma exigência constitucional e legal e materializa a função social da
+cidade, assegurando que o desenvolvimento urbano de Porto Alegre ocorra de forma ordenada, justa, eficiente,
+sustentável e resiliente, em sintonia com os desafios contemporâneos das cidades brasileiras.
+2. Relatório-síntese do PLCL nº 020/25 (LUOS);
+O PLCL nº 020/25 institui a Lei de Uso e Ocupação do Solo (LUOS). Esta é a lei "operacional" que define o que pode ser
+construído e onde. Ela traduz as estratégias do PDUS em normas aplicáveis ao lote. Ela passa a ser o braço regulatório
+do novo Plano Diretor (PDUS), operacionalizando, no nível do lote e do projeto, as diretrizes estratégicas que o PDUS
+fixa no nível macro.
+As principais características, em síntese, são:
+Zoneamento Simplificado: 
+Substitui as centenas de regimes urbanísticos do PDDUA por apenas 16 Zonas
+de Ordenamento Territorial (ZOTs);
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 5
+Regime Urbanístico: 
+Define para cada ZOT o regime de atividades (o que funciona), coeficiente de
+aproveitamento (o quanto se constrói) e regime volumétrico (altura, recuos);
+Instrumentos de Gestão:
+Regulamenta operacionalmente a Outorga Onerosa do Direito de Construir
+(OODC), a Transferência do Direito de Construir (TDC) e o Estudo de Impacto de Vizinhança (EIV);
+Procedimentos: 
+Estabelece o rito do licenciamento urbanístico e do parcelamento do solo (loteamento,
+desmembramento), priorizando o meio digital.
+Tem-se, portanto, que a LUOS é o detalhamento das diretrizes fixadas no PDUS, é a materialização da intenção, de que
+forma os princípios serão aplicados na cidade. Modestamente, é afirmarmos que o PDUS é a “carta de boas intenções”,
+ou a “constituição urbanística”, e a LUOS a “regulação”, as “normas práticas”, de como a cidade se desenvolverá na
+prática.
+2.1 Análise sobre a separação da Lei de Parcelamento do Solo da Lei
+Complementar nº nº 434, de 1º de dezembro de 1999 (PDDUA);
+A separação proposta (Plano Diretor como estratégia versus LUOS como regulação) é tecnicamente robusta e
+politicamente estratégica e atende às melhores práticas sobre o tema.
+O Estatuto da Cidade (Lei Federal 10.257/01) não exige que o Plano Diretor contenha todas as regras de parcelamento
+e uso do solo em seu corpo, exigindo apenas que ele defina as diretrizes. A Constituição Federal (Art. 30, VIII) dá
+competência ao Município para legislar sobre o tema. Portanto, a separação é constitucional e legal.
+No modelo atual (LC 434/99), para alterar um índice construtivo de uma rua que mudou de perfil, é necessário alterar o
+Plano Diretor, o que exige um quórum qualificado e um processo legislativo complexo. Com a separação, a LUOS pode
+ser ajustada conforme a dinâmica da cidade exige, sem abalar os princípios macro do PDUS.
+A LC 434/99 tornou-se uma colcha de retalhos de emendas. A LUOS concentra as regras de "construção", facilitando a
+vida do cidadão, do empreendedor e da fiscalização.
+O perigo desta separação é a LUOS ser alterada via emendas parlamentares futuras que contradigam o PDUS.
+Exemplo: O PDUS diz que uma área é de "preservação" (Macrozonas 9 ou 10), mas uma alteração na LUOS aumenta o
+índice construtivo daquela ZOT. O Art. 143 do PDUS tenta mitigar isso exigindo compatibilidade, mas a vigilância
+legislativa será constante.
+Do ponto de vista estrutural e das boas práticas de planejamento, a separação é defensável e até desejável, desde que:
+o PDUS não seja esvaziado das diretrizes essenciais sobre parcelamento, uso e ocupação; a LUOS seja sempre lida
+como desdobramento e não como substituto do Plano Diretor.
+2.2 Apontamentos e críticas ao PLCL nº 020/25 (LUOS);
+Da leitura da LUOS é possível perceber a intenção de trazer mais segurança jurídica aos empreendedores e
+cidadãos em relação às normas definidoras urbanísticas, com simplicidade na linguagem, nos processos e clareza nos
+conceitos.
+Destacamos alguns pontos positivos que consideramos avanços, dentre os quais:
+A redução para 16 ZOTs elimina a complexidade das UEUs e subunidades do PDDUA, que geravam insegurança
+jurídica;
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 6
+A fórmula da Outorga Onerosa (Art. 106) introduz o "Fator de Planejamento" (FP), permitindo ao município cobrar
+mais ou menos contrapartida dependendo do interesse público na área (ex: incentivar habitação social ou
+desestimular adensamento em área de risco);
+O incentivo à fachada ativa (isenção de área computável para comércio no térreo) para a vitalidade urbana e
+segurança das ruas, corrigindo o efeito de "muros cegos" gerado pela legislação anterior;
+Sistema de parcelamento alinhado à Lei 6.766/79 e ao Estatuto da Cidade, ao conceituar parcelamento em
+loteamento, desmembramento e fracionamento;
+Licenciamento com foco em instrumentalidade e simplificação, ou seja, a lei deixa claro que o licenciamento deve
+eliminar formalidades desnecessárias; restringir exigências ao que esteja previsto em lei; integrar análise
+urbanística, edilícia e de impacto (EIV).
+Um ponto de atenção, a nosso ver, que deva ser observado em relação à LUOS é que dela pode surgir, embora
+esse não seja o desejo, uma complexidade sistêmica: dois grandes diplomas com anexos volumosos, acrescido de leis
+complementares conexas (regulação 
+a posteriori), 
+tornando difícil o acesso, no plano do usuário (técnico, cidadão,
+investidor, advogado), ao sistema urbano de Porto Alegre.
+Dessa forma, seria extremamente prudente e necessário a obrigação de que o Executivo mantenha um sistema
+digital unificado, em que o usuário consulte o lote e obtenha automaticamente: diretrizes da ZOT, parâmetros
+urbanísticos, sujeição a EIV/OODC, obrigações de parcelamento e destinação de áreas, com remissão clara e interativa
+às regulações.
+3. Análise do Texto Original - PDUS;
+O Projeto de Lei Complementar nº 019/25, que institui o Plano Diretor Urbano Sustentável (PDUS), representa um
+marco de maturidade no planejamento urbano de Porto Alegre. Ao analisarmos detidamente o texto original, percebe-se
+que a proposta abandona o caráter excessivamente regulatório e rígido da legislação de 1999 para abraçar uma
+concepção estratégica, dinâmica e adaptável. O PDUS não se limita a desenhar a cidade estática do presente, mas
+estabelece as bases normativas para a cidade do futuro, alicerçada na resiliência climática e na eficiência econômica.
+O texto apresenta uma arquitetura normativa bastante consistente com as tendências contemporâneas de planejamento
+urbano no Brasil e com as diretrizes do Estatuto da Cidade. Ele se organiza em torno de dois grandes eixos: de um lado,
+o Plano Estratégico, que define objetivos, princípios, modelo espacial e diretrizes territoriais; de outro, o arranjo de
+planejamento, gestão, controle e financiamento da política urbana, que dá musculatura institucional e operacional às
+opções de mérito adotadas.
+De forma geral, o projeto equilibra bem densidade técnica e legibilidade política: é um texto que se presta tanto a
+orientar a atuação do Executivo quanto a servir de referência para o controle do cidadão.
+3.1 Estrutura normativa;
+A estrutura normativa do PLCL nº 019/25 foi concebida para conferir perenidade às diretrizes estratégicas,
+separando-as das regras operacionais de construção. Essa divisão, uma inovação salutar em relação à Lei
+Complementar nº 434/99, garante que os grandes objetivos da cidade não fiquem reféns de alterações pontuais de
+índices construtivos.
+Do ponto de vista formal, o PDUS adota uma estrutura de “lei-quadro” moderna e clara. O Livro I – Plano
+Estratégico abre com disposições gerais que definem o plano como instrumento básico da política urbana, aplicável à
+totalidade do território municipal, e o conectam expressamente à Constituição Federal e ao Estatuto da Cidade. Em
+seguida, o Título II elenca objetivos amplos e atualizados – adaptação às mudanças climáticas, qualificação de espaços
+públicos, redução dos tempos de deslocamento, promoção da habitação acessível, dinamismo econômico, entre outros –
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 7
+que funcionam como norte para toda a regulação subsequente. Não se trata apenas de retórica programática: esses
+objetivos reaparecem, de maneira coerente, nas seções que tratam de modelo espacial, macrozoneamento,
+instrumentos urbanísticos e gestão.
+Dentro desse Livro I, merece destaque o Título do Modelo Espacial, que faz a ponte entre os objetivos abstratos e
+a organização concreta do território. O texto define que o Modelo Espacial se materializa por meio de três componentes
+centrais: (i) os Sistemas Estruturantes; (ii) o Modelo de Ocupação do Território; e (iii) o Macrozoneamento, que por sua
+vez se desdobra em macrozonas, áreas estruturadoras e Unidades de Planejamento Local. Essa hierarquia é importante
+porque evita que o plano se reduza a um mapa de zonas ou a uma lista de parâmetros edilícios; ele passa a ser, de fato,
+um sistema integrado de diretrizes, estruturas e recortes territoriais.
+O Livro II – Planejamento, Gestão e Execução da Política Urbana aprofunda essa lógica ao instituir o Sistema de
+Gestão, Controle, Planejamento e Financiamento Urbano (SGC), disciplinar o uso dos instrumentos urbanísticos
+(incluindo sua articulação com PPA, LDO e LOA) e estabelecer regras de monitoramento, revisão e financiamento da
+política urbana. Aqui, o plano deixa claro que não se trata de um “documento estático”, mas de um arranjo dinâmico.
+3.2 Sistemas estruturantes e macrozonas;
+O modelo espacial proposto supera a visão fragmentada das antigas estratégias isoladas ao instituir os Sistemas
+Estruturantes. Esta abordagem sistêmica permite que o planejamento incida sobre o território de forma transversal. O
+Sistema Ecológico e o Sistema de Espaços Abertos, por exemplo, deixam de ser vistos como entraves ao
+desenvolvimento para se tornarem a base da qualificação urbana. A integração entre o Sistema de Estrutura e
+Infraestrutura Urbana e o Sistema Socioeconômico reflete uma visão moderna de que o adensamento deve acompanhar
+a infraestrutura e a oferta de empregos, combatendo a cidade dormitório e reduzindo os deslocamentos diários.
+O texto faz questão de registrar que a instituição desses sistemas não configura, por si só, regime urbanístico nem
+impõe restrições diretas à propriedade, mas estabelece uma malha de referência para orientar planos, projetos e
+investimentos públicos e privados.
+O Sistema Ecológico é descrito como uma rede de elementos naturais e áreas verdes (bacias hidrográficas, Áreas
+de Estímulo à Infraestrutura Verde, Áreas de Recuperação de Corpos d’Água, Áreas de Risco e Vulnerabilidade
+Ambiental, Áreas Prioritárias de Proteção, unidades de conservação, entre outros), com objetivo de garantir
+biodiversidade, reduzir riscos ambientais e apoiar a adaptação climática. O Sistema de Espaços Abertos articula orla,
+praças, parques, percursos paisagísticos e áreas de interesse cultural, enfatizando a qualificação da paisagem e a
+fruição pública. O Sistema de Estrutura e Infraestrutura Urbana organiza vias, redes, equipamentos e serviços urbanos;
+e o Sistema Socioeconômico concentra centralidades, polos econômicos, áreas de desenvolvimento cultural e criativo
+etc.
+Essa abordagem é particularmente positiva por três motivos: primeiro, por colocar a questão ambiental e
+climática no centro da estrutura territorial, e não como um tema acessório; segundo, por reconhecer que mobilidade,
+espaços públicos, equipamentos e atividades econômicas formam uma malha integrada; e terceiro, por tratar esses
+sistemas como base para planos setoriais, operações urbanas consorciadas, planos locais e outros instrumentos que se
+apoiam neles.
+No que diz respeito às macrozonas, o PDUS as define como unidades territoriais de planejamento e gestão,
+correspondentes às Regiões de Gestão do Planejamento (RGP). Cada macrozona é listada com a relação de bairros que
+a compõem e acompanhada de objetivos específicos, que dialogam com suas características urbanas, ambientais e
+socioeconômicas. Além disso, o texto identifica áreas estruturadoras dentro das macrozonas (por exemplo, Área
+Central, 4º Distrito, Orla), que recebem um grau adicional de detalhamento, com objetivos próprios: miscigenação de
+usos, reforço de centralidades, requalificação urbana, valorização do patrimônio, promoção do turismo e da economia
+criativa, ampliação da habitação de interesse social, entre outros.
+Ao vincular as macrozonas às RGPs e garantir a representação dessas regiões no CMDUA, o PDUS articula de
+forma inteligente recortes territoriais de planejamento com recortes de gestão e participação social e corrige uma
+distorção histórica que dificultava a gestão descentralizada.
+A avaliação geral é de que a combinação entre sistemas estruturantes e macrozonas resulta em um Modelo
+Espacial robusto, capaz de orientar de forma clara o detalhamento posterior na LUOS e em planos locais.
+3.3 Instrumentos de gestão e participação social;
+Um dos maiores avanços do PLCL nº 019/25 reside na modernização dos instrumentos de gestão. A criação do
+Sistema de Gestão, Controle, Planejamento e Financiamento Urbano (SGC) institucionaliza a inteligência de dados na
+administração pública. A figura do Centro de Inteligência Territorial (CIT) promete substituir o planejamento intuitivo
+por um monitoramento contínuo baseado em indicadores técnicos reais, permitindo correções de rota ágeis e
+fundamentadas. Isso confere ao Plano Diretor a característica de um "instrumento vivo", capaz de responder às
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 8
+dinâmicas do mercado e às necessidades sociais em tempo real.
+O SGC opera em três níveis funcionais: (i) formulação de estratégias e diretrizes, incluindo a atualização
+permanente do PDUS e da LUOS; (ii) implementação da política urbana por meio de planos, programas e projetos; e (iii)
+monitoramento e avaliação com base em indicadores de desempenho urbano. A coordenação é atribuída à Secretaria
+Municipal de Meio Ambiente, Urbanismo e Sustentabilidade (Smamus), que assume papel de “órgão de cúpula”, com
+atribuições de coordenar o planejamento, padronizar a interpretação da legislação urbanística, integrar dados e
+sistemas de informação e gerir recursos vinculados à política urbana.
+No tocante à participação social, completam esse arranjo os órgãos colegiados e técnicos especializados: o Comitê
+dos Estudos de Impacto de Vizinhança (CEIV), o Comitê de Gerenciamento do Espaço Público (CGEP), o Centro de
+Inteligência Territorial (CIT), o próprio Conselho Municipal de Desenvolvimento Urbano Ambiental (CMDUA) e os
+órgãos setoriais da administração. O CEIV estrutura o fluxo de análise dos EIVs, produzindo pareceres conclusivos com
+medidas mitigadoras e compensatórias; o CGEP coordena intervenções em espaços públicos, buscando compatibilizar
+obras e ações com as diretrizes da política urbana; o CIT organiza dados e indicadores, permitindo um monitoramento
+baseado em evidências; e o CMDUA é qualificado expressamente como instância colegiada de participação social
+vinculada à gestão da política urbana, com competências de acompanhar o cumprimento do plano, zelar pela correta
+aplicação da legislação e integrar políticas setoriais.
+Em síntese, os instrumentos de gestão e participação social previstos no PDUS não apenas cumprem as
+exigências legais, como o fazem de forma sistêmica e atualizada, criando condições para que o plano deixe de ser uma
+norma “de prateleira” e se torne um processo contínuo de decisão, monitoramento e ajuste.
+4. Análise do Texto Original - LUOS;
+A Lei de Uso e Ocupação do Solo (LUOS), materializada no PLCL nº 020/25, traduz as diretrizes estratégicas do PDUS
+em normas operacionais claras e objetivas. A análise do texto revela um esforço hercúleo de simplificação normativa,
+substituindo o cipoal legislativo acumulado nas últimas décadas por um sistema lógico, transparente e de fácil
+aplicação, o que reduzirá drasticamente o Custo Brasil — ou melhor, o "Custo Porto Alegre" — para quem deseja
+empreender ou morar na cidade.
+Seu texto original destaca-se destaca pela capacidade de operacionalizar as diretrizes estratégicas do plano diretor,
+compondo um sistema de zoneamento, parâmetros urbanísticos, regras de parcelamento, licenciamento e instrumentos
+urbanísticos coerente, relativamente enxuto e em sintonia com o modelo espacial adotado. A LUOS não tenta
+“substituir” o PDUS; ao contrário, ela o pressupõe e o desdobra, com remissões constantes ao macrozoneamento, ao
+traçado do plano diretor e aos sistemas estruturantes.
+4.1 Arquitetura das Zonas de Ordenamento Territorial (ZOTs)
+O cerne da LUOS é o zoneamento por Zonas de Ordenamento Territorial (ZOTs). Logo no início, o projeto
+explicita que o zoneamento municipal é composto por 16 ZOTs, definidas em consonância com o macrozoneamento do
+PDUS e com diretrizes de desenvolvimento urbano específicas para distintas regiões da cidade. Cada ZOT é descrita em
+artigo próprio, combinando: (i) uma caracterização (predominância de usos, nível de transformação, interface com
+áreas ambientais ou culturais, papel na estrutura urbana); e (ii) uma finalidade (objetivos da regulação naquela zona:
+preservar características locais, promover miscigenação de usos, estimular centralidades, proteger ecossistemas,
+favorecer projetos estruturantes, etc.), com remissão aos anexos onde se detalham os padrões urbanísticos aplicáveis.
+Ainda que o texto não traga, no corpo da lei, uma classificação “por grupos”, a leitura sistemática permite
+identificar um gradiente bem desenhado:
+Tipo de
+Zona
+Característica Principal
+Exemplo de Aplicação
+ZOT 1 e 2
+Predominância residencial e preservação da morfologia existente. Baixa tendência de
+transformação.
+Bairros, jardins e áreas consolidadas.
+ZOT 6 e 7
+Áreas com oferta de emprego e infraestrutura, com potencial de adensamento
+moderado a alto.
+Eixos de transporte e centralidades de
+bairro.
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 9
+ZOT 12 e
+13
+Alto grau de miscigenação e transformação. Polos dinâmicos de desenvolvimento.
+Áreas como o 4º Distrito e grandes
+avenidas.
+ZOT 15 e
+16
+Foco na preservação ambiental e produção primária. Ocupação restrita.
+Extremo Sul e áreas de morros.
+Essa arquitetura normativa facilita a compreensão do cidadão sobre o que pode ser feito em seu terreno,
+reduzindo a margem para discricionariedade administrativa e, consequentemente, combatendo a insegurança jurídica.
+4.2 Parâmetros edilícios e urbanísticos (CA, gabarito, afastamentos,
+permeabilidade)
+O texto da LUOS acerta ao calibrar os parâmetros de ocupação com o conceito de "densidade orientada". O
+Coeficiente de Aproveitamento (CA) deixa de ser um número aleatório para se tornar uma ferramenta de financiamento
+da cidade. A distinção entre CA Básico e CA Máximo operacionaliza a Outorga Onerosa do Direito de Construir (OODC),
+garantindo que a valorização imobiliária gerada pelo adensamento retorne aos cofres públicos para investimento em
+infraestrutura e habitação social.
+Quanto ao gabarito e à altura, a LUOS articula o tema com o traçado do plano diretor e com os recuos. Em
+situações em que o traçado viário atinge o lote, o texto prevê regras específicas para cálculo de CA e taxa de
+permeabilidade, bem como limitações de altura em determinadas hipóteses (por exemplo, edificações limitadas a 9
+metros quando se aplica o coeficiente básico sobre a totalidade do terreno atingido pelo traçado). Nas zonas em geral, o
+gabarito máximo e as exigências de recuos constam do anexo correspondente à ZOT, o que permite calibrar a
+volumetria conforme a posição da zona na hierarquia urbana (áreas de transformação, áreas estáveis, áreas de proteção
+etc.).
+Os recuos laterais e de fundos são definidos como afastamentos mínimos obrigatórios em relação às divisas,
+calculados proporcionalmente à altura da edificação (por exemplo, 18% da altura em determinadas situações),
+enquanto o recuo de jardim é descrito como afastamento frontal voltado à qualificação do espaço público, admitindo
+área verde, transição, fruição e ampliação de calçada. A lei também introduz o conceito de Referência de Nível (RN),
+que confere clareza técnica à medição da altura das edificações, e disciplina a taxa de permeabilidade como proporção
+mínima de solo que deve permanecer apto à infiltração de água.
+No conjunto, a disciplina de CA, gabarito, recuos e permeabilidade se mostra tecnicamente consistente e alinhada
+ao PDUS: adensamento maior em zonas com melhor infraestrutura e estratégia de transformação; volumetria mais
+controlada em áreas residenciais consolidadas e de interface ambiental; exigências de permeabilidade compatíveis com
+a agenda de drenagem e adaptação climática; e tratamento cuidadoso das situações de lote atingido por traçado viário.
+4.3 Regime de atividades e EIV/EIA
+No que tange aos usos, a LUOS aposta em um regime de atividades amarrado às ZOTs, definindo que, para cada
+zona, haverá um conjunto de atividades permitidas, permissíveis e vedadas, conforme matriz constante em anexo. As
+atividades são classificadas segundo seu potencial impacto urbanístico e a compatibilidade com a infraestrutura
+instalada, o que dialoga com a lógica do Estatuto da Cidade de combinar liberdade de iniciativa com a função social da
+propriedade e da cidade. O texto prevê, ainda, mecanismos de flexibilidade controlada: possibilidade de autorizar
+atividades não previstas expressamente quando se trate de reciclagem de uso em edificação existente, inventariada ou
+tombada, ou em situações de fronteira entre ZOTs; e autorização por similaridade quando uma atividade nova for
+compatível com aquelas já admitidas na zona.
+A lei trata também, de forma detalhada, do Estudo de Impacto de Vizinhança (EIV). Para os empreendimentos de
+maior porte, o Estudo de Impacto de Vizinhança (EIV) é consolidado como o principal instrumento de mediação entre o
+investimento privado e o bem-estar coletivo.
+O PLCL nº 020/25 define com clareza o conteúdo do EIV e assegura que as medidas mitigadoras e compensatórias
+sejam proporcionais e efetivas, formalizadas em Termo de Compromisso. O procedimento é estruturado com atribuições
+claras para o CEIV: acompanhamento do processo, exigência de informações complementares, realização de análise
+técnica e emissão de parecer conclusivo antes da audiência pública. Esse parecer deve explicitar de modo objetivo as
+medidas mitigadoras e compensatórias a cargo do empreendedor, vinculando o licenciamento ao cumprimento de tais
+condicionantes.
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 10
+Importante ainda a regra segundo a qual o EIV pode ser dispensado quando o empreendimento já for objeto de
+Estudo de Impacto Ambiental (EIA/RIMA) ou documento equivalente que contemple integralmente os conteúdos
+exigidos pela LUOS. Essa solução evita duplicidade de estudos e reforça a integração entre a política urbanística e a
+política ambiental, em linha com o Estatuto da Cidade, que admite o uso articulado de instrumentos de avaliação de
+impacto.
+Dessa forma, a legislação protege a vizinhança sem inviabilizar o desenvolvimento, criando um ambiente de
+negócios previsível e seguro.
+5. SÍNTESE DAS DELIBERAÇÕES POR EIXO TEMÁTICO
+A complexidade da revisão do Plano Diretor Urbano Sustentável (PDUS) e da Lei de Uso e Ocupação do Solo (LUOS)
+exigiu, acertadamente, a divisão dos trabalhos desta Comissão Especial em eixos temáticos, conforme preconiza o Art.
+63-B do Regimento Interno desta Casa. Esta metodologia permitiu um aprofundamento técnico e político sobre matérias
+específicas, garantindo que cada dimensão da cidade — social, ambiental, cultural, econômica e de mobilidade — fosse
+analisada com a devida acuidade.
+Cabe a esta Relatoria-Geral, neste momento processual, a tarefa de consolidar as visões setoriais, avaliando a
+compatibilidade das deliberações das Relatorias Temáticas com a espinha dorsal dos projetos enviados pelo Executivo.
+O objetivo é assegurar que o texto final da lei mantenha sua coerência interna, evitando antinomias ou fragmentações
+que comprometam a aplicabilidade das normas urbanísticas.
+5.1 Eixo I – Desenvolvimento Social e Cultural;
+O Eixo Temático I, sob a relatoria da nobre Vereadora Claudia Araújo, debruçou-se sobre a dimensão humana e
+cidadã do planejamento urbano. A matéria abrange dispositivos essenciais para a qualidade de vida, a inclusão social e
+a identidade cultural de Porto Alegre.
+No PLCL nº 019/25 (PDUS), a análise recaiu sobre os artigos que tratam dos princípios de justiça espacial e
+inclusão (Arts. 3º e 4º), dos objetivos de qualificação dos espaços públicos (Arts. 8º e 10), da redução do custo da
+moradia (Art. 12), bem como dos sistemas estruturantes de Espaços Abertos (Arts. 22 a 24) e Socioeconômico (Arts. 53
+a 57), incluindo a complexa temática da Regularização Fundiária e do Reassentamento (Arts. 204 a 206). Já no PLCL nº
+020/25 (LUOS), o escopo abrangeu as normas de parcelamento do solo (Arts. 31 a 43), fundamentais para a
+configuração dos espaços públicos e equipamentos comunitários.
+A análise do Parecer do Eixo Temático I revela um alinhamento louvável com a concepção estratégica proposta
+pelo Executivo. A Relatoria Temática compreendeu que o Plano Diretor deve operar como um instrumento
+macroestratégico, evitando descer a minúcias regulatórias que engessariam a gestão da cidade ou que invadiriam a
+seara de planos setoriais específicos.
+As análises realizadas sobre as emendas buscam preservar a coerência entre o caráter estratégico do PDUS –
+como instrumento básico da política urbana – e o papel operacional da LUOS, rejeitando alterações que desorganizem
+essa arquitetura e acolhendo proposições que a reforçam. Em linhas gerais, o parecer temático mostra-se convergente
+com os objetivos do desenvolvimento social e cultural expressos no texto original dos projetos, alinhando-se também às
+diretrizes do Estatuto da Cidade relativas à função social da cidade e da propriedade, à gestão democrática e à
+promoção da justiça social.
+5.1.1 Eixo I - Emendas e Subemendas;
+O trabalho da Relatoria Temática no enfrentamento das emendas apresentadas foi cirúrgico e técnico. Observa-se
+um critério claro de seleção: acolheram-se proposições que agregam valor cultural e social sem desfigurar o
+planejamento, e rejeitaram-se aquelas que criavam burocracia excessiva, insegurança jurídica ou que tentavam
+transformar o Plano Diretor em uma colcha de retalhos de demandas corporativas ou localizadas.
+No âmbito da LUOS (PLCL 020/25), destaca-se a aprovação da Emenda nº 56 (com Subemenda), que introduz a
+obrigatoriedade de obras de arte em grandes edificações. Esta medida, inspirada em legislações de vanguarda, fomenta
+a cultura local e qualifica a paisagem urbana sem onerar os cofres públicos, utilizando a força do mercado imobiliário
+para democratizar o acesso à arte. Da mesma forma, a rejeição da Emenda nº 66, que visava impedir a conversão de
+áreas públicas em pecúnia, foi acertada. Destaque também para a rejeição da Emenda nº 49, por exemplo, que afastava
+da proposta a possibilidade de redução do percentual de área pública nos planos locais e de pormenor, mantendo essa
+faculdade não apenas para empreendimentos de HIS. O parecer registra que tal limitação “contraria a lógica
+estratégica do PDUS”, pois reduziria o leque de instrumentos de política urbana disponíveis para ajustes finos em
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 11
+contextos territoriais distintos, especialmente em planos locais de reestruturação urbana.
+No tocante ao PDUS (PLCL 019/25), a análise das emendas seguiu a lógica da "preservação da estratégia". Foram
+rejeitadas diversas emendas que tentavam inserir políticas setoriais detalhadas no corpo do Plano Diretor (como
+agricultura urbana detalhada ou regras específicas para um único bairro), o que desvirtuaria a natureza da lei. Por
+outro lado, o acolhimento da Emenda nº 379 (com Subemenda), referente à implementação de áreas de lazer aos finais
+de semana, demonstra sensibilidade para com o uso lúdico da cidade, ajustando a redação para não criar despesas sem
+prévia análise de impacto, respeitando a responsabilidade fiscal.
+Abaixo, apresento o quadro consolidado das deliberações deste Eixo, as quais esta Relatoria-Geral adota
+integralmente:
+Instrumento
+Emendas
+Aprovadas
+(Acolhidas)
+Emendas Rejeitadas
+Fundamento da Deliberação do
+Relator Geral
+LUOS
+Nº 56 (c/
+Subemenda 01):
+Arte em
+edificações.
+Nº 102:
+Ajustes
+pontuais.
+Nº 49, 66, 75, 79, 103:
+Tentativas
+de restringir a flexibilidade na gestão
+de áreas públicas ou conceitos que
+geram insegurança jurídica.
+Ratificada.
+As aprovações
+qualificam a ambiência urbana. As
+rejeições evitam o engessamento da
+gestão territorial e a ineficiência na
+destinação de áreas públicas.
+PDUS
+Nº 06 (c/
+Subemenda 01),
+13, 75, 103, 108,
+244:
+Ajustes de
+redação e inclusão
+de diretrizes
+gerais.
+Nº 379 (c/
+Subemenda):
+Lazer aos finais de
+semana.
+Nº 40, 51, 61, 64, 68, 161, 181,
+232, 258, 279, 342, e outras:
+Propostas que inseriam regras de
+planos setoriais, criavam amarras
+burocráticas para ZEIS ou
+desvirtuavam a estratégia macro.
+Ratificada.
+A rejeição em bloco de
+emendas que tentavam transformar
+o PDUS em lei regulamentar
+detalhada ou que criavam obrigações
+orçamentárias indevidas é vital para
+a higidez do Plano.
+Em síntese, o padrão decisório do Eixo I evidencia um critério consistente: acolher emendas que aperfeiçoem a
+redação, ampliem a conexão entre desenvolvimento social, cultura e espaço público ou fortaleçam instrumentos já
+previstos no PDUS e na LUOS, e rejeitar aquelas que desestruturam o modelo territorial, engessam instrumentos
+urbanísticos, repetem conteúdos setoriais ou se afastam do nível de abstração adequado a um plano diretor.
+5.1.2 Eixo I - Conclusão e ajuste redacional
+Após detida análise do Parecer do Eixo Temático I, esta Relatoria-Geral conclui que o trabalho desempenhado
+pela Relatora Temática está em perfeita consonância com os princípios constitucionais da política urbana e com as
+diretrizes do Estatuto da Cidade.
+A interpretação dada às normas de Desenvolvimento Social e Cultural reforça a visão de uma cidade que busca
+equilibrar o desenvolvimento econômico com a justiça social. A manutenção dos textos originais nos pontos cruciais —
+como a flexibilidade na definição de ZEIS e a possibilidade de conversão de áreas públicas — garante ao Executivo as
+ferramentas necessárias para gerir a cidade real, dinâmica e em constante mutação.
+Não se identificaram antinomias ou contradições entre as emendas aprovadas no âmbito deste Eixo e a estrutura
+normativa geral dos PLCLs 019/25 e 020/25. As subemendas apresentadas pela Relatora Temática foram precisas em
+Relatório. 1009172 SEI 118.00438/2025-28 / pg. 12
+corrigir vícios de iniciativa ou inadequações técnicas, dispensando, portanto, novos ajustes redacionais por parte desta
+Relatoria-Geral quanto ao mérito das proposições.
+Encaminhamento: Diante do exposto, no que tange ao Eixo I – Desenvolvimento Social e Cultural, esta Relatoria-
+Geral 
+OPINA PELA MANUTENÇÃO INTEGRAL
+do parecer da Relatoria Temática, incorporando ao texto final da lei
+as emendas e subemendas aprovadas, e ratificando a rejeição das demais, por entender que tal encaminhamento é o
+que melhor atende ao interesse público e à técnica legislativa urbanística.
+5.2 Eixo II – Ambiente Natural
+O Eixo Temático II, sob a relatoria do Vereador Ramiro Rosário, debruçou-se sobre a interseção crítica entre o
+desenvolvimento urbano e a preservação ambiental. A análise abrangeu tanto as diretrizes estratégicas de resiliência e
+adaptação climática no PDUS (PLCL nº 019/25) — especificamente os Arts. 8º (Objetivos), 9º (Ação Climática) e o
+regramento do Sistema Ecológico — quanto a tradução paramétrica dessas diretrizes na LUOS (PLCL nº 020/25).
+A Relatoria Temática adotou uma premissa estruturante para ambos os projetos: a de que a proteção ambiental
+em uma metrópole não se alcança através de restrições subjetivas ou do abandono de território, mas sim através de
+soluções de engenharia, infraestrutura adequada e parâmetros urbanísticos objetivos.
+No PDUS, a Relatoria buscou expurgar dispositivos qu

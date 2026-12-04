@@ -1,0 +1,2841 @@
+PROCESSO 001.014585.09.0.00000 
+1 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+LAUDO DE AVALIAÇÃO 
+LA_043_2026 
+ SOLICITAÇÃO 
+Unidade demandante: Coordenação Técnica Legislativa - DAL/SMGG 
+Objetivo / Finalidade da Avaliação: Valor de mercado / Regularização Fundiária 
+ IMÓVEL OBJETO 
+Endereços: 
+Av. Benno Mentz, nºs 513 a 561 
+Pça. Walter Schultz, nºs 50 a 110 
+Bairro (Setor/Quarteirão) - SMF: Vila Ipiranga (00019 / 0112) 
+Lote Fiscal(s) /Inscrição(s): 
+0.00188957.000 / 2200848; 0.00188958.000 / 2200856; 
+0.00188959.000 / 2200864; 0.00188960.000 / 2200872; 
+0.00188963.000 / 2200902; 
+0.00146677.000 / 1033581; 0.00146678.000 / 1033603; 
+0.00146679.000 / 1033611; 0.00146680.000 / 1033638; 
+0.00146681.000 / 1033646; 0.00146682.000 / 1033654. 
+Finalidade(s) Imóvel(s) - SMF: Terrenos 
+Área Territorial Total – conf. Levantamento 
+Topográfico: 
+3881,14 m² (dividido em 12 lotes) 
+Matrícula (s) nº: 
+40.366 do RI da 4ª zona de Porto Alegre (DOC SEI 4994966) 
+131.428 do RI da 4ª zona de Porto Alegre (DOC SEI 4994995) 
+ ANÁLISE VALOR DE MERCADO 
+Unidade responsável: Equipe de Avaliações – EAV (DAI/RM/SMF) 
+Técnico responsável: Arq. Fernanda Lazzari Costi – CAU A57986-6 
+Método de Avaliação: Método Comparativo Dados de Mercado - ABNT NBR 14.653-2 
+Modelo de Avaliação utilizado: MOD_V_TER_Z2_013E 
+ CONCLUSÃO TÉCNICA 
+Valores de Mercado (somente terrenos): 
+R$ 1.634.000,00 (um milhão seiscentos e trinta e quatro mil 
+reais) 
+Referência: Março/26 
+PROCESSO 001.014585.09.0.00000 
+2 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+1. SOLICITAÇÃO 
+1.1 CONSIDERAÇÕES INICIAIS 
+O presente Laudo de Avaliação foi elaborado por esta Equipe de Avaliações (EAV) com a 
+finalidade de inferir os valores de mercado dos imóveis objetos – Próprios Municipais, para fins de 
+regularização fundiária e urbanística (Despacho PPDP-PGM – Doc. SEI 16096687), conforme solicitado no 
+Despacho – GS - SMAP (DOC SEI 19473973) e reiterado no Despacho PPDP-PGM – Doc. SEI 20646462. 
+Face solicitação de atualização (Despacho CTLEGIS-SMGG - Doc. SEI 36895439), informamos 
+que este Laudo de Avaliação substitui o anterior (Laudo 168/2023 – Doc. SEI 25162283). 
+2. IMÓVEL OBJETO 
+2.1 DESCRIÇÃO DOS IMÓVEIS 
+Além das informações contidas no processo, será utilizada a Descrição do Imóvel, com suas 
+características físicas, de localização e de utilização, bem como o registro fotográfico realizado por ocasião 
+da vistoria feita aos imóveis em 10/10/2022, pela EVDP-DDA, constantes nos Relatórios de Vistoria – 
+RV_166_2022 e RV_167_2022, respectivamente, conforme DOCS SEI 20883652 e 20883683. 
+Salientamos que foi adicionado ao processo Planta de Levantamento Topográfico com área total 
+diversa da área cadastral e matriculada, além disso, consta no levantamento a área individual de cada um 
+dos 12 lotes. Portanto, para este laudo de avaliação, serão adotadas as áreas informadas no levantamento 
+topográfico: 
+ÁREA TOTAL = 3881,14m² 
+LOTE AREA (m²) 
+1 808,89 
+2 367,83 
+3 229,84 
+4 359,66 
+5 148,88 
+6 208,30 
+7 163,34 
+8 62,77 
+9 70,16 
+10 178,80 
+11 459,27 
+12 823,40 
+PROCESSO 001.014585.09.0.00000 
+3 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+3. ANÁLISE VALOR DE MERCADO 
+3.1 DIAGNÓSTICO DE MERCADO 
+Analisando a conjuntura econômica e a influência no setor, o mercado imobiliário expandiu a partir 
+de 2009 e acelerou em 2010. Segundo dados da Associação Brasileira das Entidades de Crédito 
+Imobiliário e Poupança (Abecip), em 2012, foram R$ 82,8 bilhões. O recorde ocorreu em 2013, com R$ 
+109,2 bilhões e 529,8 mil imóveis financiados. 
+A partir daí a economia começou a dar sinais de desaquecimento e começou um novo cenário 
+com uma curva descendente, principalmente em 2015. Com incertezas políticas, houve inversão: juros 
+mais altos e crédito mais escasso. O PIB da construção, divulgado pela Câmara Brasileira da Indústria da 
+Construção (CBIC), recuou fortemente em 2014 (-2,1%), em 2015 (-9%), em 2016 (-10%), em 2017 (-
+9,2%) e em 2018 (-3,8%). 
+Porém, em 2019, mesmo o índice FipeZap, não registrando melhora nos preços de 
+empreendimentos comerciais e residenciais, o financiamento imobiliário cresceu, tanto para pessoas 
+físicas, como para as incorporadoras. O Registro de Imóveis do Brasil, com dados de cartórios, também 
+apontou alta do número de registros de compra e venda de imóveis. O IGMI-C (Índice Geral do Mercado 
+Imobiliário – Comercial) e o INCC (Índice Nacional da Construção Civil) apresentaram pequena reação e, 
+segundo o IBGE, o PIB da Construção Civil apresentou um aumento de 0,3% em 2019, rompendo com o 
+ciclo anterior. 
+A partir do ano de 2020 o mercado apontou com o aumento de vendas on-line, conforme informa o 
+site eletrônico VisaSoft, e maior oferta de financiamento com a redução da taxa Selic. Dados da CBIC 
+apontaram para um aumento de 27,1% das vendas de imóveis no primeiro trimestre de 2021 em 
+comparação com o mesmo período do ano anterior. Os estoques, por outro lado, caíram 14,8%, atingindo 
+o patamar mais baixo já registrado desde janeiro de 2016. Segundo a CBIC, apesar das vendas em alta, 
+muitos projetos foram adiados por causa do aumento nos custos de construção. Como consequência, os 
+estoques não foram repostos para atender a procura dos consumidores. 
+Este comportamento se manteve em 2022, conforme relatório do terceiro trimestre da CBIC
+1
+, de 
+janeiro a setembro houve estabilidade no volume de unidades vendidas, com elevação de 0,1%, 
+demonstrando a resiliência do mercado. Porém, não houve expansão nos lançamentos, impactando o 
+volume de vendas. A queda de lançamentos do terceiro trimestre de 2022 foi de 17,3%, quando 
+comparado com o mesmo período de 2021, e com queda acumulada no período de janeiro a setembro de 
+8,5%. 
+1
+Dado retirado do site da CBIC, em 10 de janeiro de 2023. Fonte: 
+<http://www.cbicdados.com.br/media/anexos/MERCADO_IMOBILI%C3%81RIO_NACIONAL_3_TRIMESTRE_2022.pdf>. 
+PROCESSO 001.014585.09.0.00000 
+4 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Em uma pesquisa desenvolvida pela Brain Inteligência Estratégica e Abrainc, 82% das 
+construtoras e incorporadoras elegeram como maior vilão de 2022 o custo dos materiais de construção, o 
+qual juntamente com o aumento da taxa de juros e da mão de obra refletiu no aumento dos preços dos 
+imóveis, atrelado a alta instabilidade e da desaceleração da atividade econômica, com o PIB saindo de um 
+crescimento anual de cerca de 3% em 2022 para menos de 1% em 2023
+2
+. O Banco Mundial qualificou a 
+des aceleração em andamento no Brasil como “acentuada”, com forte contração do investimento em 2023, 
+em quadro de alta nos juros pelo banco central local para conter a inflação. 
+A expectativa das incorporadoras era de que a demanda por moradias continuasse elevada em 
+2023 e com expectativa que a taxa básica de juros voltasse a cair lentamente afetando diretamente a 
+confiança dos negócios e os investimentos, segundo o Banco Mundial
+3
+. Após um ciclo de corte iniciado em 
+agosto de 2023, a taxa voltou a subir devido a pressões inflacionárias, atingindo 15% ao ano no início de 
+2026. 
+Segundo projeções da CBIC, vendas totais de imóveis devem crescer cerca de 10% em 2026 no 
+Brasil
+4
+, impulsionadas pela continuidade da demanda por habitação e liquidez de mercado — mesmo em 
+um cenário de juros ainda elevados. Essa expectativa considera que, apesar das taxas de juros (como a 
+Selic) permanecerem em patamares historicamente altos, a demanda por moradia própria e o contingente 
+de compradores nas classes média e baixa devem sustentar o ritmo de negócios. 
+As recentes enchentes no Rio Grande do Sul, que ocorreram em maio de 2024, apresentaram 
+uma série de desafios para o mercado imobiliário. Além dos danos materiais e do impacto direto nas 
+propriedades, os efeitos se estendem à percepção do mercado, às decisões de investimento e às 
+tendências de moradia, que geraram um aumento na procura por imóveis para locação
+5. 
+Segundo pesquisa da Startup imobiliária Loft, feita com base em dados da Prefeitura Municipal de 
+Porto Alegre, a venda de imóveis caiu 55% na capital em maio de 2024. No período, foram vendidos 796 
+imóveis, ante 1.768 no mês anterior. O levantamento mostra que as vendas foram afetadas tanto em áreas 
+de risco quanto em bairros mais distantes do Guaíba
+6
+. Já em junho de 2024, a s imobiliárias registraram 
+um expressivo crescimento da procura por imóveis e a procura por apartamentos disparou 40,2% na 
+comparação com maio, como mostra o levantamento da Loft
+7
+. 
+2
+Dado retirado do site, em 10 de janeiro de 2023. Fonte: < https://imobireport.com.br/certezas-e-tendencias-do-mercado-
+imobiliario-para-2023/> 
+3
+Dado retirado do site, em 10 de janeiro de 2023. Fonte: <https://www.estadao.com.br/economia/banco-mundial-
+crescimento-brasil-08-> 
+4 Dado retirado do site, em 11 de fevereiro de 2026. Fonte: < https://www.registrodeimoveis.org.br/mercado-imobiliario-
+projeta-recuperacao-para-2026>. 
+5 
+Dado retirado do site, em 03 de janeiro de 2025. Fonte: < https://guaiba.com.br/2025/01/21/capital-tem-reducao-de-47-
+nas-vendas-de-imoveis-em-2024-diz-pesquisa/ > 
+6 
+Dado retirado do site, em 09 de agosto de 2024. Fonte: <https://gauchazh.clicrbs.com.br/colunistas/marta-
+sfredo/noticia/2024/06/com-enchente-venda-de-imoveis-cai-55-em-porto-alegre-em-maio-clxuuqi0k004q015mnf8hposn.html>. 
+7 
+Dado retirado do site, em 09 de agosto de 2024. Fonte: <https://gauchazh.clicrbs.com.br/colunistas/marta-
+sfredo/noticia/2024/07/depois-de-despencar-na-enchente-procura-por-imoveis-dispara-402-em-porto-alegre-
+clyztuwcq00gs0162lz6n0r9z.html>. 
+PROCESSO 001.014585.09.0.00000 
+5 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Especialistas do setor imobiliário acreditam que a demanda por imóveis em regiões menos 
+propensas a alagamento continuará a crescer. Segundo o relatório da Fundação Getúlio Vargas (FGV), o 
+mercado de construção sustentável no Brasil deve crescer, impulsionado pela crescente conscientização 
+sobre as mudanças climáticas e a necessidade de adaptação às novas realidades ambientais
+8
+. 
+O mercado imobiliário de Porto Alegre encerrou o ano de 2025 apresentando um cenário de 
+estabilidade, consolidando uma recuperação estratégica após os desafios climáticos e econômicos do ano 
+anterior. Seg undo a pesquisa Panorama do Mercado Imobiliário, elaborada mensalmente pelo Sinduscon -
+RS , em parceria com a Alphaplan Inteligência em Pesquisas e a Órulo
+9
+, embora o volume de unidades 
+comercializadas tenha registrado uma leve retração de 5,9%, totalizando 4.225 unidades, o Valor Geral de 
+Vendas (VGV) manteve o patamar de R$ 4,8 bilhões, o que evidencia uma valorização real nos preços 
+médios dos imóveis na capital. 
+O destaque do período foi o veemente crescimento nos lançamentos, que saltaram 17,3% em 
+unidades e expressivos 50% em VGV, atingindo a marca de R$ 3,9 bilhões. Esse movimento reflete a 
+retomada de projetos anteriormente represados pelas enchentes de 2024 e demonstra a renovada 
+confiança das i ncorporadoras na economia local. Com o estoque encerrando o ano em 5.227 unidades e 
+um VGV de R$ 8,8 bilhões, o setor sinaliza uma trajetória de expansão fundamentada na expectativa de 
+redução das taxas de juros para 2026, fator que deve ampliar o acesso a o financiamento e sustentar a 
+tendência de crescimento sustentável do mercado imobiliário gaúcho. 
+Em 2026, incorporadoras de Porto Alegre já projetam estabilização no segmento de alto padrão, 
+ajustando o ritmo de novos lançamentos à absorção do estoque exi stente. Isso indica que nichos mais 
+sofisticados devem entrar em um ciclo de equilíbrio entre oferta e demanda, com menos volatilidade nos 
+preços e maior foco em qualidade de produto
+10
+. 
+3.2 METODOLOGIA DE AVALIAÇÃO 
+Utilizou-se na avaliação do imóvel o Método Comparativo de Dados de Mercado, definido como 
+aquele pelo qual o valor de um bem é determinado por comparação com outros de características 
+semelhantes, através de tratamento técnico dos atributos dos elementos comparáveis, constituintes da 
+amostra utilizada. 
+8 
+Dado retirado do site, em 09 de agosto de 2024. Fonte: <https://blog.tgd.eng.br/o-mercado-imobiliario-de-porto-alegre-
+uma-analise-pos-enchentes>. 
+9 
+Dado retirado do site, em 28 de janeiro de 2026. Fonte: < https://sinduscon-rs.com.br/24260-2/ > 
+10 Dado retirado do site, em 11 de fevereiro de 2026. Fonte:< 
+https://www.jornaldocomercio.com/economia/2026/02/1236056- incorporadoras-preveem-estabilidade-no-mercado-imobiliario-de-
+luxo-em-2026.html> 
+PROCESSO 001.014585.09.0.00000 
+6 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+3.3 AVALIAÇÃO DO IMÓVEL OBJETO 
+3.3.1 Aplicação Método Comparativo 
+Efetuou-se uma pesquisa junto às imobiliárias e às transações através das guias de ITBI (Imposto 
+sobre a Transmissão de Bens Imóveis), sendo utilizadas aquelas em que houve convergência entre o valor 
+declarado e o estimado pela Secretaria Municipal da Fazenda, nas quais foi considerado o valor declarado 
+para a transação. Formou-se, então, uma amostragem aleatória constituída por 767 imóveis com 
+características e localização próximas ao avaliando e que foram ofertados ou comercializados no mercado 
+imobiliário entre janeiro de 2021 e dezembro de 2024. No caso de eventual existência de edificações nos 
+dados da amostra, estas foram desconsideradas na medida em que, na data da coleta do dado, os imóveis 
+foram ofertados ou negociados como territoriais. Ver ANEXO I - BANCO DE DADOS E 
+GEOPOSICIONAMENTO DA AMOSTRA. 
+Os elementos amostrais tomados como referência, embora comparáveis ao imóvel avaliando, 
+possuem características distintas devido à típica heterogeneidade do produto oferecido pelo mercado de 
+imóveis. Torna-se imprescindível, então, a homogeneização dos dados amostrais. Entende-se por 
+homogeneização o tratamento dispensado aos dados objetivando retirar as discrepâncias existentes entre 
+as características de cada imóvel tomado como referência as do imóvel avaliando. A fim de que se alcance 
+um grau maior de precisão nos trabalhos avaliatórios a NBR 14653-2:2011, Norma Brasileira de Avaliação 
+de Bens - Imóveis Urbanos, recomenda que a homogeneização deve ser baseada em processos de 
+inferência estatística, ao invés de utilizar fatores determinísticos e ponderações de ordem subjetiva, que 
+implicam em uma sensível perda do nível de precisão dos trabalhos avaliatórios. 
+O mercado imobiliário não se vincula diretamente a índices econômicos e não segue um mesmo 
+padrão em toda a cidade. Sendo assim, o comportamento das variáveis explicativas do valor apresenta 
+oscilações diferenciadas em regiões distintas e em determinados intervalos de tempo, as quais podem 
+contribuir de forma variada no preço final dos imóveis, de acordo com suas peculiaridades. Portanto, 
+empregou-se a regressão múltipla para a homogeneização dos dados. Esta é a técnica adequada quando 
+se deseja estudar o comportamento de uma variável, dita dependente, em relação a outras variáveis, ditas 
+independentes, que são responsáveis por sua formação. 
+3.3.2 Variáveis 
+Como variável dependente [VTOTAL] utilizou-se o valor total dos lotes expresso em R$ (Reais) e 
+as variáveis independentes que se mostraram mais significativas, a nível estatístico, para a formação do 
+valor do imóvel em análise foram: 
+PROCESSO 001.014585.09.0.00000 
+7 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+ Ano [2022], [2023] e [2024]: variáveis do tipo dicotômicas que identificam o ano em que cada 
+elemento foi pesquisado, ou seja, corresponde à época em que foi coletada a informação de 
+preço. 
+[2022] = 1, se o dado é de 2022 
+[2023] = 1, se o dado é de 2023 
+[2024] = 1, se o dado é de 2024 
+[2022], [2023] e [2024] = 0, se o dado é de 2021 
+ Fonte [FON]: variável do tipo dicotômica que indica se o imóvel foi negociado ou ofertado. 
+Imóvel Ofertado = 1; Imóvel Negociado = 0. 
+ Região Homogênea [RH]: Variável que visa identificar a região onde se situam os imóveis, ou 
+seja, busca descrever a sua localização na data da coleta da informação. Esta variável 
+identifica as diferentes características da terra existente no solo urbano da cidade. É 
+proveniente de uma setorização que foi elaborada pela equipe da Planta Genérica de Valores, 
+da Secretaria Municipal da Fazenda (SMF), para a cidade de Porto Alegre e apresentada no 1º 
+COBRAC (Congresso Brasileiro de Cadastro Técnico Multifinalitário no ano de 1994) e 
+constantemente atualizada. Na medida em que estão sendo atualizadas as Regiões 
+Homogêneas, os dados possuem os seus respectivos valores de RH correspondentes à época 
+da coleta da informação. 
+RH = 380  imóvel em região de alta valorização. 
+RH = 04  imóvel em região de baixa valorização. 
+ Índice de Aproveitamento [IAPOND]: Variável quantitativa oriunda do Anexo 6 do Plano 
+Diretor de Desenvolvimento Urbano Ambiental de Porto Alegre (L.C. 434/99 atualizada e 
+compilada até a L.C. 667/ 11, incluindo a L.C.646/10), referente ao fator que, multiplicado pela 
+área líquida de terreno, define a área de construção adensável. Esta variável leva em 
+consideração a ponderação de diferentes índices existentes no lote, de acordo com as 
+respectivas áreas. 
+ Área Territorial Total [ATTOTAL]: variável quantitativa que indica a área territorial dos imóveis 
+coletados, em metros quadrados (m²). 
+3.3.3 Equação Modelo Estatístico 
+O modelo de regressão que melhor se ajustou aos dados da amostra é transcrito a seguir: 
+Modelo Nº de dados Equação 
+MOD_V_TER_Z2_
+013E 
+767 
+VTOTAL = 796,3104 * 1,1114 ^ 2022 * 1,0642 ^ 2023 * 1,0693 ^ 2024 * 
+1,2119 ^ FON * 1,0049 ^ RH * IAPOND ^ 0,2929 * ATTOTAL ^ 0,9978 
+PROCESSO 001.014585.09.0.00000 
+8 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+O coeficiente de correlação linear do modelo é de 0,9585, indicando a existência de um alto grau 
+de correlação entre as variáveis consideradas. O modelo de regressão obtido explica aproximadamente 
+91,87% variabilidade do valor total em reais, sendo o restante da variabilidade atribuída a outras variáveis 
+não consideradas ou a oscilações de caráter aleatório. A correlação entre as variáveis encontra-se dentro 
+do previsto em norma. 
+As análises supra relacionadas foram baseadas nos resultados obtidos no processamento dos 
+dados, que se encontram em anexo no presente laudo de avaliação. A distribuição dos resíduos aproxima-
+se dos percentuais da curva normal. Não há qualquer evidência de auto correlação entre os resíduos. Os 
+resultados estatísticos e a planilha de cálculo são exibidas no ANEXO II. 
+3.3.4 Cálculo valor do terreno 
+3.3.4.1 Valor estimado através do modelo estatístico 
+São transcritas, a seguir, as características do terreno avaliando e a mediana do resultado obtido 
+através do modelo de regressão desenvolvido (item 3.3.3): 
+Variáveis Mínimo Máximo 
+Área total 
+Levantamento 
+Topográfico 
+2022 0 1 0 
+2023 0 1 0 
+2024 0 1 1 
+FON 0 1 0 
+RH 41 380 42 
+IAPOND 1 2,4 1,9 
+ATTOTAL 108,9 7450 3881,14 
+Assim: 
+Campo de Arbítrio 
+Inferior Central Superior 
+R$ 4.084.923,21 R$ 4.805.792,02 R$ 5.526.660,82 
+3.3.4.2 Valor Adotado 
+De acordo com a NBR 14653-2:2011, Norma Brasileira de Avaliação de Imóveis Urbanos, é 
+permitido ao avaliador adotar o valor central (estimado) resultante do modelo matemático ou optar por 
+outro valor dentro da semi-amplitude máxima de 15% em torno do estimado, desde que tal procedimento 
+seja justificado. Considerando as limitações do mercado imobiliário em relação ao avaliando, em função 
+dessa negociação estar restrita aos ocupantes da área, foi utilizado o Limite Inferior do Campo de Arbítrio 
+do Avaliador. 
+PROCESSO 001.014585.09.0.00000 
+9 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Então: 
+VTOTAL (adotado) = R$ 4.084.923,21 
+Adicionalmente, levou-se em consideração a ocupação irregular na totalidade da área avalianda, já 
+que conforme manifestação no Despacho GS-SMHARF (DOC SEI 17039655), em tese há o 
+enquadramento da presente regularização fundiária de área pública por REURB-E. Sendo assim, de 
+acordo com critérios do IPTU (inciso I do art. 5º do decreto 20.396/2019) e orientação da 
+PGADPUMA/PGM, através da NOTA TÉCNICA PARF-PGM Nº 24/2021 (DOC SEI 13523526), foi aplicado 
+um redutor de 60% sobre a área avalianda. 
+Assim: 
+Data 
+ATTOTAL 
+m² 
+VTOTAL 
+(adotado) 
+Redutor 
+ocupações 
+irregulares 
+(- 60%) 
+VTOTAL 
+VUNIT 
+(VTOTAL / 
+ATTOTAL) 
+Set/23 3881,14 R$ 4.084.923,21 0,40 R$ 1.633.969,28 R$ 421,00 
+4. ESPECIFICAÇÃO DA AVALIAÇÃO 
+Conforme o item 9 ,Tabelas 1, 2 e 5 da NBR 14653-2:2011. 
+Método de Avaliação: Comparativo direto de dados de mercado. 
+Método 
+Grau de 
+Fundamentação 
+Grau de Precisão 
+Regressão linear II* III 
+(*) Devido à utilização do Campo de Arbítrio do Avaliador e aplicação de redutor, o que está de acordo com a NBR 
+14653-2:2011. 
+PROCESSO 001.014585.09.0.00000 
+10 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+5. CONCLUSÃO TÉCNICA 
+De acordo com o presente Laudo de Avaliação, o valor de mercado da área total a ser 
+regularizada, após
+arredondamentos
+11
+, em março de 2026 , 
+é de: 
+R$ 1.634.000,00 (um milhão seiscentos e trinta e quatro mil reais) 
+Considerando as áreas individuais dos 12 lotes levantados e o valor unitário de R$ 421,00/m², o 
+valor de mercado de cada lote, após arredondamentos, em março de 2026, 
+é de: 
+LOTE AREA (m²) VTOTAL 
+1 808,89 R$ 340.500,00 
+2 367,83 R$ 155.000,00 
+3 229,84 R$ 97.000,00 
+4 359,66 R$ 151.000,00 
+5 148,88 R$ 63.000,00 
+6 208,30 R$ 88.000,00 
+7 163,34 R$ 69.000,00 
+8 62,77 R$ 26.500,00 
+9 70,16 R$ 29.500,00 
+10 178,80 R$ 75.000,00 
+11 459,27 R$ 193.000,00 
+12 823,40 R$ 346.500,00 
+5.1 OBSERVAÇÕES COMPLEMENTARES 
+- Pressupõe-se que todas as informações fornecidas por terceiros merecem credibilidade; 
+- Considerou-se que os documentos e/ou títulos de propriedade do avaliando espelham a realidade; 
+- Este Laudo de Avaliação consta de 73 folhas, numeradas de 1 a 73 e está datada; 
+- Este Laudo de Avaliação utilizou o modelo de avaliação MOD_V_TER_Z2_013E, elaborado pela Arq. 
+Jéssica Lange, Matrícula 1279688, CAU A64935-0, SMF/RM/DAI/EAV; 
+- Este Laudo de Avaliação tem como referência o mês de Março de 2026. 
+11
+De acordo com a NBR 14653-1 de 2019 - Avaliações de Bens - Parte1: Procedimentos gerais, em seu item 6.8.1, é 
+permitido ao avaliador arredondar o resultado de sua avaliação, desde que o ajuste final não varie mais de 1% do valor estimado. 
+PROCESSO 001.014585.09.0.00000 
+11 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+5.2 ANEXOS 
+I. BANCO DE DADOS E GEOPOSICIONAMENTO DA AMOSTRA 
+II. PLANILHA DE CÁLCULO E RESULTADOS ESTATÍSTICOS 
+III. GRÁFICOS 
+IV. CÁLCULO DO VALOR 
+V. DADOS E LOCALIZAÇÃO DO IMÓVEL 
+Porto Alegre, 02 de março de 2026. 
+Arq. Fernanda Lazzari Costi 
+CAU RS A57986-6 - Matrícula 1298640 
+Equipe de Avaliações 
+EAV-DAI-RM-SMF 
+PROCESSO 001.014585.09.0.00000 
+12 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+ANEXO I – BANCO DE DADOS 
+Os dados utilizados neste trabalho técnico foram identificados em acordo com as 
+recomendações da Norma Brasileira de Avaliações - NBR 14.653. As informações relativas a todos os 
+dados utilizados foram apresentadas em obediência à Nota Técnica PMS-08 Nº 304 / 2021, homologada 
+pela CPSEA – PGM e baseada no artigo 198 do Código Tributário Nacional e na Lei Geral de Proteção 
+de Dados Pessoais – Lei nº 13.709, de 14 de agosto de 2018. Conforme citado na referida Nota Técnica, 
+os dados com endereço completo poderão ser requisitados judicialmente – em conformidade com o §1º 
+do art. 198 do CTN. 
+DAD
+O
+LOG
+DATA
+2022
+2023
+2024
+FON
+RH
+IAPOND
+ATTOTA
+L
+(M²)
+VTOTAL
+(R$)
+1 R COMENDADOR DUVAL 2021 0 0 0 1 45 1,30 316,80 530.000,00 
+2 
+AV CARNEIRO DA 
+FONTOURA 
+2021 0 0 0 1 73 1,30 265,00 380.000,00 
+3 R DR JORGE FAYET 2021 0 0 0 1 150 1,30 425,00 1.100.000,00 
+4 R JOAO PAETZEL 2021 0 0 0 1 150 1,30 384,00 690.000,00 
+5 R MIRACEMA 2021 0 0 0 1 150 1,30 804,00 1.805.000,00 
+6 R MOEMA 2021 0 0 0 1 150 1,30 308,00 500.000,00 
+7 R JOAO ABBOTT 2021 0 0 0 1 190 1,75 475,00 1.200.000,00 
+8 R DONA MARGARIDA 2021 0 0 0 1 100 1,30 356,06 570.000,00 
+9 AV LAGEADO 2021 0 0 0 1 190 1,60 196,00 640.000,00 
+10 R LIBIA 2021 0 0 0 0 42 1,90 369,60 450.000,00 
+11 R MORRETES 2021 0 0 0 1 60 1,30 336,00 500.000,00 
+12 R ALBERTO SILVA 2021 0 0 0 1 42 1,90 492,00 689.000,00 
+13 AL EDUARDO GUIMARAES 2021 0 0 0 1 280 1,30 712,00 2.500.000,00 
+14 
+R DR BARBOSA 
+GONCALVES 
+2021 0 0 0 1 150 1,30 429,00 780.000,00 
+15 R DOS NAUTAS 2021 0 0 0 1 42 1,90 333,00 479.000,00 
+16 
+R COMENDADOR ALBINO 
+CUNHA 
+2021 0 0 0 1 45 1,30 321,00 320.000,00 
+17 R MURILO FURTADO 2021 0 0 0 0 250 1,83 737,99 2.750.000,00 
+18 
+R ANDRE ARJONAS 
+GUILLEN 
+2021 0 0 0 1 190 1,90 300,00 850.000,00 
+19 R ONZE DE AGOSTO 2021 0 0 0 1 60 1,30 324,00 499.000,00 
+20 R ARAPONGA 2021 0 0 0 1 150 1,30 277,00 580.000,00 
+21 AV ECOVILLE 2021 0 0 0 1 80 1,30 434,00 530.000,00 
+22 R ALBERTO SILVA 2021 0 0 0 0 42 1,90 1.293,00 1.500.000,00 
+23 R MARCO POLO 2021 0 0 0 1 73 1,90 253,00 450.000,00 
+24 AV CRISTOVAO COLOMBO 2021 0 0 0 1 100 1,90 429,00 998.000,00 
+PROCESSO 001.014585.09.0.00000 
+13 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+25 R RIVEIRA 2021 0 0 0 0 160 1,60 290,00 692.000,00 
+26 R BARAO DE ITAQUI 2021 0 0 0 1 73 1,30 342,00 550.000,00 
+27 
+R DR PRUDENTE DE 
+MORAES 
+2021 0 0 0 1 150 1,30 424,00 1.200.000,00 
+28 AV LAVRAS 2021 0 0 0 1 190 1,60 261,00 565.000,00 
+29 R DOM LUIZ GUANELLA 2021 0 0 0 1 42 1,30 330,00 440.000,00 
+30 AV MENA BARRETO 2021 0 0 0 1 60 1,30 180,00 240.000,00 
+31 R LUIZ COSME 2021 0 0 0 1 190 1,90 300,00 700.000,00 
+32 R NEHITA MARTINS RAMOS 2021 0 0 0 0 65 1,30 250,00 240.000,00 
+33 R ALBERTO SILVA 2021 0 0 0 1 42 1,90 359,00 499.000,00 
+34 R JOAQUIM SILVEIRA 2021 0 0 0 1 52 1,30 330,00 550.000,00 
+35 
+AV JOAO WALLIG/ R Roque 
+Calage 
+2021 0 0 0 0 190 2,40 3.352,58 6.400.000,00 
+36 R SAO SALVADOR 2021 0 0 0 1 60 1,30 467,00 650.000,00 
+37 AV BENNO MENTZ 2021 0 0 0 1 42 1,90 300,00 500.000,00 
+38 R DOS NAUTAS 2021 0 0 0 1 42 1,90 300,00 460.000,00 
+39 AV QUITO 2021 0 0 0 1 80 1,30 305,00 650.000,00 
+40 R CARLOS VON KOSERITZ 2021 0 0 0 1 180 1,90 445,00 1.159.000,00 
+41 R JOAQUIM SILVEIRA 2021 0 0 0 1 52 1,30 300,00 499.000,00 
+42 R MOEMA/ Trav Ubirajara 2021 0 0 0 1 150 1,30 326,00 700.000,00 
+43 R PORTO SEGURO 2021 0 0 0 1 42 1,90 300,00 399.000,00 
+44 R DOM PEDRO II 2021 0 0 0 1 300 1,90 378,00 1.500.000,00 
+45 R ALBERTO SILVA 2021 0 0 0 1 42 1,90 429,00 550.000,00 
+46 R DONA ALZIRA 2021 0 0 0 1 70 1,30 550,00 980.000,00 
+47 AV ASSIS CHATEAUBRIAND 2021 0 0 0 1 52 1,30 600,00 650.000,00 
+48 R VINTE CINCO DE JULHO 2021 0 0 0 1 60 1,33 747,00 1.383.000,00 
+49 AV ASSIS CHATEAUBRIAND 2021 0 0 0 1 52 1,30 300,00 318.000,00 
+50 R CAPIBARIBE 2021 0 0 0 1 52 1,30 303,00 320.000,00 
+51 
+AV JOAO DE SALDANHA/ 
+Trav Afonso Mabilde 
+2021 0 0 0 1 60 1,30 300,00 370.000,00 
+52 R DONA SEBASTIANA 2021 0 0 0 1 60 1,30 444,00 697.000,00 
+53 R SAO SALVADOR 2021 0 0 0 1 60 1,30 348,00 500.000,00 
+54 R CARLOS HUBER 2021 0 0 0 1 210 1,30 505,00 1.590.000,00 
+55 AV ENCANTADO 2021 0 0 0 1 250 1,60 254,00 1.170.000,00 
+56 R NOVE DE MARCO 2021 0 0 0 1 42 1,30 306,00 300.000,00 
+57 R BARAO DO COTEGIPE 2021 0 0 0 1 120 1,90 312,00 750.000,00 
+58 R PORTUGAL 2021 0 0 0 1 100 1,60 359,00 900.000,00 
+59 R AMERICO VESPUCIO 2021 0 0 0 1 180 1,90 363,00 1.200.000,00 
+60 
+R DR PAULO FRANCO DOS 
+REIS 
+2021 0 0 0 0 210 1,30 300,00 610.000,00 
+61 R ARIZONA/ R Colorado 2021 0 0 0 1 45 1,30 999,00 1.100.000,00 
+62 
+R GEN PEDRO 
+BITTENCOURT 
+2021 0 0 0 1 190 1,90 300,00 960.000,00 
+PROCESSO 001.014585.09.0.00000 
+14 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+63 
+AV MARECHAL ANDREA/ R 
+Gen Iba Ilha Moreira 
+2021 0 0 0 1 210 1,30 828,00 3.180.000,00 
+64 R PORTUGAL 2021 0 0 0 1 100 1,60 330,00 830.000,00 
+65 R FERNANDO CORTEZ 2021 0 0 0 1 73 2,40 490,00 1.100.000,00 
+66 R ANITA GARIBALDI 2021 0 0 0 1 235 1,60 174,00 750.000,00 
+67 AV ITAQUI 2021 0 0 0 1 190 1,84 261,00 730.000,00 
+68 R MALI 2021 0 0 0 1 42 1,90 339,00 420.000,00 
+69 TRAV ORION 2021 0 0 0 1 42 1,90 325,00 390.000,00 
+70 R JAU 2021 0 0 0 1 45 1,30 642,00 800.000,00 
+71 
+AV JOAO XXIII/ R Candido 
+Portinari 
+2021 0 0 0 1 52 1,30 375,00 640.000,00 
+72 AV BOGOTA 2021 0 0 0 1 80 1,30 319,00 650.000,00 
+73 AV ASSIS BRASIL 2021 0 0 0 1 80 1,30 4.167,00 6.800.000,00 
+74 R ENES BANDEIRA 2021 0 0 0 1 45 1,30 268,29 402.000,00 
+75 
+R ENG FERNANDO DE 
+ABREU PEREIRA 
+2021 0 0 0 0 45 1,30 526,94 550.000,00 
+76 R OURO PRETO 2021 0 0 0 1 45 1,30 365,00 340.000,00 
+77 R DONA ALZIRA 2021 0 0 0 1 52 1,30 510,00 600.000,00 
+78 R MINISTRO OLIVEIRA LIMA 2021 0 0 0 1 52 1,30 300,00 370.000,00 
+79 R BEBERIBE 2021 0 0 0 1 52 1,30 350,00 350.000,00 
+80 R CARLOS TREIN FILHO 2021 0 0 0 1 235 1,90 277,00 950.000,00 
+81 R GEN SOUZA DOCA 2021 0 0 0 1 160 1,60 363,00 1.099.000,00 
+82 R MONTE ALVERNE 2021 0 0 0 0 150 1,30 265,00 470.000,00 
+83 AV DO FORTE 2021 0 0 0 1 73 2,40 1.176,00 1.950.000,00 
+84 AV DO FORTE/ Trav Orion 2021 0 0 0 1 73 1,90 4.513,00 7.300.000,00 
+85 R MOEMA 2021 0 0 0 1 150 1,30 263,00 450.000,00 
+86 R MARTIN LUTHER KING 2021 0 0 0 1 52 1,30 300,00 450.000,00 
+87 R MONTE PASCOAL 2021 0 0 0 1 42 1,30 300,00 380.000,00 
+88 R NIGERIA 2021 0 0 0 1 42 1,90 330,00 495.000,00 
+89 TRAV ORION 2021 0 0 0 1 42 1,90 280,00 370.000,00 
+90 R EDMUNDO BASTIAN 2021 0 0 0 1 45 1,30 296,00 350.000,00 
+91 R GUILHERME KLIPPEL 2021 0 0 0 1 190 1,90 330,00 954.000,00 
+92 R PIAUI 2021 0 0 0 1 60 1,30 195,00 330.000,00 
+93 R MIRACEMA 2021 0 0 0 1 150 1,30 431,00 740.000,00 
+94 
+AV BALTAZAR DE OLIVEIRA 
+GARCIA 
+2021 0 0 0 1 180 2,40 1.010,00 2.500.000,00 
+95 AV CRISTOVAO COLOMBO 2021 0 0 0 1 100 1,90 389,00 595.000,00 
+96 R JOAO PAETZEL 2021 0 0 0 1 150 1,30 775,00 1.400.000,00 
+97 TRAV UBIRAJARA 2021 0 0 0 1 150 1,30 326,00 700.000,00 
+98 R ENG SADI CASTRO 2021 0 0 0 1 45 1,30 2.131,00 2.300.000,00 
+99 R MORRETES 2021 0 0 0 1 60 1,30 659,75 980.000,00 
+100 TRAV AFONSO MABILDE 2021 0 0 0 1 60 1,30 300,00 425.000,00 
+101 AV MENA BARRETO/ R 2021 0 0 0 1 60 1,30 292,00 373.000,00 
+PROCESSO 001.014585.09.0.00000 
+15 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Piraju 
+102 R BARAO DE ITAQUI 2021 0 0 0 0 73 1,30 330,00 423.000,00 
+103 AV DR NILO PECANHA 2021 0 0 0 0 350 1,30 2.521,07 11.712.485,02 
+104 
+R ARTUR FABIAO 
+CARNEIRO 
+2021 0 0 0 0 190 1,90 300,00 560.000,00 
+105 AV SAO PEDRO 2021 0 0 0 1 120 1,30 365,00 495.000,00 
+106 R FELIPE DE OLIVEIRA 2021 0 0 0 1 160 1,60 235,00 580.000,00 
+107 R SANTA CATARINA 2021 0 0 0 1 60 1,30 415,00 550.000,00 
+108 R CAMPOS SALES 2021 0 0 0 1 235 1,90 305,00 1.350.000,00 
+109 R MOZART 2021 0 0 0 0 210 1,30 792,00 2.068.000,00 
+110 PCA MUNICIPAL 2021 0 0 0 1 45 1,30 297,20 310.000,00 
+111 R PASCOAL PARULLA 2021 0 0 0 1 73 1,30 300,00 400.000,00 
+112 R DAS CARAVELAS 2021 0 0 0 1 42 1,30 330,00 350.000,00 
+113 R PORTO SEGURO 2021 0 0 0 1 42 1,90 297,00 450.000,00 
+114 
+TRAV INDIGENA/ R Nove de 
+Março 
+2021 0 0 0 1 42 1,30 300,00 400.000,00 
+115 TRAV VASCO DE ATAIDE 2021 0 0 0 1 42 1,30 341,00 320.000,00 
+116 R MOEMA 2021 0 0 0 1 150 1,30 526,00 1.200.000,00 
+117 R ACORES 2021 0 0 0 1 73 1,30 420,00 550.000,00 
+118 AV PROTASIO ALVES 2021 0 0 0 1 250 1,90 491,00 1.590.000,00 
+119 R TOURO PASSO 2021 0 0 0 0 60 1,30 270,00 355.000,00 
+120 R ACORES 2021 0 0 0 1 73 1,30 396,00 805.000,00 
+121 R ANITA GARIBALDI 2021 0 0 0 1 235 1,60 181,00 800.000,00 
+122 
+R FELIPE DE OLIVEIRA/ R 
+Cel Corte Real 
+2021 0 0 0 1 160 1,60 278,00 848.000,00 
+123 R GUILHERME ALVES 2021 0 0 0 1 90 1,60 290,00 650.000,00 
+124 R MATIAS JOSE BINS 2021 0 0 0 1 210 1,30 590,00 1.400.000,00 
+125 AV JOAO WALLIG 2021 0 0 0 1 190 1,90 337,00 805.000,00 
+126 AV JOAO WALLIG 2021 0 0 0 1 190 1,90 502,00 1.500.000,00 
+127 
+R RAMIS GALVAO/ R Acelio 
+Daudt 
+2021 0 0 0 1 190 1,90 375,00 890.000,00 
+128 
+AV CEL LUCAS DE 
+OLIVEIRA 
+2021 0 0 0 1 235 1,60 192,00 660.000,00 
+129 R DOM PEDRO II 2021 0 0 0 1 300 1,90 588,00 2.450.000,00 
+130 AV CARLOS GOMES 2021 0 0 0 1 380 1,90 811,00 4.800.000,00 
+131 
+R ARTUR FABIAO 
+CARNEIRO 
+2021 0 0 0 1 190 1,90 300,00 692.000,00 
+132 AV SAO PEDRO 2021 0 0 0 1 120 1,59 316,00 650.000,00 
+133 R PROF IVO CORSEUIL 2021 0 0 0 1 140 1,60 327,00 850.000,00 
+134 
+R ALBERTO SILVA/ Trav 
+Orion 
+2021 0 0 0 1 42 1,90 1.264,00 1.473.171,00 
+135 
+AV LUIZ MANOEL 
+GONZAGA 
+2021 0 0 0 1 280 1,30 462,00 2.000.000,00 
+136 R PEDRO IVO 2021 0 0 0 1 280 1,60 510,00 2.400.000,00 
+137 
+AV JOAO WALLIG/ Trav da 
+Luz 
+2021 0 0 0 1 190 1,90 394,00 900.000,00 
+PROCESSO 001.014585.09.0.00000 
+16 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+138 AV FRANCISCO PETUCO 2021 0 0 0 1 210 1,90 890,00 3.375.000,00 
+139 R ARTUR ROCHA 2021 0 0 0 1 235 1,90 392,00 1.200.000,00 
+140 R SILVA TAVARES 2021 0 0 0 1 73 1,30 360,00 650.000,00 
+141 R MARQUES DO POMBAL 2021 0 0 0 1 210 1,60 598,00 1.700.000,00 
+142 R FONTOURA XAVIER 2021 0 0 0 1 45 1,30 557,00 901.000,00 
+143 
+AV MARILAND/ Trav Eng 
+Alfredo Mayer Waldeck 
+2021 0 0 0 1 120 1,30 849,00 1.750.000,00 
+144 
+R FELICISSIMO DE 
+AZEVEDO 
+2021 0 0 0 1 210 1,60 267,00 840.000,00 
+145 
+R GERMANO PETERSEN 
+JUNIOR 
+2021 0 0 0 1 210 1,60 321,00 750.000,00 
+146 R MARCELO GAMA 2021 0 0 0 1 210 1,60 280,00 650.000,00 
+147 R SOUZA REIS 2021 0 0 0 1 120 1,30 290,00 750.000,00 
+148 R JOAO PAETZEL 2021 0 0 0 1 150 1,30 418,00 740.000,00 
+149 R ACEGUA 2021 0 0 0 1 60 1,30 253,00 280.000,00 
+150 R VISCONDE DE DUPRAT 2021 0 0 0 1 140 1,82 436,23 995.000,00 
+151 R JOSE MAURICIO 2021 0 0 0 1 52 1,30 307,63 330.000,00 
+152 AV ASSIS BRASIL 2021 0 0 0 1 80 1,80 3.288,73 6.000.000,00 
+153 R ROQUE CALAGE/ R Umbu 2021 0 0 0 1 73 1,90 686,00 1.280.000,00 
+154 R RICALDE MARQUES 2021 0 0 0 1 45 1,30 300,00 350.000,00 
+155 R ATANASIO BELMONTE 2021 0 0 0 1 190 1,90 300,00 650.000,00 
+156 R JARY 2021 0 0 0 1 190 2,40 323,00 750.000,00 
+157 R DOMINGOS MARTINS 2021 0 0 0 1 45 1,30 308,00 430.000,00 
+158 R DOMINGOS MARTINS 2021 0 0 0 1 45 1,30 334,00 480.000,00 
+159 R ITARARE 2021 0 0 0 1 45 1,30 328,00 530.000,00 
+160 R SPORT CLUB SAO JOSE 2021 0 0 0 1 73 1,30 242,00 399.000,00 
+161 R ATANASIO BELMONTE 2021 0 0 0 0 190 1,90 210,00 550.000,00 
+162 R PAQUETA/ R Pedro Lessa 2021 0 0 0 1 45 1,30 809,00 999.000,00 
+163 AV MARQUES DE SOUZA 2021 0 0 0 1 45 1,30 300,00 373.000,00 
+164 AV MARQUES DE SOUZA 2021 0 0 0 1 45 1,30 302,00 380.000,00 
+165 R BARAO DE ITAQUI 2021 0 0 0 1 45 1,30 217,00 375.000,00 
+166 R ENG WALTER BOEHL 2021 0 0 0 1 73 1,30 330,00 499.000,00 
+167 AV TEIXEIRA MENDES 2021 0 0 0 1 150 1,30 413,00 1.000.000,00 
+168 AV TEIXEIRA MENDES 2021 0 0 0 1 150 1,30 798,60 1.908.000,00 
+169 R MIRACEMA 2021 0 0 0 1 150 1,30 217,8 350.000,00 
+170 R PADRE HILDEBRANDO 2021 0 0 0 1 60 1,33 1.114,00 1.500.000,00 
+171 R ALVARES DE AZEVEDO 2021 0 0 0 1 235 1,88 539,00 1.703.000,00 
+172 R EUDORO BERLINK 2021 0 0 0 1 235 1,60 290,00 1.000.000,00 
+173 AV IJUI 2021 0 0 0 1 190 1,60 388,00 1.500.000,00 
+174 
+R PROF CECY CORDEIRO 
+THOFEHRN 
+2021 0 0 0 1 45 1,30 375,00 385.000,00 
+175 R PORTUGAL 2021 0 0 0 1 100 1,67 363,00 742.000,00 
+176 AV SAO PEDRO 2021 0 0 0 1 120 1,59 238,00 425.000,00 
+PROCESSO 001.014585.09.0.00000 
+17 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+177 AV JOAO WALLIG 2021 0 0 0 1 190 2,40 256,00 700.000,00 
+178 
+R FELICISSIMO DE 
+AZEVEDO 
+2021 0 0 0 0 210 1,60 1.273,33 4.000.000,00 
+179 R PADRE HILDEBRANDO 2021 0 0 0 0 60 1,30 134,00 180.000,00 
+180 R EDMUNDO BASTIAN 2022 1 0 0 1 45 1,30 296,00 349.000,00 
+181 
+AV SERTORIO/ R Alfredo 
+Neri Solaris 
+2022 1 0 0 1 75 1,30 7.450,00 13.344.000,00 
+182 R MIRACEMA 2022 1 0 0 1 150 1,30 432,00 800.000,00 
+183 R JORGE SALIS GOULART 2022 1 0 0 1 45 1,30 340,00 349.900,00 
+184 
+R GEN PEDRO 
+BITTENCOURT 
+2022 1 0 0 1 190 1,90 300,00 898.000,00 
+185 R TITO CHAVES 2022 1 0 0 1 45 1,30 573,00 650.000,00 
+186 R RAMIS GALVAO 2022 1 0 0 1 190 1,90 300,00 1.000.000,00 
+187 R LIBANO 2022 1 0 0 1 120 1,60 306,00 795.000,00 
+188 R DR FREIRE ALEMAO 2022 1 0 0 1 235 1,60 290,00 1.007.000,00 
+189 R DR FREIRE ALEMAO 2022 1 0 0 1 280 1,60 265,00 1.378.000,00 
+190 R VIGIA 2022 1 0 0 1 42 1,30 330,00 650.000,00 
+191 R DOS NAUTAS 2022 1 0 0 0 42 1,90 333,00 400.000,00 
+192 R ZEFERINO DIAS 2022 1 0 0 0 45 1,30 435,50 500.000,00 
+193 R JURUA 2022 1 0 0 1 45 1,30 418,00 490.000,00 
+194 R CARAZINHO 2022 1 0 0 1 190 1,60 430,00 1.490.000,00 
+195 R AUGUSTO SEVERO 2022 1 0 0 1 100 1,30 266,00 686.245,93 
+196 AV ENCANTADO 2022 1 0 0 1 250 1,60 254,00 1.169.000,00 
+197 R LAGOINHA 2022 1 0 0 1 140 1,90 450,00 1.000.000,00 
+198 R SAICA 2022 1 0 0 1 140 1,30 415,52 680.000,00 
+199 R ARTIGAS 2022 1 0 0 1 160 1,60 353,00 960.000,00 
+200 AV BRASILIA 2022 1 0 0 0 42 1,30 300,00 400.000,00 
+201 R FERNANDO ABBOTT 2022 1 0 0 1 45 1,30 408,00 500.000,00 
+202 AV CARLOS GOMES 2022 1 0 0 0 380 1,90 829,65 7.500.000,00 
+203 R BUENOS AIRES 2022 1 0 0 1 160 1,60 244,00 900.000,00 
+204 R NIGERIA 2022 1 0 0 1 42 1,90 330,00 480.000,00 
+205 R PORTUGAL 2022 1 0 0 1 100 1,60 359,00 782.000,00 
+206 
+R FELICISSIMO DE 
+AZEVEDO 
+2022 1 0 0 1 120 1,39 848,00 1.930.000,00 
+207 R MARCELO GAMA 2022 1 0 0 1 120 1,30 352,00 980.000,00 
+208 R CARLOS VON KOSERITZ 2022 1 0 0 1 180 1,30 387,00 1.383.000,00 
+209 R CAMPOS SALES 2022 1 0 0 1 235 1,90 305,00 1.299.000,00 
+210 R CARLOS TREIN FILHO 2022 1 0 0 1 235 1,60 217,00 850.000,00 
+211 R CARLOS TREIN FILHO 2022 1 0 0 1 235 1,60 580,00 2.250.000,00 
+212 R FELIPE NERI 2022 1 0 0 1 235 1,72 316,00 1.200.000,00 
+213 
+R ATANASIO BELMONTE/ R 
+Gen Tasso Fragoso 
+2022 1 0 0 1 190 1,90 1.386,00 4.500.000,00 
+214 
+R CARLOS LEGORI/ R Andre 
+Arjonas Guillen 
+2022 1 0 0 1 190 1,90 300,00 1.350.000,00 
+PROCESSO 001.014585.09.0.00000 
+18 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+215 R SOUZA REIS 2022 1 0 0 1 120 1,30 670,78 1.900.000,00 
+216 AV CARLOS GOMES 2022 1 0 0 1 380 1,90 829,00 8.980.000,00 
+217 
+R ANTONIO PARREIRAS/ Av 
+Mariland 
+2022 1 0 0 1 280 1,60 421,00 2.300.000,00 
+218 
+R PROF CECY CORDEIRO 
+THOFEHRN 
+2022 1 0 0 0 45 1,30 375,00 330.000,00 
+219 R PIQUARI 2022 1 0 0 1 60 1,30 249,00 425.000,00 
+220 
+R ENG FERNANDO DE 
+ABREU PEREIRA/ R Eng 
+Sadi Castro 
+2022 1 0 0 0 45 1,30 350,00 295.000,00 
+221 R DOS NAUTAS 2022 1 0 0 0 42 1,90 300,00 330.000,00 
+222 
+R BADEN POWELL/ R Dr 
+Ricardo Gavensk 
+2022 1 0 0 0 65 1,30 522,88 530.000,00 
+223 
+R BADEN POWELL/ R 
+Nehita Martins Ramos 
+2022 1 0 0 0 65 1,30 871,12 865.000,00 
+224 R PIAUI 2022 1 0 0 0 60 1,30 772,64 1.100.000,00 
+225 AV AUGUSTO MEYER 2022 1 0 0 0 300 1,90 321,00 1.350.000,00 
+226 R GUARARAPES 2022 1 0 0 1 140 1,60 588,00 1.200.000,00 
+227 R OURO PRETO 2022 1 0 0 1 45 1,30 365,00 380.000,00 
+228 R DONA ALZIRA 2022 1 0 0 1 52 1,30 1.320,00 1.600.000,00 
+229 R DR RICARDO GAVENSKI 2022 1 0 0 0 65 1,30 250,00 240.000,00 
+230 AV ECOVILLE 2022 1 0 0 0 80 1,30 216,15 370.000,00 
+231 
+AV BALTAZAR DE OLIVEIRA 
+GARCIA 
+2022 1 0 0 1 80 1,30 1.463,00 3.200.000,00 
+232 AV NOVA YORK 2022 1 0 0 1 120 1,49 291,50 700.000,00 
+233 R AUXILIADORA 2022 1 0 0 1 210 1,00 429,00 1.490.000,00 
+234 R CARLOS TREIN FILHO 2022 1 0 0 1 235 1,60 297,00 999.000,00 
+235 R EUDORO BERLINK 2022 1 0 0 1 235 1,60 179,00 790.000,00 
+236 R FELIPE NERI 2022 1 0 0 1 235 1,60 726,00 2.000.000,00 
+237 
+R FELIPE DE OLIVEIRA/ R 
+Cel Corte Real 
+2022 1 0 0 1 160 1,60 278,00 852.000,00 
+238 R DOM PEDRO II 2022 1 0 0 1 300 1,90 1.427,00 7.500.000,00 
+239 R FELIPE DE OLIVEIRA 2022 1 0 0 0 160 1,60 236,64 400.000,00 
+240 
+R PEDRO CHAVES 
+BARCELOS 
+2022 1 0 0 0 235 1,60 326,70 1.200.000,00 
+241 R ENES BANDEIRA 2022 1 0 0 0 45 1,30 268,29 380.000,00 
+242 R DONA SEBASTIANA 2022 1 0 0 1 60 1,30 444,00 800.000,00 
+243 
+AV ASSIS BRASIL/ R 
+Cristovão Pereira 
+2022 1 0 0 1 180 1,30 908,00 3.500.000,00 
+244 
+R ELIZIARIO GOULART DA 
+SILVA 
+2022 1 0 0 1 45 1,30 470,00 740.000,00 
+245 
+R DEZ DE AGOSTO/ R Eng 
+João Luderitz 
+2022 1 0 0 1 45 1,30 294,00 375.000,00 
+246 R DONA ALZIRA 2022 1 0 0 1 52 1,30 500,00 690.000,00 
+247 R MINISTRO OLIVEIRA LIMA 2022 1 0 0 1 52 1,30 300,00 395.000,00 
+248 R CARLOS LEGORI 2022 1 0 0 1 190 1,90 360,00 990.000,00 
+249 
+AV CEL LUCAS DE 
+OLIVEIRA 
+2022 1 0 0 1 160 1,60 366,00 1.300.000,00 
+PROCESSO 001.014585.09.0.00000 
+19 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+250 
+R PROF BERTRAND 
+RUSSEL 
+2022 1 0 0 1 42 1,90 360,00 650.000,00 
+251 AV ASSIS CHATEAUBRIAND 2022 1 0 0 1 52 1,30 301,00 477.000,00 
+252 R ROLANTE 2022 1 0 0 1 52 1,30 300,00 477.000,00 
+253 AV POLAR 2022 1 0 0 1 45 1,30 777,00 920.000,00 
+254 
+R EDMUNDO BASTIAN/ R 
+Fontoura Xavier 
+2022 1 0 0 1 45 1,30 687,00 1.200.000,00 
+255 R PADRE HILDEBRANDO 2022 1 0 0 1 60 1,30 134,00 199.900,00 
+256 AV BENNO MENTZ/ R Congo 2022 1 0 0 1 42 1,90 1.147,00 2.000.000,00 
+257 R BISPO SARDINHA 2022 1 0 0 1 42 1,30 360,00 399.000,00 
+258 R ENES BANDEIRA 2022 1 0 0 1 45 1,30 268,29 399.900,00 
+259 R GEN SOUZA DOCA 2022 1 0 0 0 160 1,60 384,78 945.000,00 
+260 
+R DEZ DE AGOSTO/ R Eng 
+João Luderitz 
+2022 1 0 0 0 45 1,30 294,00 265.000,00 
+261 R JAVARI 2022 1 0 0 1 45 1,30 451,00 465.000,00 
+262 R FONTOURA XAVIER 2022 1 0 0 1 45 1,30 359,00 700.000,00 
+263 R ILHEUS 2022 1 0 0 1 42 1,90 300,00 430.000,00 
+264 R ACORES 2022 1 0 0 1 73 1,30 280,00 597.000,00 
+265 R ANITA GARIBALDI 2022 1 0 0 1 235 1,60 376,00 1.650.000,00 
+266 R LIBIA 2022 1 0 0 1 42 1,90 369,00 532.000,00 
+267 R ALBERTO SILVA 2022 1 0 0 1 42 1,90 371,00 460.000,00 
+268 
+AV CEL LUCAS DE 
+OLIVEIRA 
+2022 1 0 0 1 235 1,60 192,00 599.900,00 
+269 AV BOGOTA 2022 1 0 0 0 80 1,30 319,31 420.000,00 
+270 R SERRO AZUL 2022 1 0 0 0 60 1,30 344,63 400.000,00 
+271 R SAO SALVADOR 2022 1 0 0 0 60 1,30 348,48 400.000,00 
+272 R GUARARAPES 2022 1 0 0 1 140 1,60 256,00 769.000,00 
+273 R MONTE FLOR 2022 1 0 0 1 45 1,30 464,88 496.000,00 
+274 
+PCA PADRE MARIO 
+TARANI/ R das Caravelas 
+2022 1 0 0 1 42 1,30 300,00 400.000,00 
+275 
+R COMENDADOR 
+RHEINGANTZ 
+2022 1 0 0 0 235 1,60 363,00 1.570.000,00 
+276 PCA MUNICIPAL 2022 1 0 0 1 45 1,30 297,20 350.000,00 
+277 
+R JOAQUIM SILVEIRA/ Rua 
+Des Solon Macedonia Soares 
+2022 1 0 0 1 52 1,30 817,00 1.450.000,00 
+278 R EUGENIO DU PASQUIER 2022 1 0 0 1 45 1,30 405,00 700.000,00 
+279 AV FRANCA 2022 1 0 0 1 100 1,30 476,00 680.000,00 
+280 
+R GERMANO PETERSEN 
+JUNIOR 
+2022 1 0 0 1 210 1,60 319,00 1.200.000,00 
+281 R ADAO BAINO 2022 1 0 0 1 73 2,40 357,00 700.000,00 
+282 
+AV CEL LUCAS DE 
+OLIVEIRA 
+2022 1 0 0 0 235 1,60 203,94 640.000,00 
+283 R AMERICO VESPUCIO 2022 1 0 0 1 100 1,60 720,00 1.500.000,00 
+284 R DONA ALZIRA 2022 1 0 0 1 70 1,30 539,00 1.100.000,00 
+285 R MALI 2022 1 0 0 1 42 2,40 816,00 1.300.000,00 
+286 R PAULO SETUBAL 2022 1 0 0 1 190 1,90 910,00 3.500.000,00 
+PROCESSO 001.014585.09.0.00000 
+20 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+287 R ESTACIO DE SA 2022 1 0 0 1 150 1,30 434,00 950.000,00 
+288 R CARLOS TREIN FILHO 2022 1 0 0 1 235 1,90 277,00 1.050.000,00 
+289 R LUZITANA 2022 1 0 0 0 100 1,60 291,28 480.000,00 
+290 R SAO NICOLAU 2022 1 0 0 0 60 1,30 425,92 390.000,00 
+291 AV BERNARDI 2022 1 0 0 1 45 1,30 435,60 799.900,00 
+292 AV TEIXEIRA MENDES 2022 1 0 0 1 150 1,30 798,60 1.908.000,00 
+293 AV PROTASIO ALVES 2022 1 0 0 1 120 1,89 441,00 850.000,00 
+294 
+AV ENG FRANCISCO 
+RODOLFO SIMCH 
+2022 1 0 0 1 45 1,30 304,00 500.000,00 
+295 R LAGOA DO PEIXE 2022 1 0 0 0 80 1,30 270,00 410.000,00 
+296 
+R FELICISSIMO DE 
+AZEVEDO 
+2022 1 0 0 0 180 1,30 726,00 2.155.000,00 
+297 AV PLINIO BRASIL MILANO 2022 1 0 0 0 250 1,90 512,00 1.707.000,00 
+298 
+R ALBERTO SILVA/ Trav 
+Emeterio Garcia Fernandez 
+2022 1 0 0 1 42 2,40 373,00 598.900,00 
+299 AV PALMEIRA 2022 1 0 0 1 250 1,60 522,00 1.950.000,00 
+300 AV ASSIS BRASIL 2022 1 0 0 1 80 1,30 4.167,00 6.850.000,00 
+301 AV JOAO WALLIG 2022 1 0 0 1 190 1,90 310,00 850.000,00 
+302 AV JOAO WALLIG/ R Umbu 2022 1 0 0 1 190 1,90 355,00 1.300.000,00 
+303 R ANDARAI 2022 1 0 0 1 190 1,90 392,00 1.140.000,00 
+304 R DR JORGE FAYET 2022 1 0 0 1 150 1,30 382,00 690.000,00 
+305 R GEN SOUZA DOCA 2022 1 0 0 1 160 1,60 363,00 1.010.000,00 
+306 R FONTOURA XAVIER 2022 1 0 0 1 45 1,30 360,00 484.500,00 
+307 
+R MATIAS JOSE BINS/ R Dr 
+Rodrigues Alves 
+2022 1 0 0 1 150 1,30 513,00 1.200.000,00 
+308 R JOAQUIM SILVEIRA 2022 1 0 0 1 52 1,30 300,00 450.000,00 
+309 
+R ANITA GARIBALDI/ R 
+Afonso Taunay 
+2022 1 0 0 0 210 1,90 300,00 700.000,00 
+310 
+R PEDRO CHAVES 
+BARCELOS 
+2022 1 0 0 0 235 1,60 363,00 1.300.000,00 
+311 R ACELIO DAUDT 2022 1 0 0 1 190 1,90 300,00 1.064.000,00 
+312 R CARLOS VON KOSERITZ 2022 1 0 0 1 180 1,30 354,00 799.000,00 
+313 
+TRAV PROF EMETERIO 
+GARCIA FERNANDEZ 
+2022 1 0 0 1 42 2,40 404,00 495.000,00 
+314 AV JOSE GERTUM 2022 1 0 0 0 150 1,30 239,25 350.000,00 
+315 
+R CARLOS TREIN FILHO/ R 
+Ten Cel Fabricio Pilar 
+2022 1 0 0 1 235 1,60 338,00 1.120.000,00 
+316 TRAV ORION 2022 1 0 0 1 42 1,90 405,00 900.000,00 
+317 R ARTUR ROCHA 2022 1 0 0 1 235 1,90 392,00 1.300.000,00 
+318 
+R PORTUGAL/ R General 
+Couto de Magalhães 
+2022 1 0 0 1 100 1,60 297,00 664.000,00 
+319 AV MARILAND 2022 1 0 0 0 235 1,60 481,14 1.600.000,00 
+320 R PAQUETA/ R Pedro Lessa 2022 1 0 0 1 45 1,30 809,00 1.400.000,00 
+321 R DR ERNESTO LUDWIG 2022 1 0 0 1 150 1,90 231,00 569.000,00 
+322 R RICALDE MARQUES 2022 1 0 0 1 45 1,30 300,00 390.000,00 
+323 AV ASSIS CHATEAUBRIAND 2022 1 0 0 1 52 1,30 300,00 359.000,00 
+PROCESSO 001.014585.09.0.00000 
+21 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+324 R ITARARE 2022 1 0 0 1 45 1,30 595,00 958.000,00 
+325 R MARIA MONTESSORI 2022 1 0 0 1 52 1,30 300,00 550.000,00 
+326 R JAU 2022 1 0 0 1 45 1,30 425,00 600.000,00 
+327 
+TRAV LENCOIS/ R 
+Bartolomeu Dias 
+2022 1 0 0 0 42 1,30 408,38 400.000,00 
+328 R ENES BANDEIRA 2023 0 1 0 1 45 1,30 268,29 400.000,00 
+329 
+R GEN PEDRO 
+BITTENCOURT 
+2023 0 1 0 1 190 1,90 300,00 900.000,00 
+330 
+R AUGUSTO ATTILIO 
+GIORDANI 
+2023 0 1 0 1 52 1,30 330,00 370.000,00 
+331 TRAV VASCO DE ATAIDE 2023 0 1 0 1 42 1,30 341,00 415.000,00 
+332 R MARTIN LUTHER KING 2023 0 1 0 1 52 1,30 300,00 400.000,00 
+333 AV JOAO WALLIG 2023 0 1 0 1 190 2,40 256,00 750.000,00 
+334 R CEL FEIJO 2023 0 1 0 1 100 1,60 303,00 750.000,00 
+335 
+R GERALDO SOUZA 
+MOREIRA 
+2023 0 1 0 1 190 1,90 300,00 770.000,00 
+336 R LUIZ COSME 2023 0 1 0 1 190 1,90 565,00 1.490.000,00 
+337 AV ASSIS BRASIL 2023 0 1 0 1 80 1,85 3.288,73 5.500.000,00 
+338 R PAULO SETUBAL 2023 0 1 0 1 190 1,90 352,00 900.000,00 
+339 R ANITA GARIBALDI 2023 0 1 0 1 235 1,60 181,00 800.000,00 
+340 AV IJUI 2023 0 1 0 1 190 1,60 388,00 1.250.000,00 
+341 R DOM DIOGO DE SOUZA 2023 0 1 0 1 73 2,40 560,00 1.500.000,00 
+342 R MARCO POLO 2023 0 1 0 1 73 1,90 514,00 900.000,00 
+343 R MARECHAL FROTA 2023 0 1 0 1 73 1,90 380,00 848.000,00 
+344 R PIAUI 2023 0 1 0 1 60 1,30 195,00 330.000,00 
+345 
+AV ENG FRANCISCO 
+RODOLFO SIMCH 
+2023 0 1 0 1 45 1,30 360,00 530.000,00 
+346 AV TAQUARA 2023 0 1 0 1 190 1,60 252,00 690.000,00 
+347 R JOSE SCUTARI 2023 0 1 0 1 190 1,90 330,00 820.000,00 
+348 R JAVARI 2023 0 1 0 1 45 1,30 752,00 850.000,00 
+349 R SACADURA CABRAL 2023 0 1 0 1 140 1,60 408,00 1.100.000,00 
+350 R TOURO PASSO 2023 0 1 0 1 60 1,30 325,00 550.000,00 
+351 AV BERLIM 2023 0 1 0 1 120 1,60 293,00 600.000,00 
+352 R JOAO ZANENGA 2023 0 1 0 1 45 1,30 530,00 650.000,00 
+353 R ANITA GARIBALDI 2023 0 1 0 1 190 1,90 330,00 1.200.000,00 
+354 R MOEMA/ Trav Ubirajara 2023 0 1 0 1 150 1,30 1.891,00 3.700.000,00 
+355 R BISPO SARDINHA 2023 0 1 0 0 42 1,30 360,80 350.000,00 
+356 
+R COMENDADOR ALBINO 
+CUNHA 
+2023 0 1 0 1 45 1,30 232,00 330.000,00 
+357 R ROQUE CALAGE/ R Umbu 2023 0 1 0 1 73 1,90 686,00 1.500.000,00 
+358 R IBIRAPUITAN 2023 0 1 0 1 60 1,30 255,00 350.000,00 
+359 R ALVARES DE AZEVEDO 2023 0 1 0 1 235 1,88 539,00 1.790.000,00 
+360 R DR EDUARDO CHARTIER 2023 0 1 0 0 100 1,90 217,00 405.000,00 
+361 R EUGENIO DU PASQUIER 2023 0 1 0 1 45 1,30 400,00 550.000,00 
+PROCESSO 001.014585.09.0.00000 
+22 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+362 AV JOSE GERTUM 2023 0 1 0 1 150 1,30 386,00 690.000,00 
+363 R MARCELO GAMA 2023 0 1 0 1 120 1,30 370,00 975.000,00 
+364 R ITARARE 2023 0 1 0 1 45 1,30 328,00 530.000,00 
+365 
+R FELIPE DE OLIVEIRA/ R 
+Cel Corte Real 
+2023 0 1 0 1 160 1,60 278,00 852.000,00 
+366 R DIAMANTINA 2023 0 1 0 0 41 1,30 435,60 500.000,00 
+367 R AMOROSO COSTA 2023 0 1 0 1 45 1,30 610,00 1.100.000,00 
+368 R JOAO ABBOTT 2023 0 1 0 0 190 1,60 810,00 1.750.000,00 
+369 R SOMALIA 2023 0 1 0 1 42 1,90 359,00 530.000,00 
+370 R DR ALBERTO ALBERTINI 2023 0 1 0 1 52 1,30 300,00 429.000,00 
+371 AV ASSIS CHATEAUBRIAND 2023 0 1 0 0 52 1,30 300,00 330.000,00 
+372 
+R AMELIA TELES/ Av 
+Protasio Alves 
+2023 0 1 0 1 250 1,90 428,00 1.600.000,00 
+373 
+AV CEL LUCAS DE 
+OLIVEIRA 
+2023 0 1 0 1 160 1,60 366,00 849.000,00 
+374 R TITO CHAVES 2023 0 1 0 1 45 1,30 317,00 320.000,00 
+375 R ENG WALTER BOEHL 2023 0 1 0 1 73 1,30 630,00 1.400.000,00 
+376 AV BENNO MENTZ 2023 0 1 0 1 42 1,90 360,00 550.000,00 
+377 R MOEMA 2023 0 1 0 1 150 1,30 526,00 1.050.000,00 
+378 R JOAO ABBOTT 2023 0 1 0 1 190 1,75 475,00 1.200.000,00 
+379 AV ASSIS CHATEAUBRIAND 2023 0 1 0 0 52 1,30 311,20 350.000,00 
+380 R EDMUNDO BASTIAN 2023 0 1 0 0 45 1,30 217,80 190.000,00 
+381 R JORGE SALIS GOULART 2023 0 1 0 1 45 1,30 340,00 365.000,00 
+382 R ROQUE CALAGE 2023 0 1 0 0 73 1,90 283,80 533.000,00 
+383 R ROQUE CALAGE 2023 0 1 0 0 73 1,90 866,80 1.600.000,00 
+384 R MORRETES 2023 0 1 0 1 60 1,30 659,75 980.000,00 
+385 R MIRACEMA 2023 0 1 0 1 150 1,30 431,00 850.000,00 
+386 R UMBU/ Av Grecia 2023 0 1 0 1 190 2,40 338,00 1.400.000,00 
+387 R MALI 2023 0 1 0 0 42 1,90 432,00 525.000,00 
+388 R ROQUE CALAGE/ R Umbu 2023 0 1 0 1 73 1,90 597,00 989.362,00 
+389 
+R MOZART/ R Gustavo 
+Schmidt 
+2023 0 1 0 1 210 1,30 1.572,97 4.255.000,00 
+390 R JOAQUIM SILVEIRA 2023 0 1 0 0 52 1,30 402,80 480.000,00 
+391 
+R ENES BANDEIRA/ R 
+Fernando Abbott 
+2023 0 1 0 1 45 1,30 285,00 495.000,00 
+392 AV JOAO WALLIG 2023 0 1 0 1 190 1,90 337,00 790.000,00 
+393 AV BRINO 2023 0 1 0 0 60 1,30 314,60 375.000,00 
+394 R ALBERTO SILVA 2023 0 1 0 1 42 1,90 492,00 640.000,00 
+395 R MONTE PASCOAL 2023 0 1 0 1 42 1,30 300,00 370.000,00 
+396 R FERNANDO ABBOTT 2023 0 1 0 1 45 1,30 420,00 550.000,00 
+397 R ZECA NETO 2023 0 1 0 1 42 2,40 523,14 990.000,00 
+398 
+R DR RODRIGUES ALVES/ 
+R Moema 
+2023 0 1 0 0 150 1,30 384,39 705.669,49 
+399 
+R JOAO ZANENGA/ R 
+Amoroso Costa 
+2023 0 1 0 1 45 1,30 672,00 1.199.000,00 
+PROCESSO 001.014585.09.0.00000 
+23 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+400 
+AV CARNEIRO DA 
+FONTOURA 
+2023 0 1 0 1 45 1,30 300,00 395.000,00 
+401 R PIAUI 2023 0 1 0 1 60 1,30 405,00 650.000,00 
+402 R JURUA 2023 0 1 0 1 45 1,30 418,00 460.000,00 
+403 R FILADELFIA 2023 0 1 0 1 120 1,30 400,00 950.000,00 
+404 R MOEMA 2023 0 1 0 1 150 1,30 263,00 500.000,00 
+405 PCA DR LOPES TROVAO 2023 0 1 0 1 150 1,30 404,00 799.000,00 
+406 R LUZITANA 2023 0 1 0 1 120 1,60 323,00 740.000,00 
+407 
+TRAV INDIGENA/ R Nove de 
+Março 
+2023 0 1 0 1 42 1,30 300,00 380.000,00 
+408 R CEL FEIJO 2023 0 1 0 1 100 1,60 476,00 1.199.900,00 
+409 R PIAUI/ R São Nicolau 2023 0 1 0 1 60 1,30 296,00 550.000,00 
+410 AV ASSIS CHATEAUBRIAND 2023 0 1 0 1 52 1,30 300,00 383.000,00 
+411 R ACORES 2023 0 1 0 1 73 1,30 420,00 490.000,00 
+412 R VINTE CINCO DE JULHO 2023 0 1 0 0 60 1,30 464,00 450.000,00 
+413 
+AV ASSIS BRASIL/ R 
+Cristovão Pereira 
+2023 0 1 0 1 180 1,30 908,00 3.000.000,00 
+414 TRAV AMERICO SILVEIRA 2023 0 1 0 1 42 2,40 378,00 590.000,00 
+415 AV POLAR 2023 0 1 0 1 45 1,30 407,00 650.000,00 
+416 R ONZE DE AGOSTO 2023 0 1 0 1 60 1,30 324,00 495.000,00 
+417 R CAMPOS SALES 2023 0 1 0 1 235 1,90 305,00 1.350.000,00 
+418 
+R PEDRO CHAVES 
+BARCELOS 
+2023 0 1 0 1 235 1,60 329,00 1.431.000,00 
+419 AV JOAO WALLIG 2023 0 1 0 0 190 1,90 348,48 700.000,00 
+420 R ENG WALTER BOEHL 2023 0 1 0 1 73 1,30 300,00 550.000,00 
+421 
+R DR PRUDENTE DE 
+MORAES 
+2023 0 1 0 1 150 1,30 444,00 850.000,00 
+422 R EDMUNDO BASTIAN 2023 0 1 0 1 45 1,30 435,00 439.000,00 
+423 R MIRACEMA 2023 0 1 0 1 150 1,30 432,00 800.000,00 
+424 R MINISTRO OLIVEIRA LIMA 2023 0 1 0 1 52 1,30 300,00 370.000,00 
+425 R MARQUES DO POMBAL 2023 0 1 0 1 210 1,6 598,00 1.798.000,00 
+426 R MATIAS JOSE BINS 2023 0 1 0 1 150 1,30 385,00 700.000,00 
+427 R MATIAS JOSE BINS 2023 0 1 0 1 150 1,30 350,00 780.000,00 
+428 R MORRETES 2023 0 1 0 1 60 1,30 406,00 465.000,00 
+429 
+R DR PRUDENTE DE 
+MORAES 
+2023 0 1 0 1 150 1,30 438,00 848.000,00 
+430 
+R PEDRO CHAVES 
+BARCELOS 
+2023 0 1 0 1 235 1,60 685,00 3.200.000,00 
+431 R LIBANO 2023 0 1 0 0 120 1,60 306,00 600.000,00 
+432 R DONA ALZIRA 2023 0 1 0 1 52 1,30 510,00 610.000,00 
+433 AV MARILAND 2023 0 1 0 1 235 1,60 326,00 1.400.000,00 
+434 R DONA MARGARIDA 2023 0 1 0 1 100 1,30 356,06 600.000,00 
+435 
+R SPORT CLUB SAO JOSE/ 
+R Leopoldo de Freitas 
+2023 0 1 0 1 73 1,30 285,00 539.000,00 
+436 R LUZITANA 2023 0 1 0 1 120 1,30 316,00 890.000,00 
+PROCESSO 001.014585.09.0.00000 
+24 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+437 R ACORES 2023 0 1 0 1 73 1,30 280,00 579.000,00 
+438 R FONTOURA XAVIER 2023 0 1 0 1 45 1,30 360,00 424.000,00 
+439 R SERRO AZUL 2023 0 1 0 1 60 1,30 642,00 790.000,00 
+440 R SAO NICOLAU 2023 0 1 0 1 60 1,30 425,00 490.000,00 
+441 R MARQUES DE ALEGRETE 2023 0 1 0 1 100 1,30 352,00 450.000,00 
+442 R MARQUES DE ALEGRETE 2023 0 1 0 1 100 1,30 348,00 440.000,00 
+443 AV PIRAPO 2023 0 1 0 1 250 1,60 378,00 1.580.000,00 
+444 
+TRAV JOSE RODRIGUES 
+FONSECA 
+2023 0 1 0 1 73 1,90 363,00 700.000,00 
+445 R DONA SEBASTIANA 2023 0 1 0 1 60 1,30 421,00 580.000,00 
+446 R DR EDUARDO CHARTIER 2023 0 1 0 1 100 1,60 244,00 359.500,00 
+447 R EDMUNDO BASTIAN 2023 0 1 0 0 45 1,30 261,36 260.000,00 
+448 R DR EDUARDO CHARTIER 2023 0 1 0 1 100 1,60 338,00 750.000,00 
+449 R VINTE CINCO DE JULHO 2023 0 1 0 1 60 1,31 747,00 1.400.000,00 
+450 AV CARLOS GOMES 2023 0 1 0 0 380 1,90 710,33 5.525.000,00 
+451 R ATANASIO BELMONTE 2023 0 1 0 1 190 1,90 300,00 750.000,00 
+452 R ZECA NETO 2023 0 1 0 1 42 2,40 1.018,14 1.590.000,00 
+453 R ZECA NETO 2023 0 1 0 1 42 2,40 495,00 850.000,00 
+454 R EDMUNDO BASTIAN 2023 0 1 0 1 45 1,30 392,00 400.000,00 
+455 
+R EDMUNDO BASTIAN/ R 
+Fontoura Xavier 
+2023 0 1 0 1 45 1,30 687,00 1.200.000,00 
+456 R EDU CHAVES 2023 0 1 0 1 120 1,30 188,00 530.000,00 
+457 R EDU CHAVES 2023 0 1 0 1 120 1,30 190,00 510.000,00 
+458 R CONSELHEIRO D'AVILA 2023 0 1 0 1 45 1,30 432,00 450.000,00 
+459 R ANTONIO PARREIRAS 2023 0 1 0 0 280 1,60 217,80 655.000,00 
+460 AV MONTENEGRO 2023 0 1 0 1 190 1,60 467,00 985.800,00 
+461 R ARTUR ROCHA 2023 0 1 0 1 235 1,60 580,80 2.760.000,00 
+462 R EUGENIO DU PASQUIER 2023 0 1 0 1 45 1,30 405,00 600.000,00 
+463 R ENG WALTER BOEHL 2023 0 1 0 1 73 1,30 330,00 550.000,00 
+464 R SANTA CATARINA 2023 0 1 0 1 60 1,30 415,00 600.000,00 
+465 R DR EDUARDO CHARTIER 2023 0 1 0 1 100 1,60 191,00 299.000,00 
+466 R BALDUINO ROEHRIG 2023 0 1 0 1 210 1,30 536,00 1.650.000,00 
+467 
+R ENG ARNALDO 
+GLADOSCH 
+2023 0 1 0 1 45 1,30 300,00 390.000,00 
+468 R JAU 2023 0 1 0 1 45 1,30 321,00 400.000,00 
+469 R PEDRO IVO 2023 0 1 0 0 280 1,60 525,80 2.070.000,00 
+470 R JAU 2023 0 1 0 1 45 1,30 642,00 800.000,00 
+471 
+R ANTONIO PARREIRAS/ Av 
+Mariland 
+2023 0 1 0 1 280 1,60 421,00 2.300.000,00 
+472 R COMENDADOR DUVAL 2023 0 1 0 1 45 1,30 273,00 310.000,00 
+473 R MARANGUAPE 2023 0 1 0 1 140 1,60 477,75 1.320.000,00 
+474 AV MARILAND 2023 0 1 0 1 235 1,60 357,00 1.165.000,00 
+475 R DAS CARAVELAS 2023 0 1 0 0 42 1,30 330,00 380.000,00 
+PROCESSO 001.014585.09.0.00000 
+25 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+476 
+AV GEN EMILIO LUCIO 
+ESTEVES 
+2023 0 1 0 0 60 1,30 198,00 180.000,00 
+477 R ACEGUA 2023 0 1 0 1 60 1,30 253,00 280.000,00 
+478 R ALIANCA 2023 0 1 0 1 80 1,30 342,00 500.000,00 
+479 
+R PROF BERTRAND 
+RUSSEL 
+2023 0 1 0 1 42 1,90 360,00 490.000,00 
+480 R OURO PRETO 2023 0 1 0 1 45 1,30 510,00 530.000,00 
+481 AV BERNARDI 2023 0 1 0 1 45 1,30 435,60 799.990,00 
+482 AV JOAO OBINO 2023 0 1 0 0 250 1,6 2.327,29 5.920.000,00 
+483 
+R FELICISSIMO DE 
+AZEVEDO 
+2023 0 1 0 1 210 1,60 267,00 799.000,00 
+484 R BRITO PEIXOTO 2023 0 1 0 1 45 1,30 310,00 550.000,00 
+485 R AMERICO VESPUCIO 2023 0 1 0 1 180 1,30 364,00 950.000,00 
+486 
+AL EDUARDO GUIMARAES/ 
+Al Alceu Wamosy 
+2023 0 1 0 0 280 1,30 477,00 2.000.000,00 
+487 
+AV CARNEIRO DA 
+FONTOURA 
+2023 0 1 0 1 73 1,30 279,00 450.000,00 
+488 R DOM PEDRO II 2023 0 1 0 1 300 1,90 378,00 1.500.000,00 
+489 R DONA SEBASTIANA 2023 0 1 0 1 60 1,30 359,00 499.000,00 
+490 AV JOAO WALLIG 2023 0 1 0 1 190 1,90 502,00 1.500.000,00 
+491 
+R BORGES DO CANTO/ Av 
+Protasio Alves 
+2023 0 1 0 1 250 1,90 484,00 2.700.000,00 
+492 R CARLOS TREIN FILHO 2023 0 1 0 0 235 1,70 859,82 3.350.000,00 
+493 R SAO SALVADOR 2023 0 1 0 1 60 1,30 467,00 690.000,00 
+494 R TITO CHAVES 2023 0 1 0 0 45 1,30 321,64 320.000,00 
+495 
+AV CEL LUCAS DE 
+OLIVEIRA 
+2023 0 1 0 1 160 1,60 312,00 750.000,00 
+496 AV PROTASIO ALVES 2023 0 1 0 1 250 1,90 111,00 378.000,00 
+497 AV PROTASIO ALVES 2023 0 1 0 1 250 1,90 114,00 589.000,00 
+498 AV BRINO 2023 0 1 0 1 60 1,30 220,22 450.000,00 
+499 R JOAO PAETZEL 2023 0 1 0 1 210 1,30 726,66 1.710.000,00 
+500 AV ASSIS CHATEAUBRIAND 2023 0 1 0 1 52 1,30 600,00 1.190.000,00 
+501 R VISCONDE DE DUPRAT 2023 0 1 0 1 140 1,82 436,23 950.000,00 
+502 AV PALMEIRA 2023 0 1 0 1 250 1,60 522,00 1.949.000,00 
+503 R DOM LUIZ GUANELLA 2023 0 1 0 1 42 1,30 300,00 450.000,00 
+504 R ITAPEVA 2023 0 1 0 1 190 2,40 311,00 900.000,00 
+505 R DOMINGOS MARTINS 2023 0 1 0 1 45 1,30 700,00 790.000,00 
+506 R GANA 2023 0 1 0 1 42 1,90 360,00 510.000,00 
+507 
+AV LUIZ MANOEL 
+GONZAGA 
+2023 0 1 0 1 280 1,30 462,00 2.000.000,00 
+508 R GUARARAPES 2023 0 1 0 1 140 1,60 256,00 749.000,00 
+509 R CEL FEIJO/ Trav São Jaco 2023 0 1 0 1 100 1,60 524,00 1.200.000,00 
+510 R DOM LUIZ GUANELLA 2023 0 1 0 1 42 1,30 300,00 470.000,00 
+511 
+AV CEL LUCAS DE 
+OLIVEIRA 
+2023 0 1 0 1 160 1,60 569,00 2.000.000,00 
+512 
+TRAV LENCOIS/ R 
+Bartolomeu Dias 
+2023 0 1 0 1 42 1,30 408,38 550.000,00 
+PROCESSO 001.014585.09.0.00000 
+26 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+513 R VINTE CINCO DE JULHO 2023 0 1 0 1 60 1,30 435,00 650.000,00 
+514 R LUZITANA 2023 0 1 0 1 120 1,60 726,00 2.000.000,00 
+515 
+R ZECA NETO/ Trav Prof 
+Emeterio Garcia Fernandez 
+2023 0 1 0 1 42 2,40 300,00 479.000,00 
+516 R EDMUNDO BASTIAN 2023 0 1 0 1 45 1,30 375,00 590.000,00 
+517 R DA VARZEA 2023 0 1 0 1 45 1,30 290,00 319.000,00 
+518 
+AV MARILAND/ Trav Eng 
+Alfredo Mayer Waldeck 
+2023 0 1 0 1 120 1,30 849,00 1.900.000,00 
+519 R BISPO SARDINHA 2023 0 1 0 1 42 1,30 330,00 425.000,00 
+520 TRAV ORION 2023 0 1 0 1 42 1,90 280,00 370.000,00 
+521 R PEDRO LESSA 2023 0 1 0 1 45 1,30 578,00 580.000,00 
+522 R PEDRO LESSA 2023 0 1 0 1 45 1,30 601,00 680.000,00 
+523 AV PROTASIO ALVES 2023 0 1 0 1 120 1,89 441,00 850.000,00 
+524 R LAGOINHA 2023 0 1 0 1 140 1,90 450,00 990.000,00 
+525 R CARLOS TREIN FILHO 2023 0 1 0 1 235 1,60 297,00 999.000,00 
+526 AV PROTASIO ALVES 2023 0 1 0 1 120 1,90 563,00 1.490.000,00 
+527 
+AV CEL LUCAS DE 
+OLIVEIRA 
+2023 0 1 0 1 160 1,60 431,00 1.200.000,00 
+528 AV DO FORTE 2023 0 1 0 1 73 1,90 900,00 1.349.000,00 
+529 R MARIZ E BARROS 2023 0 1 0 1 140 1,30 211,00 599.500,00 
+530 R PROF IVO CORSEUIL 2023 0 1 0 1 140 1,60 336,00 1.100.000,00 
+531 R PROF IVO CORSEUIL 2023 0 1 0 1 140 1,60 666,00 2.200.000,00 
+532 R PIQUARI 2023 0 1 0 1 60 1,30 249,00 380.000,00 
+533 R VITOR HUGO 2023 0 1 0 1 160 1,60 370,00 799.000,00 
+534 AV NEMOTO 2023 0 1 0 1 52 1,30 600,00 1.200.000,00 
+535 AV BOGOTA 2023 0 1 0 1 80 1,30 319,00 600.000,00 
+536 
+AV BRINO/ R Padre 
+Hildebrando 
+2023 0 1 0 1 60 1,30 324,00 450.000,00 
+537 R JAU 2023 0 1 0 1 45 1,30 425,00 450.000,00 
+538 R ANITA GARIBALDI 2024 0 0 1 0 235 1,60 363,00 1.500.000,00 
+539 AL TRES DE OUTUBRO 2024 0 0 1 1 80 1,30 469,00 1.000.000,00 
+540 
+R CARLOS TREIN FILHO/ R 
+Ten Cel Fabricio Pilar 
+2024 0 0 1 1 235 1,60 338,00 1.150.000,00 
+541 AV BERNARDI 2024 0 0 1 1 45 2,40 362,00 799.000,00 
+542 R ACELIO DAUDT 2024 0 0 1 1 190 1,90 300,00 1.000.000,00 
+543 R AMERICO VESPUCIO 2024 0 0 1 1 100 1,60 720,00 1.500.000,00 
+544 
+AV ENG JOSE MARIA DE 
+CARVALHO 
+2024 0 0 1 1 73 1,30 330,00 500.000,00 
+545 AV JOSE GERTUM 2024 0 0 1 1 150 1,30 344,00 850.000,00 
+546 R MARECHAL FROTA 2024 0 0 1 1 73 1,90 401,00 849.900,00 
+547 R DONA ALZIRA 2024 0 0 1 1 70 1,30 537,00 1.100.000,00 
+548 
+R COMENDADOR ALBINO 
+CUNHA 
+2024 0 0 1 1 45 1,30 321,00 320.000,00 
+549 
+R COMENDADOR ALBINO 
+CUNHA 
+2024 0 0 1 1 45 1,30 430,00 450.000,00 
+PROCESSO 001.014585.09.0.00000 
+27 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+550 R ENES BANDEIRA 2024 0 0 1 1 45 1,30 311,00 420.000,00 
+551 
+R ENES BANDEIRA/ R 
+Fernando Abbott 
+2024 0 0 1 1 45 1,30 285,00 495.000,00 
+552 R ACORES 2024 0 0 1 0 73 1,30 411,00 410.000,00 
+553 R DONA ALZIRA 2024 0 0 1 0 52 1,30 500,00 530.000,00 
+554 AV ASSIS BRASIL 2024 0 0 1 1 80 1,85 3.288,73 5.000.000,00 
+555 R PIAUI 2024 0 0 1 1 60 1,30 195,00 330.000,00 
+556 R CONSELHEIRO D'AVILA 2024 0 0 1 1 45 1,30 443,00 490.000,00 
+557 R EDMUNDO BASTIAN 2024 0 0 1 1 45 1,30 261,36 260.000,00 
+558 AV JOSE GERTUM 2024 0 0 1 1 150 1,30 358,00 570.000,00 
+559 R RAMIS GALVAO 2024 0 0 1 0 190 1,90 290,00 900.000,00 
+560 
+AV DR JOAO SIMPLICIO A 
+DE CARVALHO 
+2024 0 0 1 1 45 1,90 363,00 480.000,00 
+561 R TOURO PASSO 2024 0 0 1 1 60 1,30 325,00 550.000,00 
+562 R DOM PEDRO II 2024 0 0 1 1 300 1,90 1.427,00 7.500.000,00 
+563 
+PCA IMPERIO/ R das 
+Caravelas 
+2024 0 0 1 1 42 1,30 300,00 380.000,00 
+564 R DONA ALZIRA 2024 0 0 1 1 70 1,30 539,00 1.180.000,00 
+565 R MARIZ E BARROS 2024 0 0 1 1 140 1,30 209,00 600.000,00 
+566 R SACADURA CABRAL 2024 0 0 1 1 140 1,60 443,30 1.000.000,00 
+567 AV BENNO MENTZ 2024 0 0 1 0 42 1,90 402,00 400.000,00 
+568 R DAS CARAVELAS 2024 0 0 1 1 42 1,90 330,00 450.000,00 
+569 TRAV AMERICO SILVEIRA 2024 0 0 1 1 42 2,40 378,00 590.000,00 
+570 AV CARLOS GOMES 2024 0 0 1 1 380 1,90 811,00 4.500.000,00 
+571 AV ASSIS BRASIL 2024 0 0 1 0 80 1,30 395,63 415.000,00 
+572 R JAU 2024 0 0 1 1 45 1,30 425,00 600.000,00 
+573 AV CARLOS GOMES 2024 0 0 1 1 380 1,90 637,00 4.000.000,00 
+574 R CEL FEIJO 2024 0 0 1 1 100 1,60 303,00 712.000,00 
+575 R PADRE HILDEBRANDO 2024 0 0 1 1 60 1,30 143,00 280.000,00 
+576 R BARAO DE ITAQUI 2024 0 0 1 1 73 1,30 333,00 479.000,00 
+577 R DR EDUARDO CHARTIER 2024 0 0 1 1 100 1,60 244,00 380.000,00 
+578 
+R GERMANO PETERSEN 
+JUNIOR 
+2024 0 0 1 1 210 1,60 319,00 1.199.000,00 
+579 R JOAO PAETZEL 2024 0 0 1 1 150 1,30 218,00 500.000,00 
+580 R CARLOS VON KOSERITZ 2024 0 0 1 1 180 1,90 445,00 890.000,00 
+581 R OURO PRETO 2024 0 0 1 1 45 1,30 396,00 430.000,00 
+582 R DA GRACA 2024 0 0 1 1 45 1,30 297,00 280.000,00 
+583 AV BENNO MENTZ/ R Congo 2024 0 0 1 1 42 1,90 1.147,00 1.710.000,00 
+584 R MALI 2024 0 0 1 1 42 1,90 339,00 419.000,00 
+585 R ANDARAI 2024 0 0 1 1 190 1,90 392,00 1.200.000,00 
+586 R ALIANCA 2024 0 0 1 1 80 1,30 474,54 849.000,00 
+587 R LIBERO BADARO 2024 0 0 1 1 190 1,90 308,00 695.000,00 
+588 R MARTIN LUTHER KING 2024 0 0 1 1 52 1,30 300,00 420.000,00 
+PROCESSO 001.014585.09.0.00000 
+28 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+589 AV BERNARDI 2024 0 0 1 1 45 1,30 435,60 799.900,00 
+590 AV ASSIS BRASIL 2024 0 0 1 1 80 1,30 4.167,00 6.800.000,00 
+591 R ALBERTO SILVA 2024 0 0 1 1 42 1,30 400,00 425.000,00 
+592 R LAGOA DO PEIXE 2024 0 0 1 1 80 1,30 335,00 510.000,00 
+593 R FERNANDO CORTEZ 2024 0 0 1 1 73 2,40 740,00 1.900.000,00 
+594 R DOMINGOS MARTINS 2024 0 0 1 1 45 1,30 308,00 500.000,00 
+595 
+AV CARNEIRO DA 
+FONTOURA 
+2024 0 0 1 1 45 1,30 300,00 400.000,00 
+596 R JOAO ZANENGA 2024 0 0 1 1 45 1,30 530,00 599.000,00 
+597 R MARQUES DO POMBAL 2024 0 0 1 0 210 1,60 1.038,52 3.100.000,00 
+598 R JAVARI 2024 0 0 1 1 45 1,30 294,00 300.000,00 
+599 R DONA SEBASTIANA 2024 0 0 1 1 60 1,30 359,00 478.000,00 
+600 R DONA ALZIRA 2024 0 0 1 1 70 1,30 560,00 590.000,00 
+601 R EUDORO BERLINK 2024 0 0 1 1 235 1,60 422,00 1.690.000,00 
+602 R CARLOS VON KOSERITZ 2024 0 0 1 1 180 1,30 354,00 1.050.000,00 
+603 
+R COMENDADOR 
+RHEINGANTZ 
+2024 0 0 1 1 235 1,89 290,00 950.000,00 
+604 R ARTUR ROCHA 2024 0 0 1 1 235 1,60 580,80 2.700.000,00 
+605 R GUARARAPES 2024 0 0 1 1 140 1,60 256,00 650.000,00 
+606 R DOM PEDRO II 2024 0 0 1 1 300 1,90 772,00 5.110.000,00 
+607 
+R GEN PEDRO 
+BITTENCOURT 
+2024 0 0 1 1 190 1,90 300,00 1.050.000,00 
+608 R CEL FEIJO 2024 0 0 1 1 100 1,60 476,00 1.199.900,00 
+609 R CARLOS VON KOSERITZ 2024 0 0 1 1 180 1,30 387,00 1.050.000,00 
+610 
+R ZECA NETO/ Trav Prof 
+Emeterio Garcia Fernandez 
+2024 0 0 1 1 42 2,40 300,00 450.000,00 
+611 AV BRINO 2024 0 0 1 1 60 1,30 220,22 450.000,00 
+612 R MONTE FLOR 2024 0 0 1 1 45 1,30 464,88 496.000,00 
+613 R NIGERIA 2024 0 0 1 1 42 1,90 330,00 615.000,00 
+614 
+R PORTUGAL/ R General 
+Couto de Magalhães 
+2024 0 0 1 0 100 1,60 289,90 625.000,00 
+615 TRAV ORION 2024 0 0 1 1 42 1,90 405,00 900.000,00 
+616 
+R LIBANO/ R Honorio Silveira 
+Dias 
+2024 0 0 1 1 120 1,60 301,33 900.000,00 
+617 R PASCOAL PARULLA 2024 0 0 1 1 73 1,30 300,00 380.000,00 
+618 R JOAO DE MAGALHAES 2024 0 0 1 1 45 1,30 310,00 499.000,00 
+619 R DOMINGOS MARTINS 2024 0 0 1 1 45 1,30 336,00 373.000,00 
+620 R DOMINGOS MARTINS 2024 0 0 1 1 45 1,30 334,00 550.000,00 
+621 R PIAUI 2024 0 0 1 1 60 1,30 767,12 1.450.000,00 
+622 AV NEMOTO 2024 0 0 1 1 52 1,30 600,00 1.200.000,00 
+623 R DA GRACA 2024 0 0 1 1 45 1,30 262,72 371.000,00 
+624 R DA GRACA 2024 0 0 1 1 45 1,30 392,00 399.000,00 
+625 AV POLAR 2024 0 0 1 1 45 1,30 370,00 425.000,00 
+626 R MARTIN LUTHER KING 2024 0 0 1 0 52 1,30 300,00 390.000,00 
+PROCESSO 001.014585.09.0.00000 
+29 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+627 R JOAQUIM SILVEIRA 2024 0 0 1 1 52 1,30 300,00 375.000,00 
+628 
+AV BERNARDI/ Pca Arco 
+Verde 
+2024 0 0 1 1 45 1,30 355,00 370.000,00 
+629 AV BERNARDI 2024 0 0 1 1 45 1,30 427,00 850.000,00 
+630 
+R PROF BERTRAND 
+RUSSEL 
+2024 0 0 1 1 42 1,90 360,00 450.000,00 
+631 R MOEMA 2024 0 0 1 1 150 1,30 528,00 850.000,00 
+632 PCA MUNICIPAL 2024 0 0 1 1 45 1,30 297,20 290.000,00 
+633 R DOMINGOS MARTINS 2024 0 0 1 0 45 1,30 244,00 320.000,00 
+634 R MARQUES DE ALEGRETE 2024 0 0 1 1 100 1,30 653,00 1.200.000,00 
+635 R SAO NICOLAU 2024 0 0 1 1 60 1,30 150,00 299.000,00 
+636 R SYLVIO SANSON 2024 0 0 1 1 45 1,30 299,00 530.000,00 
+637 R SYLVIO SANSON 2024 0 0 1 1 45 1,30 325,00 500.000,00 
+638 R ESTACIO PESSOA 2024 0 0 1 1 45 1,30 361,00 700.000,00 
+639 R RICALDE MARQUES 2024 0 0 1 1 45 1,30 300,00 370.000,00 
+640 
+R DR PRUDENTE DE 
+MORAES 
+2024 0 0 1 1 150 1,30 444,00 850.000,00 
+641 R PORTO SEGURO 2024 0 0 1 1 42 1,90 300,00 320.000,00 
+642 R DR EDUARDO CHARTIER 2024 0 0 1 1 100 1,60 200,00 320.000,00 
+643 R AMELIA TELES 2024 0 0 1 0 190 1,60 433,00 1.277.534,84 
+644 AV BOGOTA 2024 0 0 1 1 80 1,30 319,00 599.000,00 
+645 R DA GRACA 2024 0 0 1 1 45 1,30 348,00 350.000,00 
+646 R CONSELHEIRO D'AVILA 2024 0 0 1 1 45 1,30 324,00 420.000,00 
+647 R TITO LIVIO ZAMBECARI 2024 0 0 1 1 235 1,60 217,00 1.100.000,00 
+648 R RAMIS GALVAO 2024 0 0 1 0 190 1,90 300,00 919.619,33 
+649 AV PLINIO BRASIL MILANO 2024 0 0 1 1 100 1,90 306,00 750.000,00 
+650 R GUILHERME KLIPPEL 2024 0 0 1 1 190 1,90 330,00 850.250,00 
+651 R RAMIS GALVAO 2024 0 0 1 0 190 1,90 600,00 2.021.250,00 
+652 R CARLOS TREIN FILHO 2024 0 0 1 1 235 1,90 277,00 920.000,00 
+653 R PADRE HENRIQUE LENZ 2024 0 0 1 0 45 1,30 300,00 500.000,00 
+654 R ANDARAI/ Av Grecia 2024 0 0 1 1 190 1,90 344,96 995.000,00 
+655 AV PALMEIRA 2024 0 0 1 1 250 1,60 522,00 1.949.000,00 
+656 AV TAQUARA 2024 0 0 1 1 190 1,60 252,00 690.000,00 
+657 
+R COMENDADOR 
+RHEINGANTZ 
+2024 0 0 1 1 235 1,60 197,00 500.000,00 
+658 R SANTA CATARINA 2024 0 0 1 1 60 1,30 400,00 500.000,00 
+659 R MARQUES DE ALEGRETE 2024 0 0 1 1 100 1,30 470,00 690.000,00 
+660 R EUDORO BERLINK 2024 0 0 1 1 235 1,60 217,80 950.000,00 
+661 R JOAO ABBOTT 2024 0 0 1 1 190 1,75 475,00 1.202.000,00 
+662 R MIRACEMA 2024 0 0 1 1 150 1,30 431,00 850.000,00 
+663 R ALBERTO SILVA 2024 0 0 1 1 42 1,90 767,00 1.300.000,00 
+664 
+R MAJOR HERCULES 
+GOMES LIMEIRA 
+2024 0 0 1 1 52 1,30 495,00 528.000,00 
+PROCESSO 001.014585.09.0.00000 
+30 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+665 R FONTOURA XAVIER 2024 0 0 1 1 45 1,30 557,00 901.000,00 
+666 
+R BADEN POWELL/ R Dr 
+Ricardo Gavenski 
+2024 0 0 1 0 65 1,30 522,88 500.000,00 
+667 R ILHEUS 2024 0 0 1 1 42 1,90 300,00 393.000,00 
+668 R CAMPOS SALES 2024 0 0 1 1 235 1,90 305,00 1.490.000,00 
+669 
+R FELIPE DE OLIVEIRA/ R 
+Cel Corte Real 
+2024 0 0 1 0 160 1,60 278,52 650.000,00 
+670 
+R PROF JOSE MARIA 
+RODRIGUES 
+2024 0 0 1 1 42 1,90 320,00 350.000,00 
+671 R ENG UBATUBA DE FARIA 2024 0 0 1 1 45 1,30 298,00 399.000,00 
+672 
+AV SERTORIO/ R Rodolfo 
+Simch 
+2024 0 0 1 1 90 1,30 3.583,00 6.949.900,00 
+673 
+TRAV OLINTHO 
+SANMARTIN 
+2024 0 0 1 1 73 1,90 330,00 645.000,00 
+674 
+AV ENG ALFREDO CORREA 
+DAUDT 
+2024 0 0 1 1 210 1,30 300,00 950.000,00 
+675 R AVARE 2024 0 0 1 0 41 1,30 435,60 357.500,00 
+676 R BISPO SARDINHA 2024 0 0 1 0 42 1,30 360,80 350.000,00 
+677 R JOAQUIM SILVEIRA 2024 0 0 1 1 52 1,30 352,00 680.000,00 
+678 
+R LIBANO/ R Honorio Silveira 
+Dias 
+2024 0 0 1 0 120 1,60 301,00 768.000,00 
+679 R MALI 2024 0 0 1 1 42 1,90 462,00 698.000,00 
+680 R FERNANDO ABBOTT 2024 0 0 1 1 45 1,30 408,00 530.000,00 
+681 R EDMUNDO BASTIAN 2024 0 0 1 0 45 1,30 348,48 372.000,00 
+682 R DARIO PEDERNEIRAS 2024 0 0 1 1 160 1,60 665,00 2.250.000,00 
+683 R DR EDUARDO CHARTIER 2024 0 0 1 1 100 1,60 852,00 1.990.000,00 
+684 AV PROTASIO ALVES 2024 0 0 1 1 120 1,89 441,00 900.000,00 
+685 R DR EDUARDO CHARTIER 2024 0 0 1 0 100 1,60 174,24 310.000,00 
+686 
+R SOUZA REIS/ R Dr João 
+Inacio 
+2024 0 0 1 0 120 1,30 487,00 1.025.000,00 
+687 R MATIAS JOSE BINS 2024 0 0 1 1 150 1,30 385,00 636.000,00 
+688 R ESTACIO DE SA 2024 0 0 1 1 150 1,30 434,00 950.000,00 
+689 R JOSE JULIANO 2024 0 0 1 1 52 1,30 300,00 320.000,00 
+690 R JAVARI 2024 0 0 1 1 45 1,30 451,00 435.000,00 
+691 TRAV ORION 2024 0 0 1 1 42 1,90 390,50 550.000,00 
+692 R JOSE SCUTARI 2024 0 0 1 1 190 1,90 330,00 697.000,00 
+693 
+R ATANASIO BELMONTE/ R 
+Jose Scutari 
+2024 0 0 1 1 190 1,90 300,00 800.000,00 
+694 R PORTUGAL 2024 0 0 1 1 100 1,60 360,00 953.000,00 
+695 R EMILIA STEFANI ALOISIO 2024 0 0 1 1 80 1,30 300,00 599.000,00 
+696 R DONA ALZIRA 2024 0 0 1 1 70 1,30 550,00 980.000,00 
+697 
+AV MARILAND/ Trav Eng 
+Alfredo Mayer Waldeck 
+2024 0 0 1 1 120 1,30 849,00 1.750.000,00 
+698 AV CEARA 2024 0 0 1 1 120 1,30 355,00 760.000,00 
+699 R ENG UBATUBA DE FARIA 2024 0 0 1 1 45 1,30 280,00 320.000,00 
+700 R DOM PEDRO II 2024 0 0 1 1 300 1,90 378,00 1.500.000,00 
+701 R PROF CECY CORDEIRO 2024 0 0 1 1 45 1,30 375,00 520.000,00 
+PROCESSO 001.014585.09.0.00000 
+31 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+THOFEHRN 
+702 R ALBERTO SILVA 2024 0 0 1 0 42 1,90 1.643,40 1.800.000,00 
+703 R ALVARES CABRAL 2024 0 0 1 1 73 2,40 439,00 799.000,00 
+704 R SOUZA REIS 2024 0 0 1 0 120 1,30 108,90 217.000,00 
+705 
+R GEN PEDRO 
+BITTENCOURT 
+2024 0 0 1 1 190 1,90 300,00 680.000,00 
+706 
+R GEN PEDRO 
+BITTENCOURT 
+2024 0 0 1 1 190 1,90 339,00 1.060.000,00 
+707 
+R FELICISSIMO DE 
+AZEVEDO 
+2024 0 0 1 1 210 1,60 267,00 650.000,00 
+708 R PEDRO IVO 2024 0 0 1 0 280 1,60 525,80 2.480.000,00 
+709 R FERNANDO ABBOTT 2024 0 0 1 1 45 1,30 289,00 500.000,00 
+710 AV MARILAND 2024 0 0 1 0 120 1,30 125,89 250.000,00 
+711 R LUZITANA 2024 0 0 1 1 120 1,60 363,00 1.100.000,00 
+712 R VISCONDE DE MACAE 2024 0 0 1 1 73 2,40 356,00 850.000,00 
+713 R EDMUNDO BASTIAN 2024 0 0 1 0 45 1,30 261,36 260.000,00 
+714 R MARANGUAPE 2024 0 0 1 1 140 1,60 477,75 800.000,00 
+715 R VISCONDE DE MACAE 2024 0 0 1 1 73 2,40 392,00 850.000,00 
+716 R DONA SEBASTIANA 2024 0 0 1 1 60 1,30 444,00 800.000,00 
+717 AV JOAO WALLIG 2024 0 0 1 1 190 1,90 337,00 840.000,00 
+718 R DOM DIOGO DE SOUZA 2024 0 0 1 1 73 1,90 522,00 1.200.000,00 
+719 
+AV BERNARDI/ R Amoroso 
+Costa 
+2024 0 0 1 1 45 1,30 764,00 1.490.000,00 
+720 R MURILO FURTADO 2024 0 0 1 1 250 1,60 574,00 2.800.000,00 
+721 AV CEARA 2024 0 0 1 1 120 1,30 330,00 900.000,00 
+722 R GUARARAPES 2024 0 0 1 1 140 1,60 588,00 1.198.000,00 
+723 R AMERICO VESPUCIO 2024 0 0 1 1 180 1,90 363,00 1.200.000,00 
+724 AV ASSIS CHATEAUBRIAND 2024 0 0 1 1 52 1,30 301,00 500.000,00 
+725 AV ASSIS CHATEAUBRIAND 2024 0 0 1 1 52 1,30 300,00 381.900,00 
+726 
+R GERMANO PETERSEN 
+JUNIOR 
+2024 0 0 1 1 210 1,72 353,00 850.000,00 
+727 R EDMUNDO BASTIAN 2024 0 0 1 1 45 1,30 352,00 382.700,00 
+728 R NICOLAU ELY 2024 0 0 1 1 45 1,30 315,00 500.000,00 
+729 TRAV VASCO DE ATAIDE 2024 0 0 1 1 42 1,30 341,00 397.000,00 
+730 R SANTA CATARINA 2024 0 0 1 1 60 1,30 415,00 600.000,00 
+731 R OURO PRETO 2024 0 0 1 1 41 1,30 348,00 330.000,00 
+732 R NOVE DE MARCO 2024 0 0 1 1 42 1,30 306,00 420.000,00 
+733 AV BERNARDI 2024 0 0 1 1 45 1,30 436,00 580.000,00 
+734 R PIAUI 2024 0 0 1 1 60 1,30 405,00 650.000,00 
+735 R PIQUARI 2024 0 0 1 1 60 1,30 249,00 290.000,00 
+736 
+R MAJOR HERCULES 
+GOMES LIMEIRA 
+2024 0 0 1 1 52 1,30 305,00 430.000,00 
+737 R DIAMANTINA 2024 0 0 1 0 45 1,30 223,09 210.000,00 
+738 R AUGUSTO SEVERO 2024 0 0 1 1 100 1,30 646,00 1.000.000,00 
+PROCESSO 001.014585.09.0.00000 
+32 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+739 R DOM PEDRO II 2024 0 0 1 1 300 1,90 377,00 1.500.000,00 
+740 R LUIS LUZ 2024 0 0 1 1 190 1,90 300,00 799.000,00 
+741 
+R GERALDO SOUZA 
+MOREIRA 
+2024 0 0 1 1 190 1,90 300,00 770.000,00 
+742 
+R SPORT CLUB SAO JOSE/ 
+R Leopoldo de Freitas 
+2024 0 0 1 1 73 1,30 285,00 545.000,00 
+743 R SACADURA CABRAL 2024 0 0 1 1 140 1,60 408,00 1.100.000,00 
+744 R FONTOURA XAVIER 2024 0 0 1 1 45 1,30 360,00 424.000,00 
+745 R DOMINGOS MARTINS 2024 0 0 1 1 45 1,30 334,00 350.000,00 
+746 R MATIAS JOSE BINS 2024 0 0 1 1 210 1,30 551,00 1.900.000,00 
+747 R MATIAS JOSE BINS 2024 0 0 1 1 150 1,30 350,00 780.000,00 
+748 
+R ARTUR FABIAO 
+CARNEIRO 
+2024 0 0 1 1 190 1,90 300,00 689.000,00 
+749 AV TEIXEIRA MENDES 2024 0 0 1 1 150 1,30 363,00 750.000,00 
+750 AV TEIXEIRA MENDES 2024 0 0 1 1 150 1,30 798,60 2.000.000,00 
+751 R PERO VAZ DE CAMINHA 2024 0 0 1 1 42 1,30 330,00 520.000,00 
+752 R DOM PEDRO II 2024 0 0 1 1 300 1,90 449,00 2.000.000,00 
+753 
+AV ENG FREDERICO 
+DAHNE/ R Engº Sadi Castro 
+2024 0 0 1 1 45 1,30 280,00 550.000,00 
+754 
+R PADRE JORGE 
+SEDELMAYR S J/ R Pascoal 
+Parulla 
+2024 0 0 1 1 73 1,30 333,00 758.000,00 
+755 R EDMUNDO BASTIAN 2024 0 0 1 1 45 1,30 237,00 450.000,00 
+756 R FERNANDO ABBOTT 2024 0 0 1 1 45 1,30 746,00 1.250.000,00 
+757 R ALBERTO SILVA 2024 0 0 1 1 42 1,30 297,00 525.000,00 
+758 
+R ANTONIO JOAQUIM 
+MESQUITA 
+2024 0 0 1 1 45 1,90 302,00 620.000,00 
+759 R ALVARES CABRAL 2024 0 0 1 0 73 2,40 367,18 700.000,00 
+760 
+AV CARNEIRO DA 
+FONTOURA 
+2024 0 0 1 1 73 1,30 265,00 409.900,00 
+761 TRAV SAO JACO 2024 0 0 1 1 100 1,60 550,00 800.000,00 
+762 AV PROTASIO ALVES 2024 0 0 1 1 250 1,90 509,86 1.700.000,00 
+763 R MONTE PASCOAL 2024 0 0 1 1 42 1,30 300,00 450.000,00 
+764 R MORRETES 2024 0 0 1 1 60 1,30 406,00 450.000,00 
+765 R FELIPE BECKER 2024 0 0 1 0 210 1,30 616,00 1.400.000,00 
+766 R GASTON ENGLERT 2024 0 0 1 1 73 1,90 363,00 850.000,00 
+767 R EUGENIO DU PASQUIER 2024 0 0 1 1 45 1,30 400,00 480.000,00 
+PROCESSO 001.014585.09.0.00000 
+33 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+GEOPOSICIONAMENTO DA AMOSTRA DE DADOS EM RELAÇÃO AO IMÓVEL AVALIANDO 
+AVALIANDO 
+AMOSTRA DE DADOS 
+PROCESSO 001.014585.09.0.00000 
+34 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+ANEXO II – PLANILHA DE CÁLCULO E RESULTADOS ESTATÍSTICOS 
+MODELO DE AVALIAÇÃO: MOD_V_TER_Z2_013E 
+Modelo Clássico de Regressão 
+Desvio Padrão 0,195 
+Estatística Fc 1224,5904 
+Nível de Significância do Modelo 0,0001 
+Coeficiente de determinação 0,9187 
+Coeficiente de determinação ajustado 0,9179 
+Observações 767 
+Coeficiente de correlação 0,9585 
+RESULTADOS POR VARIÁVEL 
+Variável Escala Coeficientes Desvio Padrão Estatística t Nível de Significância 
+Interseção 6,68 0,0902 74,045 0,0000 
+2022 x 0,1056 0,0218 4,8397 0,0000 
+2023 x 0,0622 0,0199 3,1315 0,0018 
+2024 x 0,067 0,0195 3,4347 0,0006 
+FON x 0,1922 0,0206 9,3262 0,0000 
+RH x 0,0049 0,0001 48,7167 0,0000 
+IAPOND Ln(x) 0,2929 0,0423 6,9311 0,0000 
+ATTOTAL Ln(x) 0,9978 0,0145 68,9172 0,0000 
+VTOTAL Ln(x) 
+MODELO 
+MATRIZ DE CORRELAÇÕES 
+2022 2023 2024 FON RH IAPOND ATTOTAL VTOTAL 
+2022 1 
+2023 -0,3 1 
+2024 -0,32 -0,4 1 
+FON -0,12 0,03 0,01 1 
+RH 0,06 -0,02 -0,07 -0,06 1 
+IAPOND 0 -0,02 -0,01 0,02 0,38 1 
+ATTOTAL 0,03 0 -0,04 0,01 0,07 0,06 1 
+VTOTAL 0,08 -0,01 -0,06 0,07 0,62 0,33 0,76 1 
+VTOTAL = 796,3104 * 1,1114 ^ 2022 * 1,0642 ^ 2023 * 1,0693 ^ 2024 * 1,2119 ^ FON * 1,0049 ^ RH * IAPOND ^ 
+0,2929 * ATTOTAL ^ 0,9978 
+PROCESSO 001.014585.09.0.00000 
+35 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+RESÍDUOS 
+Dados 
+Preços 
+Observados 
+Preços 
+Ajustados 
+Resíduos 
+Resíduos 
+Padronizados 
+Resíduos 
+Studentizados 
+1 13,1806323 12,913883 0,26675 1,368010492 1,373154221 
+2 12,8479265 12,87208 -0,02415 -0,123870476 -0,124342114 
+3 13,9108207 13,718367 0,192454 0,986988037 0,990696913 
+4 13,4444469 13,617142 -0,1727 -0,885656986 -0,88897972 
+5 14,4060711 14,354486 0,051585 0,264552496 0,265904866 
+6 13,1223634 13,39708 -0,27472 -1,408871598 -1,414417724 
+7 13,9978321 14,111184 -0,11335 -0,58132018 -0,583429658 
+8 13,2533916 13,298284 -0,04489 -0,230227495 -0,231001851 
+9 13,3692235 13,201673 0,16755 0,859273564 0,863578842 
+10 13,0170029 12,971997 0,045006 0,230808526 0,233280981 
+11 13,1223634 13,045639 0,076725 0,393478324 0,394872274 
+12 13,4429965 13,449655 -0,00666 -0,034149737 -0,034344055 
+13 14,7318013 14,866277 -0,13448 -0,689649197 -0,695696167 
+14 13,5670492 13,727714 -0,16067 -0,823962769 -0,827061879 
+15 13,0794559 13,060171 0,019285 0,098900834 0,099464171 
+16 12,6760763 12,927024 -0,25095 -1,286974187 -1,291794852 
+17 14,8271115 14,663879 0,163232 0,837128879 0,84562828 
+18 13,6529916 13,676738 -0,02375 -0,121783996 -0,122319049 
+19 13,1203614 13,00935 0,111011 0,569313592 0,571349471 
+20 13,2707834 13,29123 -0,02045 -0,104857833 -0,105290079 
+21 13,1806323 13,398405 -0,21777 -1,11683723 -1,120618595 
+22 14,2209757 14,221563 -0,00059 -0,003013176 -0,003057349 
+23 13,0170029 12,936975 0,080028 0,410418038 0,412647709 
+24 13,8135086 13,595369 0,21814 1,118716913 1,123523485 
+25 13,4473412 13,254271 0,19307 0,990148195 0,997943409 
+26 13,2176736 13,126604 0,091069 0,467043538 0,468648965 
+27 13,9978321 13,716017 0,281816 1,44527594 1,450705813 
+28 13,244581 13,487454 -0,24287 -1,245559073 -1,250588826 
+29 12,99453 12,940007 0,054523 0,279618899 0,280669774 
+30 12,3883942 12,422847 -0,03445 -0,176687302 -0,177595756 
+31 13,4588356 13,676738 -0,2179 -1,117502568 -1,122412262 
+32 12,3883942 12,582757 -0,19436 -0,996777022 -1,005364301 
+33 13,1203614 13,135187 -0,01483 -0,076032089 -0,07646003 
+34 13,2176736 12,988703 0,228971 1,17426413 1,178534338 
+35 15,6718085 15,961363 -0,28955 -1,484963834 -1,521007805 
+PROCESSO 001.014585.09.0.00000 
+36 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+36 13,3847276 13,374138 0,010589 0,054306954 0,05450114 
+37 13,1223634 12,956039 0,166325 0,852986207 0,857969625 
+38 13,0389818 12,956039 0,082943 0,425368156 0,427853292 
+39 13,3847276 13,046442 0,338285 1,734877422 1,741000198 
+40 13,9630681 14,021474 -0,05841 -0,299530068 -0,30072376 
+41 13,1203614 12,893601 0,226761 1,162930178 1,167288834 
+42 13,4588356 13,453754 0,005082 0,026060315 0,026160987 
+43 12,8967167 12,956039 -0,05932 -0,30423054 -0,306007952 
+44 14,2209757 14,443001 -0,22203 -1,138643665 -1,146346357 
+45 13,2176736 13,312933 -0,09526 -0,488531281 -0,491264563 
+46 13,7953079 13,586066 0,209242 1,073084518 1,077091855 
+47 13,3847276 13,585235 -0,20051 -1,028291164 -1,032499339 
+48 14,1397656 13,84953 0,290235 1,488455881 1,495248139 
+49 12,6698067 12,893601 -0,22379 -1,147715189 -1,15201682 
+50 12,6760763 12,903529 -0,22745 -1,166480178 -1,170835798 
+51 12,8212583 12,932557 -0,1113 -0,570791249 -0,572886624 
+52 13,4545407 13,323744 0,130797 0,670784672 0,673153498 
+53 13,1223634 13,080653 0,04171 0,213907168 0,214659566 
+54 14,2792446 14,182635 0,096609 0,495454761 0,498056193 
+55 13,9725143 13,752502 0,220012 1,128319552 1,134685994 
+56 12,6115378 12,864664 -0,25313 -1,298144821 -1,303131216 
+57 13,5278285 13,375002 0,152826 0,78376176 0,787118872 
+58 13,71015 13,367297 0,342853 1,758305208 1,763673098 
+59 13,9978321 13,818247 0,179585 0,920993474 0,924717297 
+60 13,3212142 13,470771 -0,14956 -0,766993719 -0,774299433 
+61 13,9108207 14,05986 -0,14904 -0,764341323 -0,769049085 
+62 13,7746886 13,676738 0,09795 0,502332123 0,504539095 
+63 14,9723918 14,676011 0,296381 1,519972571 1,529906551 
+64 13,629181 13,283251 0,34593 1,774084616 1,77963418 
+65 13,9108207 13,664963 0,245858 1,260868948 1,272391451 
+66 13,5278285 13,302005 0,225823 1,158123124 1,165815345 
+67 13,5007998 13,528383 -0,02758 -0,141459647 -0,142093912 
+68 12,94801 13,07799 -0,12998 -0,666594195 -0,670378487 
+69 12,873902 13,035907 -0,162 -0,830833149 -0,835589343 
+70 13,592367 13,618659 -0,02629 -0,13483633 -0,135424231 
+71 13,3692235 13,116257 0,252966 1,297323865 1,301950744 
+72 13,3847276 13,091224 0,293504 1,505218563 1,510445411 
+73 15,7324332 15,655376 0,077057 0,395184444 0,402814122 
+74 12,9042074 12,748043 0,156164 0,800878871 0,804101059 
+75 13,2176736 13,229363 -0,01169 -0,05994981 -0,060470344 
+PROCESSO 001.014585.09.0.00000 
+37 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+76 12,7367009 13,0552 -0,3185 -1,633407118 -1,639380945 
+77 13,3046849 13,423071 -0,11839 -0,607135388 -0,609424955 
+78 12,8212583 12,893601 -0,07234 -0,37100377 -0,37239429 
+79 12,7656884 13,047415 -0,28173 -1,444818737 -1,450009904 
+80 13,7642173 13,816279 -0,05206 -0,266996427 -0,268408708 
+81 13,9099112 13,670528 0,239383 1,227662089 1,23146976 
+82 13,060488 13,054814 0,005674 0,02910067 0,029349472 
+83 14,4833399 14,538521 -0,05518 -0,282992362 -0,286406848 
+84 15,8033849 15,812015 -0,00863 -0,044256475 -0,045198284 
+85 13,0170029 13,239479 -0,22248 -1,140958936 -1,145791904 
+86 13,0170029 12,893601 0,123402 0,632861659 0,635233622 
+87 12,8479265 12,844905 0,003022 0,015497235 0,015557182 
+88 13,112313 13,051141 0,061172 0,313717317 0,315507464 
+89 12,8212583 12,887197 -0,06594 -0,338160934 -0,340180657 
+90 12,7656884 12,84612 -0,08043 -0,412487699 -0,414075346 
+91 13,768419 13,771841 -0,00342 -0,017547535 -0,017621838 
+92 12,7068479 12,502715 0,204133 1,046886583 1,051926599 
+93 13,5144055 13,732355 -0,21795 -1,117744515 -1,121950724 
+94 14,7318013 14,907731 -0,17593 -0,902244526 -0,910528648 
+95 13,2963167 13,497705 -0,20139 -1,032809197 -1,037252777 
+96 14,1519828 14,31783 -0,16585 -0,850537202 -0,854766054 
+97 13,4588356 13,453754 0,005082 0,026060315 0,026160987 
+98 14,6484197 14,815799 -0,16738 -0,858394282 -0,868566456 
+99 13,7953079 13,718916 0,076392 0,391772083 0,393441339 
+100 12,9598444 12,932557 0,027287 0,139940361 0,140454082 
+101 12,8293337 12,905588 -0,07625 -0,391064376 -0,392516085 
+102 12,9551275 12,898739 0,056388 0,289184417 0,291522457 
+103 16,2761659 16,276524 -0,00036 -0,001837485 -0,00188412 
+104 13,2356921 13,484513 -0,24882 -1,276066323 -1,287457696 
+105 13,112313 13,42042 -0,30811 -1,580108254 -1,585542434 
+106 13,2707834 13,23666 0,034123 0,174999797 0,175687883 
+107 13,2176736 13,256345 -0,03867 -0,198325372 -0,199018401 
+108 14,1156152 13,912363 0,203252 1,042366415 1,047659905 
+109 14,5420925 14,439431 0,102661 0,526493029 0,5320844 
+110 12,6443276 12,850157 -0,20583 -1,055583942 -1,059640483 
+111 12,8992198 12,995862 -0,09664 -0,495624372 -0,497399788 
+112 12,7656884 12,940007 -0,17432 -0,893982672 -0,897342474 
+113 13,0170029 12,94601 0,070992 0,364080637 0,366214019 
+114 12,8992198 12,844905 0,054315 0,278552109 0,2796296 
+115 12,6760763 12,972725 -0,29665 -1,521347573 -1,527025445 
+PROCESSO 001.014585.09.0.00000 
+38 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+116 13,9978321 13,931114 0,066718 0,34216122 0,343515356 
+117 13,2176736 13,3316 -0,11393 -0,584265223 -0,5862535 
+118 14,2792446 14,4605 -0,18126 -0,929560126 -0,934342155 
+119 12,7798731 12,635202 0,144671 0,741939142 0,748248175 
+120 13,5985976 13,272888 0,32571 1,670384528 1,676045232 
+121 13,592367 13,341361 0,251006 1,287272108 1,295575654 
+122 13,6506359 13,404329 0,246307 1,263172222 1,2675755 
+123 13,3847276 13,105625 0,279103 1,431362402 1,436229395 
+124 14,1519828 14,33786 -0,18588 -0,953261233 -0,958510443 
+125 13,5985976 13,792785 -0,19419 -0,995879877 -1,00006869 
+126 14,2209757 14,190432 0,030543 0,156639224 0,157287277 
+127 13,6989767 13,899395 -0,20042 -1,027833814 -1,032048637 
+128 13,3999951 13,40023 -0,00024 -0,001206119 -0,001213574 
+129 14,7115986 14,883869 -0,17227 -0,883480601 -0,889616487 
+130 15,3841265 15,594276 -0,21015 -1,077739767 -1,090335048 
+131 13,4473412 13,676738 -0,2294 -1,176450869 -1,181619549 
+132 13,3847276 13,335551 0,049177 0,25220159 0,252979226 
+133 13,6529916 13,468922 0,18407 0,943992067 0,946896383 
+134 14,2029278 14,391154 -0,18823 -0,965307852 -0,974211711 
+135 14,5086577 14,434708 0,07395 0,379249706 0,382276269 
+136 14,6909793 14,594145 0,096834 0,496608676 0,49964164 
+137 13,71015 13,948712 -0,23856 -1,223451774 -1,228435461 
+138 15,0319059 14,859196 0,17271 0,885733888 0,890879873 
+139 13,9978321 14,162766 -0,16493 -0,845852408 -0,849888999 
+140 13,3847276 13,177786 0,206942 1,061290579 1,064906203 
+141 14,3461388 14,412106 -0,06597 -0,338311034 -0,339726066 
+142 13,7112605 13,476946 0,234315 1,201670606 1,20649613 
+143 14,3751263 14,262739 0,112387 0,576371631 0,579278401 
+144 13,6411572 13,607524 0,033633 0,172485316 0,173241171 
+145 13,5278285 13,791315 -0,26349 -1,351274103 -1,356701736 
+146 13,3847276 13,654961 -0,27023 -1,385878626 -1,391795821 
+147 13,5278285 13,190905 0,336923 1,727892359 1,734270608 
+148 13,5144055 13,701796 -0,18739 -0,961020165 -0,964626732 
+149 12,5425449 12,762536 -0,21999 -1,128213799 -1,132725467 
+150 13,810498 13,794231 0,016267 0,083423657 0,083719901 
+151 12,7068479 12,918661 -0,21181 -1,086272316 -1,090306401 
+152 15,60727 15,514498 0,092772 0,475776271 0,483590042 
+153 14,0623706 13,932286 0,130084 0,667130858 0,670818137 
+154 12,7656884 12,859513 -0,09383 -0,481176688 -0,483019274 
+155 13,3847276 13,676738 -0,29201 -1,497561277 -1,504140741 
+PROCESSO 001.014585.09.0.00000 
+39 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+156 13,5278285 13,818862 -0,29103 -1,492547068 -1,503623179 
+157 12,9715405 12,885773 0,085767 0,439852067 0,441520769 
+158 13,0815414 12,966638 0,114904 0,58927732 0,591462698 
+159 13,1806323 12,94855 0,232082 1,190222041 1,194654965 
+160 12,8967167 12,781486 0,115231 0,590953361 0,593333094 
+161 13,2176736 13,128617 0,089057 0,456722621 0,461268034 
+162 13,8145101 13,849365 -0,03485 -0,178750931 -0,179673839 
+163 12,8293337 12,859513 -0,03018 -0,154775404 -0,15536809 
+164 12,8479265 12,866144 -0,01822 -0,093424874 -0,093781757 
+165 12,8346813 12,536335 0,298346 1,530051562 1,537065382 
+166 13,1203614 13,090964 0,029397 0,150761757 0,151284508 
+167 13,8155106 13,689788 0,125723 0,644761144 0,647179159 
+168 14,4615661 14,347761 0,113805 0,58364104 0,586609249 
+169 12,7656884 13,051314 -0,28563 -1,464816051 -1,471812411 
+170 14,2209757 14,248305 -0,02733 -0,140158713 -0,14106496 
+171 14,347902 14,477425 -0,12952 -0,664253497 -0,66746456 
+172 13,8155106 13,811716 0,003795 0,019461127 0,019555385 
+173 14,2209757 13,883073 0,337902 1,732914226 1,738893121 
+174 12,8609986 13,08217 -0,22117 -1,134265581 -1,138406085 
+175 13,5171045 13,390893 0,126212 0,647270076 0,649365043 
+176 12,9598444 13,052698 -0,09285 -0,476193243 -0,477956974 
+177 13,4588356 13,586894 -0,12806 -0,656740527 -0,661974416 
+178 15,2018049 14,974032 0,227773 1,168122039 1,181911743 
+179 12,1007121 11,936149 0,164564 0,843955212 0,853473861 
+180 12,7628272 12,951755 -0,18893 -0,96890701 -0,973452402 
+181 16,4065774 16,316413 0,090164 0,462403682 0,475834788 
+182 13,592367 13,840303 -0,24794 -1,271527846 -1,27725747 
+183 12,7654027 13,090039 -0,32464 -1,664879253 -1,672410494 
+184 13,7079253 13,782374 -0,07445 -0,381805041 -0,383823433 
+185 13,3847276 13,61084 -0,22611 -1,159604282 -1,165235108 
+186 13,8155106 13,782374 0,033137 0,169939867 0,170838245 
+187 13,5860974 13,410935 0,175162 0,898309689 0,901916349 
+188 13,8224862 13,917351 -0,09487 -0,486510453 -0,489259092 
+189 14,1361437 14,046529 0,089615 0,459586685 0,463008594 
+190 13,3847276 13,045642 0,339085 1,73898064 1,746965848 
+191 12,8992198 12,973581 -0,07436 -0,381359769 -0,38529466 
+192 13,1223634 13,144823 -0,02246 -0,115181615 -0,116079956 
+193 13,1021607 13,296124 -0,19396 -0,994730175 -0,999179575 
+194 14,2142867 14,091264 0,123022 0,6309139 0,633585348 
+195 13,4389913 13,112953 0,326039 1,672070863 1,67973265 
+PROCESSO 001.014585.09.0.00000 
+40 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+196 13,9716592 13,858138 0,113521 0,582188754 0,585946201 
+197 13,8155106 13,943474 -0,12796 -0,656255867 -0,659420494 
+198 13,4298481 13,752797 -0,32295 -1,656228265 -1,663462875 
+199 13,7746886 13,74829 0,026399 0,135383655 0,135918804 
+200 12,8992198 12,758315 0,140905 0,722622297 0,728399064 
+201 13,1223634 13,271963 -0,1496 -0,767211207 -0,770638011 
+202 15,8304136 15,530372 0,300041 1,53874438 1,561877059 
+203 13,71015 13,379796 0,330354 1,694201969 1,702138716 
+204 13,0815414 13,156776 -0,07524 -0,385839099 -0,388418459 
+205 13,56961 13,472932 0,096678 0,4958077 0,497750012 
+206 14,4730306 14,386802 0,086229 0,442218734 0,444580436 
+207 13,7953079 13,489868 0,30544 1,566431083 1,573070096 
+208 14,1397656 13,87663 0,263135 1,349475502 1,356294797 
+209 14,0771053 14,017999 0,059107 0,303125081 0,304926817 
+210 13,6529916 13,628001 0,024991 0,128165235 0,129000807 
+211 14,6264408 14,608986 0,017455 0,089517667 0,09000858 
+212 13,9978321 14,024204 -0,02637 -0,135248744 -0,135989422 
+213 15,319588 15,309428 0,010159 0,052102425 0,052558236 
+214 14,1156152 13,782374 0,333241 1,709009965 1,718044556 
+215 14,4573644 14,133271 0,324094 1,66209635 1,67026391 
+216 16,0105104 15,721816 0,288695 1,480556275 1,49900014 
+217 14,6484197 14,508421 0,139998 0,717974332 0,722830815 
+218 12,7068479 12,99558 -0,28873 -1,48074878 -1,492243139 
+219 12,9598444 12,85227 0,107575 0,551690288 0,554386851 
+220 12,5947306 12,926738 -0,33201 -1,702682284 -1,715942941 
+221 12,7068479 12,869449 -0,1626 -0,833891984 -0,842619314 
+222 13,1806323 13,424673 -0,24404 -1,251547889 -1,261201597 
+223 13,6704848 13,933986 -0,2635 -1,351353798 -1,363924666 
+224 13,9108207 13,789934 0,120887 0,619962253 0,625458052 
+225 14,1156152 14,193315 -0,0777 -0,398478457 -0,402674081 
+226 13,9978321 14,160043 -0,16221 -0,831891829 -0,835301068 
+227 12,8479265 13,160836 -0,31291 -1,604738128 -1,611926272 
+228 14,2855142 14,477607 -0,19209 -0,985137611 -0,993481224 
+229 12,3883942 12,688392 -0,3 -1,538522659 -1,550862103 
+230 12,8212583 12,616265 0,204993 1,051296198 1,060032422 
+231 14,9786614 14,716588 0,262073 1,344026621 1,356003787 
+232 13,4588356 13,341637 0,117199 0,60104682 0,6034518 
+233 14,2142867 14,048692 0,165595 0,849245738 0,85805131 
+234 13,8145101 13,94115 -0,12664 -0,649468223 -0,653104755 
+235 13,5797882 13,435909 0,143879 0,73787582 0,743306442 
+PROCESSO 001.014585.09.0.00000 
+41 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+236 14,5086577 14,833018 -0,32436 -1,663461621 -1,673455862 
+237 13,6553418 13,509964 0,145377 0,745560491 0,748795427 
+238 15,8304136 15,874172 -0,04376 -0,224414347 -0,226957622 
+239 12,8992198 13,15701 -0,25779 -1,322061385 -1,332373323 
+240 13,9978321 13,844028 0,153805 0,788778523 0,795263469 
+241 12,8479265 12,661454 0,186473 0,95631585 0,964098351 
+242 13,592367 13,429379 0,162988 0,835873814 0,839489373 
+243 15,0682735 14,727589 0,340685 1,747183943 1,759092768 
+244 13,5144055 13,413119 0,101286 0,519440505 0,521804121 
+245 12,8346813 12,94499 -0,11031 -0,56571377 -0,568373879 
+246 13,4444469 13,508947 -0,0645 -0,330784445 -0,332282996 
+247 12,886641 12,999236 -0,1126 -0,577437478 -0,580084728 
+248 13,8054602 13,964297 -0,15884 -0,814588239 -0,818668122 
+249 14,0778748 13,784376 0,293498 1,505191048 1,511094634 
+250 13,3847276 13,243598 0,14113 0,723775942 0,728550593 
+251 13,0752718 13,002557 0,072715 0,372915809 0,374623542 
+252 13,0752718 12,999236 0,076036 0,389944952 0,391732647 
+253 13,7321289 13,91473 -0,1826 -0,936458617 -0,941847959 
+254 13,9978321 13,791892 0,20594 1,056150459 1,061778354 
+255 12,2055725 12,234009 -0,02844 -0,145835433 -0,146940565 
+256 14,5086577 14,39987 0,108788 0,55791223 0,563208923 
+257 12,8967167 13,132464 -0,23575 -1,2090162 -1,214489917 
+258 12,8989698 12,853679 0,045291 0,232272627 0,233405035 
+259 13,7589402 13,64208 0,11686 0,599308832 0,603475902 
+260 12,4874851 12,752765 -0,26528 -1,360474794 -1,371321147 
+261 13,0497927 13,371944 -0,32215 -1,652135642 -1,659593924 
+262 13,4588356 13,144297 0,314539 1,613094198 1,620332392 
+263 12,9715405 13,061674 -0,09013 -0,462246425 -0,465403845 
+264 13,2996724 13,032655 0,267017 1,369383189 1,375582216 
+265 14,3162858 14,176493 0,139793 0,716921719 0,720701475 
+266 13,1843988 13,268237 -0,08384 -0,429958144 -0,432787093 
+267 13,0389818 13,27363 -0,23465 -1,203382221 -1,211295985 
+268 13,3045183 13,505866 -0,20135 -1,032599647 -1,039858172 
+269 12,94801 13,005603 -0,05759 -0,295364463 -0,297560328 
+270 12,8992198 12,984354 -0,08513 -0,436605714 -0,439911357 
+271 12,8992198 12,995439 -0,09622 -0,49345564 -0,497188165 
+272 13,5528462 13,330309 0,222537 1,141271392 1,146317783 
+273 13,1143312 13,40219 -0,28786 -1,476267348 -1,482969353 
+274 12,8992198 12,95054 -0,05132 -0,263193528 -0,264433461 
+275 14,2665862 13,949158 0,317428 1,627912734 1,641103406 
+PROCESSO 001.014585.09.0.00000 
+42 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+276 12,7656884 12,955792 -0,1901 -0,974937017 -0,97950444 
+277 14,1870741 13,998906 0,188168 0,965009235 0,970659826 
+278 13,4588356 13,264599 0,194237 0,996134253 1,000582265 
+279 13,4298481 13,693604 -0,26376 -1,352659552 -1,358338402 
+280 13,9978321 13,890714 0,107118 0,549351272 0,552008314 
+281 13,4588356 13,45462 0,004216 0,021620619 0,021841218 
+282 13,3692235 13,373839 -0,00462 -0,023672933 -0,02389836 
+283 14,2209757 14,167342 0,053634 0,275057279 0,276362156 
+284 13,9108207 13,671543 0,239278 1,227122809 1,232604257 
+285 14,0778748 14,128537 -0,05066 -0,259817231 -0,263058145 
+286 15,0682735 14,889614 0,178659 0,916245026 0,922180723 
+287 13,7642173 13,844912 -0,08069 -0,413839454 -0,415704928 
+288 13,8643007 13,921915 -0,05761 -0,295469484 -0,297290972 
+289 13,0815414 13,072126 0,009416 0,048287189 0,048646742 
+290 12,873902 13,195672 -0,32177 -1,65017933 -1,662645171 
+291 13,592242 13,337277 0,254965 1,307574647 1,313447507 
+292 14,4615661 14,453397 0,008169 0,041895404 0,04213724 
+293 13,6529916 13,824379 -0,17139 -0,878948835 -0,883260618 
+294 13,1223634 12,978365 0,143998 0,738486573 0,741921011 
+295 12,9239124 12,838229 0,085683 0,439422892 0,442808759 
+296 14,5833013 14,312157 0,271144 1,390546577 1,402854043 
+297 14,350248 14,4157 -0,06545 -0,33566581 -0,338661653 
+298 13,3028499 13,347409 -0,04456 -0,228520929 -0,231104937 
+299 14,4833399 14,576899 -0,09356 -0,47981236 -0,482586715 
+300 15,7397592 15,761011 -0,02125 -0,108989994 -0,111159404 
+301 13,6529916 13,815092 -0,1621 -0,831323447 -0,835665214 
+302 14,0778748 13,950342 0,127533 0,654046375 0,65733181 
+303 13,9465388 14,049269 -0,10273 -0,526848349 -0,529452302 
+304 13,4444469 13,717567 -0,27312 -1,400680615 -1,406992813 
+305 13,8254609 13,776164 0,049297 0,252817448 0,253810639 
+306 13,0908727 13,147073 -0,0562 -0,288217933 -0,2895108 
+307 13,9978321 14,011779 -0,01395 -0,071523284 -0,07185566 
+308 13,0170029 12,999236 0,017767 0,091116023 0,091533742 
+309 13,4588356 13,687541 -0,2287 -1,172901077 -1,182928387 
+310 14,0778748 13,949158 0,128717 0,660116803 0,665465606 
+311 13,8775459 13,782374 0,095172 0,488084999 0,490665235 
+312 13,5911162 13,787697 -0,19658 -1,00815368 -1,013299821 
+313 13,112313 13,427072 -0,31476 -1,614222293 -1,632408511 
+314 12,7656884 13,058451 -0,29276 -1,501418735 -1,513674733 
+315 13,9288392 14,070182 -0,14134 -0,724868395 -0,728769128 
+PROCESSO 001.014585.09.0.00000 
+43 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+316 13,71015 13,361124 0,349026 1,789961468 1,801677314 
+317 14,0778748 14,268401 -0,19053 -0,977103367 -0,982588041 
+318 13,4060374 13,283756 0,122282 0,627115798 0,629725184 
+319 14,2855142 14,230299 0,055216 0,283170107 0,285461948 
+320 14,1519828 13,955 0,196982 1,010214029 1,016187851 
+321 13,2516357 13,326796 -0,07516 -0,385454663 -0,387702792 
+322 12,873902 12,965149 -0,09125 -0,467954835 -0,470140333 
+323 12,7910777 12,999236 -0,20816 -1,067529062 -1,072423126 
+324 13,7726031 13,648433 0,12417 0,636797686 0,639942698 
+325 13,2176736 12,999236 0,218437 1,120244782 1,125380521 
+326 13,3046849 13,312695 -0,00801 -0,041081476 -0,04126549 
+327 12,8992198 13,066058 -0,16684 -0,855618508 -0,862310679 
+328 12,8992198 12,810247 0,088972 0,456290376 0,457867967 
+329 13,71015 13,738942 -0,02879 -0,147660336 -0,148278623 
+330 12,8212583 13,050907 -0,22965 -1,177740217 -1,181387136 
+331 12,9360338 13,034929 -0,0989 -0,507179692 -0,508790732 
+332 12,8992198 12,955805 -0,05658 -0,290192399 -0,291121563 
+333 13,5278285 13,649098 -0,12127 -0,621924493 -0,626782722 
+334 13,5278285 13,260281 0,267547 1,372101626 1,375994987 
+335 13,5541458 13,738942 -0,1848 -0,947719648 -0,951687968 
+336 14,2142867 14,370604 -0,15632 -0,801665393 -0,804968986 
+337 15,5202587 15,584726 -0,06447 -0,330616806 -0,336043084 
+338 13,71015 13,898442 -0,18829 -0,965646555 -0,96946995 
+339 13,592367 13,403565 0,188802 0,968261949 0,974310352 
+340 14,0386541 13,945277 0,093377 0,478877868 0,480418262 
+341 14,2209757 13,860407 0,360569 1,84915759 1,8657707 
+342 13,71015 13,706466 0,003684 0,018893877 0,018979792 
+343 13,6506359 13,405073 0,245563 1,259355428 1,264896707 
+344 12,7068479 12,564919 0,141929 0,727876424 0,730972463 
+345 13,1806323 13,103641 0,076991 0,39484465 0,396074785 
+346 13,4444469 13,514643 -0,0702 -0,359996839 -0,361390541 
+347 13,6170596 13,834045 -0,21699 -1,112795801 -1,117285056 
+348 13,6529916 13,838666 -0,18567 -0,952219816 -0,956385047 
+349 13,9108207 13,75195 0,158871 0,814760594 0,8168948 
+350 13,2176736 13,074629 0,143044 0,733594007 0,735828665 
+351 13,3046849 13,324186 -0,0195 -0,10001064 -0,100295384 
+352 13,3847276 13,48957 -0,10484 -0,53767851 -0,539505949 
+353 13,9978321 13,834045 0,163787 0,839975255 0,843363893 
+354 15,1238434 15,270085 -0,14624 -0,749992664 -0,757707373 
+355 12,7656884 12,899022 -0,13333 -0,683795279 -0,688947649 
+PROCESSO 001.014585.09.0.00000 
+44 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+356 12,7068479 12,665233 0,041614 0,213417629 0,214229589 
+357 14,2209757 13,99449 0,226485 1,161517979 1,16751719 
+358 12,7656884 12,832597 -0,06691 -0,343137916 -0,344317504 
+359 14,3977262 14,539629 -0,1419 -0,72774286 -0,731193312 
+360 12,9116423 12,785276 0,126366 0,648063347 0,654250047 
+361 13,2176736 13,208772 0,008902 0,045652401 0,045794385 
+362 13,4444469 13,684529 -0,24008 -1,231250337 -1,235427859 
+363 13,7901927 13,4962 0,293993 1,507727281 1,512281533 
+364 13,1806323 13,010754 0,169878 0,871211882 0,873975059 
+365 13,6553418 13,466533 0,188809 0,968295969 0,971373838 
+366 13,1223634 13,082142 0,040221 0,206272707 0,207841986 
+367 13,9108207 13,629845 0,280976 1,440967963 1,446311599 
+368 14,3751263 14,487475 -0,11235 -0,576172744 -0,581147708 
+369 13,1806323 13,197391 -0,01676 -0,085946157 -0,086390543 
+370 12,9692122 12,955805 0,013408 0,068759677 0,068979838 
+371 12,7068479 12,76358 -0,05673 -0,290945374 -0,293137408 
+372 14,2855142 14,385683 -0,10017 -0,513710984 -0,516290107 
+373 13,6518145 13,740945 -0,08913 -0,457100868 -0,45838364 
+374 12,6760763 12,976717 -0,30064 -1,541817325 -1,546757776 
+375 14,1519828 13,798384 0,353599 1,813411304 1,819871642 
+376 13,2176736 13,200167 0,017507 0,089783622 0,090247697 
+377 13,8643007 13,993318 -0,12902 -0,661657432 -0,664052003 
+378 13,9978321 14,173388 -0,17556 -0,900330339 -0,903419142 
+379 12,7656884 12,800153 -0,03446 -0,17674936 -0,178073352 
+380 12,1547794 12,409986 -0,25521 -1,308813762 -1,319712535 
+381 12,8076526 13,046608 -0,23895 -1,225467181 -1,229320364 
+382 13,1862767 12,921584 0,264693 1,357463983 1,370148546 
+383 14,2855142 14,035685 0,249829 1,281233861 1,294998257 
+384 13,7953079 13,78112 0,014188 0,072761924 0,073036772 
+385 13,6529916 13,794559 -0,14157 -0,726023065 -0,728500469 
+386 14,1519828 13,92636 0,225623 1,15709385 1,165435907 
+387 13,1711535 13,189865 -0,01871 -0,095961431 -0,096912627 
+388 13,8048156 13,855833 -0,05102 -0,261640377 -0,262898678 
+389 15,2636053 15,378522 -0,11492 -0,589345073 -0,595303154 
+390 13,0815414 13,057594 0,023947 0,122811742 0,123720512 
+391 13,112313 12,870536 0,241777 1,23993938 1,244090487 
+392 13,5797882 13,854989 -0,2752 -1,411352674 -1,417008434 
+393 12,8346813 12,849952 -0,01527 -0,078315731 -0,07889423 
+394 13,3692235 13,511859 -0,14264 -0,731501204 -0,735343078 
+395 12,8212583 12,907109 -0,08585 -0,44027958 -0,441734384 
+PROCESSO 001.014585.09.0.00000 
+45 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+396 13,2176736 13,257455 -0,03978 -0,204019206 -0,204657493 
+397 13,8054602 13,64151 0,16395 0,840807509 0,849187711 
+398 13,4669023 13,488134 -0,02123 -0,108884667 -0,109691011 
+399 13,9969984 13,726433 0,270565 1,387578677 1,39310931 
+400 12,886641 12,921718 -0,03508 -0,179887956 -0,180476328 
+401 13,3847276 13,294211 0,090517 0,464209499 0,46559027 
+402 13,0389818 13,252693 -0,21371 -1,096004262 -1,099430562 
+403 13,7642173 13,573991 0,190226 0,97556449 0,978503697 
+404 13,1223634 13,301683 -0,17932 -0,919633415 -0,923177292 
+405 13,5911162 13,730007 -0,13889 -0,712296188 -0,714712803 
+406 13,5144055 13,421453 0,092952 0,476701364 0,47798947 
+407 12,8479265 12,907109 -0,05918 -0,303512924 -0,304515813 
+408 13,9977488 13,71098 0,286768 1,470675715 1,47466068 
+409 13,2176736 12,981368 0,236306 1,21188177 1,215709117 
+410 12,8557903 12,955805 -0,10001 -0,512918527 -0,514560837 
+411 13,1021607 13,393804 -0,29164 -1,495676948 -1,500037566 
+412 13,0170029 13,237687 -0,22068 -1,13176475 -1,140152416 
+413 14,9141228 14,684157 0,229966 1,179366034 1,186329887 
+414 13,2878778 13,317265 -0,02939 -0,150709258 -0,152190965 
+415 13,3847276 13,226083 0,158645 0,813602829 0,816137334 
+416 13,112313 13,071554 0,040759 0,209027994 0,20966534 
+417 14,1156152 13,974567 0,141048 0,723356256 0,726938587 
+418 14,1738841 13,999821 0,174063 0,892671265 0,896652557 
+419 13,4588356 13,696189 -0,23735 -1,217253012 -1,227192261 
+420 13,2176736 13,058066 0,159607 0,818538127 0,821053747 
+421 13,6529916 13,824211 -0,17122 -0,878089768 -0,881100829 
+422 12,9922547 13,29247 -0,30022 -1,539638765 -1,544488655 
+423 13,592367 13,796872 -0,2045 -1,048792368 -1,052372346 
+424 12,8212583 12,955805 -0,13455 -0,690013929 -0,692223278 
+425 14,4021855 14,47431 -0,07212 -0,369888814 -0,371372453 
+426 13,4588356 13,681941 -0,22311 -1,144184144 -1,14806667 
+427 13,5670492 13,586839 -0,01979 -0,101490366 -0,101838728 
+428 13,0497927 13,296672 -0,24688 -1,266105851 -1,269872742 
+429 13,6506359 13,810635 -0,16 -0,820547356 -0,823354282 
+430 14,9786614 14,731582 0,24708 1,267133862 1,273469973 
+431 13,3046849 13,175279 0,129406 0,663652482 0,668326725 
+432 13,3212142 13,485275 -0,16406 -0,84137592 -0,844117273 
+433 14,1519828 13,990681 0,161302 0,827227749 0,830927305 
+434 13,3046849 13,360488 -0,0558 -0,286182781 -0,287016461 
+435 13,1974708 13,006885 0,190586 0,977410397 0,980491898 
+PROCESSO 001.014585.09.0.00000 
+46 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+436 13,6989767 13,338783 0,360194 1,8472328 1,853032778 
+437 13,2690578 12,989224 0,279834 1,43511317 1,439681888 
+438 12,9574887 13,103641 -0,14615 -0,74953493 -0,751870101 
+439 13,5797882 13,753907 -0,17412 -0,892957613 -0,89625925 
+440 13,1021607 13,342308 -0,24015 -1,231582207 -1,235270442 
+441 13,0170029 13,349045 -0,33204 -1,702859593 -1,707830526 
+442 12,99453 13,337641 -0,34311 -1,759626887 -1,764775447 
+443 14,2729354 14,211399 0,061537 0,315587999 0,317109341 
+444 13,4588356 13,359405 0,099431 0,509926575 0,512181605 
+445 13,2707834 13,332872 -0,06209 -0,318419329 -0,319371313 
+446 12,7924695 13,044189 -0,25172 -1,290931491 -1,295193534 
+447 12,4684369 12,59191 -0,12347 -0,633223517 -0,638199651 
+448 13,5278285 13,369356 0,158473 0,812718905 0,814915304 
+449 14,1519828 13,907297 0,244686 1,254856983 1,260074042 
+450 15,5247938 15,332006 0,192788 0,988703177 1,003683801 
+451 13,5278285 13,738942 -0,21111 -1,082686534 -1,087219991 
+452 14,2792446 14,305941 -0,0267 -0,136909914 -0,138569916 
+453 13,6529916 13,58634 0,066652 0,341820439 0,34520497 
+454 12,8992198 13,188613 -0,28939 -1,484137896 -1,488748171 
+455 13,9978321 13,748461 0,249371 1,278885937 1,284073668 
+456 13,1806323 12,820616 0,360016 1,846322102 1,854655523 
+457 13,142166 12,831175 0,310991 1,594898542 1,602028433 
+458 13,0170029 13,285565 -0,26856 -1,377305465 -1,381637428 
+459 13,3923905 13,615148 -0,22276 -1,142397444 -1,154838604 
+460 13,8012088 14,130197 -0,32899 -1,687196984 -1,692687129 
+461 14,8307412 14,56693 0,263812 1,352943555 1,35918935 
+462 13,3046849 13,221167 0,083518 0,428316344 0,429649933 
+463 13,2176736 13,153168 0,064505 0,330811839 0,331792583 
+464 13,3046849 13,318549 -0,01386 -0,071102411 -0,071314516 
+465 12,6081989 12,799829 -0,19163 -0,982764673 -0,986835562 
+466 14,3162858 14,304285 0,012001 0,061544669 0,06185855 
+467 12,873902 12,921718 -0,04782 -0,245219358 -0,246021413 
+468 12,8992198 12,989229 -0,09001 -0,461604766 -0,463077999 
+469 14,5430592 14,494568 0,048491 0,248685652 0,251141868 
+470 13,592367 13,680863 -0,0885 -0,453846489 -0,45559306 
+471 14,6484197 14,46499 0,18343 0,94070981 0,946304912 
+472 12,6443276 12,827613 -0,18329 -0,939967816 -0,943186051 
+473 14,0931423 13,909426 0,183716 0,942179857 0,944720284 
+474 13,9682316 14,081321 -0,11309 -0,579973101 -0,582508406 
+475 12,8479265 12,809986 0,037941 0,194576612 0,196051097 
+PROCESSO 001.014585.09.0.00000 
+47 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+476 12,1007121 12,387928 -0,28722 -1,472969804 -1,485446979 
+477 12,5425449 12,82474 -0,2822 -1,447223958 -1,452225356 
+478 13,1223634 13,222896 -0,10053 -0,515573744 -0,517078489 
+479 13,1021607 13,200167 -0,09801 -0,502617944 -0,505215881 
+480 13,1806323 13,451188 -0,27056 -1,387528772 -1,392153776 
+481 13,5923545 13,293846 0,298509 1,530887114 1,535710941 
+482 15,593847 15,832772 -0,23893 -1,225315442 -1,246485949 
+483 13,5911162 13,669728 -0,07861 -0,403157116 -0,404834175 
+484 13,2176736 12,954436 0,263238 1,35000049 1,354359898 
+485 13,7642173 13,772062 -0,00784 -0,040230009 -0,040392282 
+486 14,5086577 14,336568 0,172089 0,882550957 0,892706264 
+487 13,0170029 12,985654 0,031349 0,160771952 0,161284809 
+488 14,2209757 14,505205 -0,28423 -1,457653824 -1,46751838 
+489 13,1203614 13,173909 -0,05355 -0,274618595 -0,275437063 
+490 14,2209757 14,252637 -0,03166 -0,162370935 -0,163014486 
+491 14,8087623 14,508376 0,300386 1,540512527 1,548314162 
+492 15,0244709 14,783919 0,240552 1,233657678 1,245698243 
+493 13,4444469 13,436342 0,008105 0,041563645 0,041691315 
+494 12,6760763 12,798991 -0,12291 -0,630360986 -0,635122504 
+495 13,5278285 13,581663 -0,05383 -0,276088413 -0,276908714 
+496 12,8426495 13,039036 -0,19639 -1,007155686 -1,0173691 
+497 13,2861815 13,065646 0,220536 1,131005855 1,142246597 
+498 13,0170029 12,686281 0,330722 1,696090514 1,7025927 
+499 14,3520039 14,607946 -0,25594 -1,31258266 -1,320259476 
+500 13,9894639 13,647439 0,342025 1,754055542 1,760351144 
+501 13,7642173 13,856435 -0,09222 -0,472934827 -0,474481197 
+502 14,482827 14,533468 -0,05064 -0,259707529 -0,260988011 
+503 13,0170029 12,907109 0,109894 0,563585849 0,565448091 
+504 13,71015 13,843289 -0,13314 -0,68279485 -0,687809377 
+505 13,5797882 13,767166 -0,18738 -0,960957684 -0,964915454 
+506 13,142166 13,200167 -0,058 -0,297452758 -0,298990236 
+507 14,5086577 14,496912 0,011746 0,060239547 0,060713124 
+508 13,5264943 13,286877 0,239617 1,228862141 1,232795487 
+509 13,9978321 13,806845 0,190988 0,979469024 0,982239639 
+510 13,060488 12,907109 0,153379 0,786596883 0,789196014 
+511 14,5086577 14,181229 0,327429 1,679200326 1,68438568 
+512 13,2176736 13,214851 0,002822 0,014473804 0,014519416 
+513 13,3847276 13,365514 0,019214 0,098535913 0,098832418 
+514 14,5086577 14,229583 0,279075 1,431218866 1,436286674 
+515 13,0794559 13,086657 -0,0072 -0,03693274 -0,037305771 
+PROCESSO 001.014585.09.0.00000 
+48 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+516 13,2878778 13,144374 0,143504 0,735951058 0,738236982 
+517 12,6729464 12,88789 -0,21494 -1,102326609 -1,105986397 
+518 14,4573644 14,324943 0,132421 0,67911509 0,682293773 
+519 12,9598444 13,002211 -0,04237 -0,217274259 -0,217969641 
+520 12,8212583 12,949401 -0,12814 -0,657171094 -0,660784635 
+521 13,2707834 13,576078 -0,30529 -1,565685218 -1,571285113 
+522 13,4298481 13,615014 -0,18517 -0,949611234 -0,953096694 
+523 13,6529916 13,780947 -0,12796 -0,656213357 -0,658642892 
+524 13,8054602 13,900043 -0,09458 -0,48506299 -0,486842867 
+525 13,8145101 13,897719 -0,08321 -0,426732745 -0,428705777 
+526 14,2142867 14,026194 0,188092 0,964621353 0,96850118 
+527 13,9978321 13,904063 0,093769 0,480890184 0,482229173 
+528 14,1148741 14,265415 -0,15054 -0,772039792 -0,776806279 
+529 13,3038513 13,033172 0,270679 1,38816146 1,394166366 
+530 13,9108207 13,558218 0,352603 1,808306011 1,813215049 
+531 14,6039679 14,240903 0,363065 1,86195924 1,868124518 
+532 12,8479265 12,808839 0,039088 0,200460812 0,201161176 
+533 13,5911162 13,751791 -0,16067 -0,824011358 -0,826318797 
+534 13,9978321 13,647439 0,350393 1,796971656 1,803421291 
+535 13,3046849 13,153428 0,151257 0,775713726 0,778025303 
+536 13,0170029 13,071554 -0,05455 -0,279765085 -0,280618116 
+537 13,0170029 13,269264 -0,25226 -1,293707877 -1,297763694 
+538 14,2209757 13,910527 0,310449 1,592119382 1,605062309 
+539 13,8155106 13,542799 0,272712 1,398588442 1,402551929 
+540 13,9552725 14,031551 -0,07628 -0,391189195 -0,392905215 
+541 13,5911162 13,293518 0,297598 1,526215445 1,540248771 
+542 13,8155106 13,743743 0,071768 0,368057544 0,36951816 
+543 14,2209757 14,128711 0,092265 0,473174956 0,474810936 
+544 13,1223634 13,157969 -0,03561 -0,182599041 -0,183100202 
+545 13,6529916 13,574385 0,078606 0,403127878 0,404483328 
+546 13,652874 13,463546 0,189328 0,970957471 0,974864875 
+547 13,9108207 13,629203 0,281618 1,444263753 1,448704757 
+548 12,6760763 12,994029 -0,31795 -1,630602146 -1,635361959 
+549 13,0170029 13,285735 -0,26873 -1,37817727 -1,38220495 
+550 12,94801 12,96245 -0,01444 -0,074052963 -0,074271212 
+551 13,112313 12,875336 0,236977 1,215321579 1,21903286 
+552 12,9239124 13,184765 -0,26085 -1,337767938 -1,347016383 
+553 13,1806323 13,278091 -0,09746 -0,499809741 -0,503474689 
+554 15,4249485 15,589526 -0,16458 -0,844027686 -0,857916051 
+555 12,7068479 12,569719 0,137129 0,703258624 0,706012157 
+PROCESSO 001.014585.09.0.00000 
+49 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+556 13,1021607 13,315454 -0,21329 -1,093865208 -1,097091563 
+557 12,4684369 12,788935 -0,3205 -1,643657143 -1,648919079 
+558 13,2533916 13,61419 -0,3608 -1,850332971 -1,856518891 
+559 13,71015 13,51769 0,19246 0,9870205 0,995025283 
+560 13,0815414 13,227856 -0,14631 -0,750368015 -0,753857105 
+561 13,2176736 13,07943 0,138244 0,708976207 0,710962306 
+562 15,8304136 15,835541 -0,00513 -0,02629667 -0,026585539 
+563 12,8479265 12,911909 -0,06398 -0,328130724 -0,329119845 
+564 13,981025 13,632912 0,348113 1,785279213 1,790782287 
+565 13,3046849 13,02847 0,276215 1,416555256 1,422461147 
+566 13,8155106 13,839549 -0,02404 -0,123277712 -0,123584856 
+567 12,8992198 13,122849 -0,22363 -1,146869921 -1,157614623 
+568 13,0170029 13,118145 -0,10114 -0,518703721 -0,521187935 
+569 13,2878778 13,322065 -0,03419 -0,175327058 -0,17695492 
+570 15,319588 15,66128 -0,34169 -1,752350026 -1,773681379 
+571 12,9360338 13,180821 -0,24479 -1,255380377 -1,263992412 
+572 13,3046849 13,274064 0,030621 0,157036201 0,15749368 
+573 15,2018049 15,420309 -0,2185 -1,120585559 -1,133432126 
+574 13,4758332 13,265081 0,210752 1,080828779 1,083585139 
+575 12,5425449 12,260241 0,282304 1,44778054 1,455462493 
+576 13,0794559 13,166999 -0,08754 -0,448958125 -0,450187619 
+577 12,8479265 13,04899 -0,20106 -1,031140692 -1,034208094 
+578 13,9969984 13,852083 0,144916 0,743193463 0,745959932 
+579 13,1223634 13,119234 0,003129 0,016047179 0,016114785 
+580 13,6989767 14,088478 -0,3895 -1,997536325 -2,0047717 
+581 12,9715405 13,203544 -0,232 -1,189815365 -1,193234194 
+582 12,5425449 12,916489 -0,37394 -1,917754118 -1,92350378 
+583 14,3520039 14,361239 -0,00923 -0,047360647 -0,047739906 
+584 12,9456262 13,144994 -0,19937 -1,022447299 -1,027321039 
+585 13,9978321 14,010638 -0,01281 -0,065675799 -0,065919861 
+586 13,6518145 13,554516 0,097298 0,498989281 0,500410886 
+587 13,4516671 13,770003 -0,31834 -1,632566057 -1,638975366 
+588 12,94801 12,960605 -0,01259 -0,064592493 -0,064781685 
+589 13,592242 13,298646 0,293596 1,505692324 1,51010943 
+590 15,7324332 15,72238 0,010053 0,051556484 0,052547416 
+591 12,9598444 13,198963 -0,23912 -1,226307675 -1,229872811 
+592 13,142166 13,207061 -0,06489 -0,332809007 -0,333717071 
+593 14,4573644 14,143312 0,314052 1,610599843 1,625578491 
+594 13,1223634 12,952778 0,169586 0,869711104 0,872282782 
+595 12,8992198 12,926518 -0,0273 -0,139996155 -0,140414184 
+PROCESSO 001.014585.09.0.00000 
+50 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+596 13,3030169 13,49437 -0,19135 -0,981345529 -0,984502136 
+597 14,9469127 14,837642 0,109271 0,560388182 0,566072909 
+598 12,6115378 12,906359 -0,29482 -1,511975673 -1,516528134 
+599 13,077366 13,17871 -0,10134 -0,51973578 -0,521166899 
+600 13,2878778 13,67105 -0,38317 -1,965076055 -1,971294618 
+601 14,3402391 14,253026 0,087213 0,447268563 0,449194812 
+602 13,8643007 13,749066 0,115235 0,59097585 0,593353452 
+603 13,7642173 13,927501 -0,16328 -0,837393613 -0,841475073 
+604 14,8087623 14,57173 0,237032 1,215608126 1,221290684 
+605 13,3847276 13,291678 0,09305 0,477201929 0,478609848 
+606 15,44671 15,222537 0,224173 1,149659224 1,158617723 
+607 13,8643007 13,743743 0,120558 0,61827525 0,620728842 
+608 13,9977488 13,715781 0,281968 1,446057915 1,449678554 
+609 13,8643007 13,837999 0,026302 0,134886465 0,135426312 
+610 13,0170029 13,091458 -0,07445 -0,381837433 -0,385468895 
+611 13,0170029 12,691081 0,325922 1,671472714 1,677352792 
+612 13,1143312 13,363559 -0,24923 -1,278149671 -1,281988868 
+613 13,3293775 13,118145 0,211232 1,08329288 1,088481065 
+614 13,3455069 13,028756 0,316751 1,624439496 1,635566569 
+615 13,71015 13,322493 0,387657 1,988079145 1,997462181 
+616 13,71015 13,356959 0,353191 1,811323338 1,815934073 
+617 12,8479265 13,062866 -0,21494 -1,102307205 -1,105433338 
+618 13,1203614 12,959236 0,161125 0,826322448 0,82876041 
+619 12,8293337 13,039599 -0,21027 -1,0783349 -1,081449411 
+620 13,2176736 13,033642 0,184032 0,94379582 0,946524924 
+621 14,1870741 13,936373 0,250701 1,285705136 1,29111079 
+622 13,9978321 13,652239 0,345593 1,772353856 1,778452829 
+623 12,8239573 12,794114 0,029844 0,153051231 0,153539669 
+624 12,8967167 13,193413 -0,2967 -1,521592864 -1,525959801 
+625 12,9598444 13,135781 -0,17594 -0,902279059 -0,904860793 
+626 12,873902 12,76838 0,105522 0,541164623 0,545040043 
+627 12,8346813 12,960605 -0,12592 -0,645792499 -0,647684031 
+628 12,8212583 13,094486 -0,27323 -1,401232053 -1,405248785 
+629 13,6529916 13,278749 0,374243 1,919283454 1,92488168 
+630 13,0170029 13,204967 -0,18796 -0,963962938 -0,968523479 
+631 13,6529916 14,001905 -0,34891 -1,789382777 -1,795860102 
+632 12,5776362 12,917161 -0,33952 -1,741234992 -1,746453984 
+633 12,6760763 12,528129 0,147947 0,758737445 0,764496099 
+634 13,9978321 13,970442 0,02739 0,140466455 0,140969875 
+635 12,6081989 12,307927 0,300272 1,539926449 1,547712737 
+PROCESSO 001.014585.09.0.00000 
+51 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+636 13,1806323 12,923186 0,257446 1,320298356 1,324246005 
+637 13,1223634 13,006386 0,115978 0,594784651 0,59651521 
+638 13,4588356 13,111209 0,347626 1,782782619 1,787887275 
+639 12,8212583 12,926518 -0,10526 -0,539817685 -0,541429583 
+640 13,6529916 13,829011 -0,17602 -0,902707568 -0,905770036 
+641 12,6760763 13,023043 -0,34697 -1,779400912 -1,788122976 
+642 12,6760763 12,850573 -0,1745 -0,894895276 -0,898112566 
+643 14,0604429 13,867345 0,193097 0,990290005 0,997327844 
+644 13,3030169 13,158228 0,144789 0,742541385 0,744594939 
+645 12,7656884 13,074614 -0,30893 -1,584307341 -1,588858232 
+646 12,94801 13,003311 -0,0553 -0,283607556 -0,284433375 
+647 13,9108207 13,589369 0,321451 1,648545492 1,65739996 
+648 13,7317151 13,551518 0,180197 0,924132873 0,931574224 
+649 13,5278285 13,325239 0,20259 1,038969753 1,042930045 
+650 13,6532857 13,838845 -0,18556 -0,9516301 -0,955277475 
+651 14,5192267 14,243152 0,276075 1,415833939 1,427576663 
+652 13,7321289 13,883283 -0,15115 -0,775187565 -0,779063492 
+653 13,1223634 12,734293 0,388071 1,990199249 2,00461587 
+654 13,810498 13,883084 -0,07259 -0,372252862 -0,373662558 
+655 14,482827 14,538268 -0,05544 -0,28432533 -0,285745496 
+656 13,4444469 13,519443 -0,075 -0,384614639 -0,386038592 
+657 13,1223634 13,492887 -0,37052 -1,900209518 -1,911102682 
+658 13,1223634 13,286616 -0,16425 -0,842360002 -0,844688287 
+659 13,4444469 13,642316 -0,19787 -1,014759556 -1,017680866 
+660 13,7642173 13,593041 0,171176 0,877866781 0,882570709 
+661 13,9994974 14,178189 -0,17869 -0,916407845 -0,919463263 
+662 13,6529916 13,79936 -0,14637 -0,750640866 -0,753170796 
+663 14,0778748 13,959699 0,118176 0,606059396 0,609702361 
+664 13,1768516 13,460287 -0,28344 -1,453584688 -1,457990291 
+665 13,7112605 13,54395 0,16731 0,858042646 0,860893362 
+666 13,1223634 13,386042 -0,26368 -1,352259142 -1,362113207 
+667 12,8815649 13,023043 -0,14148 -0,725563708 -0,729120194 
+668 14,2142867 13,979368 0,234919 1,204770024 1,210568002 
+669 13,3847276 13,280973 0,103755 0,532101057 0,535823195 
+670 12,7656884 13,087441 -0,32175 -1,650089755 -1,658043201 
+671 12,8967167 12,919843 -0,02313 -0,118604079 -0,11895918 
+672 15,7542378 15,62041 0,133828 0,686330414 0,698095921 
+673 13,3770056 13,269103 0,107903 0,55337426 0,555646357 
+674 13,7642173 13,73 0,034217 0,175479455 0,176375331 
+675 12,7868906 13,086942 -0,30005 -1,538798795 -1,550007582 
+PROCESSO 001.014585.09.0.00000 
+52 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+676 12,7656884 12,903823 -0,13813 -0,70841308 -0,713498527 
+677 13,4298481 13,120105 0,309743 1,588501738 1,592965396 
+678 13,551545 13,16364 0,387905 1,989349087 2,002704175 
+679 13,4559744 13,453883 0,002091 0,01072436 0,010775824 
+680 13,1806323 13,233331 -0,0527 -0,2702646 -0,271044808 
+681 12,8266491 12,883764 -0,05712 -0,292911296 -0,295003712 
+682 14,6264408 14,341596 0,284845 1,460812899 1,465783119 
+683 14,5036452 14,296679 0,206966 1,061415918 1,06578847 
+684 13,71015 13,785747 -0,0756 -0,387697338 -0,389030066 
+685 12,6443276 12,520765 0,123563 0,633684868 0,638980954 
+686 13,8402032 13,582936 0,257267 1,31937892 1,328766376 
+687 13,3629538 13,686741 -0,32379 -1,660526402 -1,666057539 
+688 13,7642173 13,806281 -0,04206 -0,215721777 -0,216449858 
+689 12,6760763 12,960605 -0,28453 -1,459189779 -1,463463759 
+690 12,9831013 13,333313 -0,35021 -1,796041056 -1,801371915 
+691 13,2176736 13,286113 -0,06844 -0,35098933 -0,352644204 
+692 13,4545407 13,838845 -0,3843 -1,970883102 -1,978437035 
+693 13,592367 13,743743 -0,15138 -0,776322035 -0,779402826 
+694 13,7673702 13,437076 0,330294 1,693893259 1,697956573 
+695 13,3030169 13,096953 0,206063 1,056784862 1,059776579 
+696 13,7953079 13,65307 0,142237 0,729456559 0,731735991 
+697 14,3751263 14,329743 0,045383 0,232743671 0,233840015 
+698 13,5410737 13,459705 0,081369 0,417294645 0,418509355 
+699 12,6760763 12,857676 -0,1816 -0,931321767 -0,934190722 
+700 14,2209757 14,510005 -0,28903 -1,482271624 -1,492316966 
+701 13,1615841 13,149174 0,01241 0,063642749 0,063824875 
+702 14,4032972 14,527846 -0,12455 -0,638743256 -0,648618487 
+703 13,5911162 13,622301 -0,03118 -0,159929559 -0,161254006 
+704 12,2876526 12,088371 0,199281 1,022003607 1,033444366 
+705 13,4298481 13,743743 -0,31389 -1,609791536 -1,616179904 
+706 13,8737795 13,865694 0,008086 0,041467945 0,041625674 
+707 13,3847276 13,674528 -0,2898 -1,486227551 -1,492224301 
+708 14,7237691 14,499368 0,224401 1,150829027 1,162219872 
+709 13,1223634 12,889244 0,23312 1,195542429 1,199169571 
+710 12,4292162 12,233033 0,196183 1,006113117 1,016415208 
+711 13,9108207 13,542749 0,368072 1,887635868 1,89212311 
+712 13,6529916 13,41319 0,239802 1,229811023 1,240026511 
+713 12,4684369 12,59671 -0,12827 -0,657841318 -0,662740882 
+714 13,592367 13,914226 -0,32186 -1,6506368 -1,65486023 
+715 13,6529916 13,509311 0,143681 0,736860381 0,742949931 
+PROCESSO 001.014585.09.0.00000 
+53 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+716 13,592367 13,390748 0,201619 1,033991491 1,036923621 
+717 13,6411572 13,859789 -0,21863 -1,121243167 -1,125514766 
+718 13,9978321 13,726677 0,271155 1,390605452 1,396517374 
+719 14,2142867 13,859263 0,355024 1,820719939 1,828582055 
+720 14,84513 14,633022 0,212108 1,087782321 1,093390339 
+721 13,71015 13,386839 0,323311 1,658081497 1,662976987 
+722 13,9961641 14,121412 -0,12525 -0,642328692 -0,644196718 
+723 13,9978321 13,885251 0,112581 0,577365514 0,57946167 
+724 13,1223634 12,963925 0,158438 0,812540237 0,814916984 
+725 12,8529141 12,960605 -0,10769 -0,552286737 -0,55390439 
+726 13,6529916 13,974318 -0,32133 -1,647903031 -1,653910981 
+727 12,8550067 13,086018 -0,23101 -1,184727136 -1,188125905 
+728 13,1223634 12,975201 0,147162 0,754711818 0,75692702 
+729 12,8916916 13,039729 -0,14804 -0,759204259 -0,761413407 
+730 13,3046849 13,32335 -0,01866 -0,095720212 -0,095986543 
+731 12,7068479 13,055136 -0,34829 -1,786173909 -1,791375004 
+732 12,94801 12,931668 0,016342 0,083806805 0,084057578 
+733 13,2707834 13,299562 -0,02878 -0,147587607 -0,148020693 
+734 13,3847276 13,299011 0,085716 0,439591699 0,440809089 
+735 12,5776362 12,813639 -0,236 -1,210326259 -1,214199949 
+736 12,9715405 12,977098 -0,00556 -0,028502233 -0,028585178 
+737 12,2548628 12,438732 -0,18387 -0,94296316 -0,950332227 
+738 13,8155106 13,959688 -0,14418 -0,739407909 -0,742033722 
+739 14,2209757 14,507362 -0,28639 -1,46871598 -1,478671776 
+740 13,5911162 13,743743 -0,15263 -0,782736602 -0,785842849 
+741 13,5541458 13,743743 -0,1896 -0,972337449 -0,976196116 
+742 13,2085411 13,011685 0,196856 1,009565638 1,01249953 
+743 13,9108207 13,75675 0,154071 0,790142793 0,792081304 
+744 12,9574887 13,108441 -0,15095 -0,774152731 -0,776369703 
+745 12,7656884 13,033642 -0,26795 -1,374185331 -1,37815896 
+746 14,4573644 14,336626 0,120739 0,6192013 0,622452718 
+747 13,5670492 13,591639 -0,02459 -0,126108167 -0,126530998 
+748 13,4429965 13,743743 -0,30075 -1,542360307 -1,548481079 
+749 13,5278285 13,628029 -0,1002 -0,513874036 -0,515589626 
+750 14,5086577 14,414766 0,093892 0,481519831 0,483851358 
+751 13,1615841 13,007011 0,154573 0,792718737 0,795039737 
+752 14,5086577 14,681758 -0,1731 -0,887735784 -0,89373593 
+753 13,2176736 12,857676 0,359998 1,846230471 1,85191782 
+754 13,5384387 13,166999 0,37144 1,904910168 1,910126861 
+755 13,0170029 12,69131 0,325693 1,670298525 1,676008404 
+PROCESSO 001.014585.09.0.00000 
+54 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+756 14,0386541 13,835473 0,203181 1,042004362 1,046405219 
+757 13,1711535 12,901881 0,269273 1,380951545 1,385130968 
+758 13,3374748 13,044282 0,293193 1,503623161 1,510863458 
+759 13,4588356 13,251819 0,207017 1,061675346 1,075553798 
+760 12,9236685 12,939084 -0,01542 -0,079059833 -0,079299438 
+761 13,592367 13,859966 -0,2676 -1,372365681 -1,376109902 
+762 14,3461388 14,565114 -0,21898 -1,123004388 -1,128717304 
+763 13,0170029 12,911909 0,105094 0,538968049 0,54059272 
+764 13,0170029 13,301472 -0,28447 -1,458884477 -1,462926365 
+765 14,1519828 14,25567 -0,10369 -0,531751963 -0,536684854 
+766 13,6529916 13,364205 0,288787 1,481027346 1,487009951 
+767 13,0815414 13,213572 -0,13203 -0,67711186 -0,679060165 
+NORMALIDADE DOS RESÍDUOS 
+INTERVALO 
+RESÍDUOS 
+PADRONIZADOS 
+PERCENTUAIS 
+DA CURVA 
+NORMAL 
+Nº DE 
+RESÍDUOS NO 
+INTERVALO 
+PERCENTUAIS 
+DA AMOSTRA 
+(-1,00 e + 1,00) 68% 474 62% 
+(-1,64 e + 1,64) 90% 701 91% 
+(-1,96 e + 1,96) 95% 761 99% 
+PROCESSO 001.014585.09.0.00000 
+55 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+ANEXO III – GRÁFICOS 
+Resíduos 
+Valor Calculado x Valor Observado 
+PROCESSO 001.014585.09.0.00000 
+56 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+ANEXO IV – CÁLCULO DO VALOR 
+DADOS PARA ANÁLISE 
+Variáveis Mínimo Máximo 
+LEVANTAMENTO 
+TOPOGRÁFICO 
+2022 0 1 0 
+2023 0 1 0 
+2024 0 1 1 
+FON 0 1 0 
+RH 41 380 42 
+IAPOND 1 2,4 1,9 
+ATTOTAL 108,9 7450 3881,14 
+RESULTADO DA ANÁLISE 
+INTERVALO DE CONFIANÇA 80% CAMPO DE ARBÍTRIO 
+Inferior Central Superior Inferior Central Superior 
+Moda 4.379.488,80 4.626.499,00 4.887.440,98 3.932.524,15 4.626.499,00 5.320.473,85 
+Mediana 4.549.209,30 4.805.792,02 5.076.846,41 4.084.923,21 4.805.792,02 5.526.660,82 
+Média 4.636.520,32 4.898.027,52 5.174.284,14 4.163.323,39 4.898.027,52 5.632.731,65 
+LIMITES 
+INTERVALO DE CONFIANÇA DE 80% 
+INFERIOR CENTRAL SUPERIOR 
+VALORES 4.549.209,30 4.805.792,02 5.076.846,41 
+∑= 10,98% 
+AMPLITUDE % 5,34% 5,64% 
+PROCESSO 001.014585.09.0.00000 
+57 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+ANEXO V – DADOS E LOCALIZAÇÃO DO IMÓVEL 
+Planta Geral - Levantamento Topográfico 
+Doc. SEI 24145192 
+PROCESSO 001.014585.09.0.00000 
+58 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Matricula 40.366 – 4ª Zona do RI de Porto Alegre 
+DOC SEI 4994966 
+PROCESSO 001.014585.09.0.00000 
+59 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Matricula 131.428 – 4ª Zona do RI de Porto Alegre 
+DOC SEI 4994995 
+PROCESSO 001.014585.09.0.00000 
+60 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Croqui – UGPI - SMAP 
+DOC SEI 4994900 
+PROCESSO 001.014585.09.0.00000 
+61 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Descrição – UGPI - SMAP 
+DOC SEI 4994923 
+PROCESSO 001.014585.09.0.00000 
+62 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+63 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+Cadastro Imobiliário –SMF 
+ Matrícula 40.366/4 
+Inscrição 2200848 
+PROCESSO 001.014585.09.0.00000 
+64 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+ Matrícula 131.428/4 
+Inscrições: 2200856; 2200864; 2200872; 2200902 
+1033581; 1033603; 1033611;1033638; 1033646; 1033654 
+PROCESSO 001.014585.09.0.00000 
+65 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+66 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+67 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+68 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+69 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+70 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+71 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+72 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações 
+PROCESSO 001.014585.09.0.00000 
+73 
+DAI-EAV 
+Divisão de Avaliação de Imóveis 
+Equipe de Avaliações

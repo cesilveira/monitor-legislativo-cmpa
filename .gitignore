@@ -1,0 +1,6 @@
+# gerados a cada coleta e publicados pelo GitHub Pages (não precisam de histórico)
+painel/dados.js
+painel/textos.js
+# registros locais
+dados/logs/
+*.bak

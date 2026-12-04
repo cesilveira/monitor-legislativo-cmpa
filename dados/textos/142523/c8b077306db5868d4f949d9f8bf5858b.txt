@@ -1,0 +1,92 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+A presente Proposição parte de uma solicitação de uma entidade representativa de defesa dos
+consumidores, a Associação Nacional de Defesa e Informação do Consumidor (ANDICOM). Assim, anexa-se o ofício da
+entidade com a exposição dos motivos para o presente Projeto de Lei.
+De toda forma, cabe explicitar que a presente proposta legislativa visa instituir no Município de Porto
+Alegre a obrigatoriedade de a Guarda Civil Metropolitana (GCM) atuar diretamente na identificação e devolução de
+aparelhos celulares recuperados aos seus legítimos proprietários. A iniciativa fundamenta-se no expressivo êxito obtido
+pela ANDICOM nos autos da ação civil pública nº 5051870-36.2013.404.7100, movida contra a ANATEL, que resultou
+na criação do Cadastro das Estações Móveis Impedidas (CEMI) . Esse sistema viabiliza o bloqueio de aparelhos
+decorrentes de furto ou roubo e, acima de tudo, permite que a autoridade competente utilize o número do IMEI para
+rastrear e identificar o verdadeiro dono do bem recuperado.
+A medida busca preencher uma lacuna operacional, transformando a GCM em um agente ativo de justiça
+social e proteção ao patrimônio do cidadão. Ao determinar que a corporação consulte o CEMI e adote procedimentos
+céleres de notificação e restituição, o Município devolve eficiência ao serviço público e combate indiretamente o
+mercado ilegal de receptação de eletrônicos.
+Desse modo, garante-se que o esforço das forças de segurança resulte em um benefício tangível e direto
+para as vítimas de criminalidade urbana.
+Ressalta-se que a Proposição já encontra respaldo prático e bem-sucedido em outras localidades do país,
+como no Estado de São Paulo, onde ações coordenadas de devolução de celulares recuperados têm restituído centenas
+de aparelhos a cidadãos
+e consumidores de forma exemplar.
+Diante do conhecido espírito de colaboração desta Casa com a segurança pública e o bem-estar social,
+contamos com o apoio dos nobres pares para a aprovação deste Projeto de Lei.
+Sala das Sessões, 23 de junho de 2026.
+PROJETO DE LEI Nº 317/26
+Obriga a Guarda Civil Metropolitana a realizar os procedimentos necessários
+para a identificação e a efetiva devolução de aparelhos de telefonia celular
+recuperados, decorrentes de ações de fiscalização, patrulhamento ou
+operações de segurança, aos seus legítimos proprietários.
+Art. 1º 
+Fica a Guarda Civil Metropolitana (GCM) obrigada a realizar os procedimentos necessários para a
+identificação e a efetiva devolução de aparelhos de telefonia celular recuperados, decorrentes de ações de fiscalização,
+patrulhamento ou operações de segurança, aos seus legítimos proprietários.
+Art. 2º 
+Para os efeitos desta Lei, a identificação dos proprietários dos aparelhos recuperados basear-se-á,
+prioritariamente, no número do 
+International Mobile Equipment Identity
+(IMEI).
+Parágrafo único. 
+A verificação do IMEI e a respectiva consulta aos dados do proprietário poderão ser
+realizadas mediante cruzamento de informações com o Cadastro de Estações Móveis Impedidas (CEMI) ou com bases
+de dados correlatas das autoridades de segurança pública e agências reguladoras.
+Art. 3º
+Identificado o legítimo proprietário do aparelho recuperado, o Executivo Municipal, por meio dos
+canais oficiais da GCM ou da Secretaria Municipal de Segurança, promoverá a sua notificação.
+§ 1º 
+A notificação de que trata o 
+caput
+deste artigo poderá ser realizada por meios eletrônicos, tais como
+mensagens de texto, 
+e-mail
+ou aplicativos oficiais, correspondência postal ou contato telefônico, conforme os dados
+disponíveis nos registros policiais e cadastrais.
+Projeto de Lei 1119252 SEI 037.00179/2026-16 / pg. 1
+§ 2º
+A notificação informará o local, o horário e os documentos necessários para a retirada do aparelho.
+Art. 4º
+A restituição do aparelho recuperado ficará condicionada à comprovação da propriedade ou da
+posse legítima pelo requerente, mediante a apresentação de:
+I – documento de identidade oficial com foto;
+II – nota fiscal do aparelho, contrato de prestação de serviços telefônicos ou, na ausência destes, o registro do
+Boletim de Ocorrência contendo o número do IMEI correspondente; e
+III – assinatura de Termo de Recebimento e Restituição de Bem.
+Art. 5º
+O Executivo Municipal poderá firmar convênios, termos de cooperação ou parcerias com a
+Secretaria de Segurança Pública do Estado do Rio Grande do Sul, com operadoras de telefonia e com órgãos de defesa
+do consumidor para viabilizar e dar celeridade ao cruzamento de dados necessários ao cumprimento desta Lei.
+Art. 6º
+As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias
+próprias, suplementadas se necessário.
+Art. 7º
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Márcio Ferreira Bins Ely
+, 
+Vereador
+, em 02/12/2026, às 12:49,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+1119252
+e o código CRC 
+02DB9801
+.
+Referência:
+Processo nº 037.00179/2026-16
+SEI nº 1119252
+Projeto de Lei 1119252 SEI 037.00179/2026-16 / pg. 2

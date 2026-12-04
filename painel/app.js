@@ -1,0 +1,412 @@
+/* Monitor Legislativo – painel (funciona abrindo index.html direto, sem servidor) */
+(function () {
+  'use strict';
+  const D = window.DADOS;
+  const $ = (s) => document.querySelector(s);
+  const arr = (x) => (Array.isArray(x) ? x : []);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const fmtData = (iso) => (iso && iso.length >= 10 ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}/${iso.slice(0, 4)}` : '');
+  const POR_PAGINA = 40;
+  const ROMANO = /^(?=[MDCLXVI])M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/;
+  const SIGLAS = new Set('PGM IPTU ISSQN ISS ITBI BNDES SUS PPP CDA RPV LGBT LGBTQIA ONG ONGS CEP CNPJ CPF DMAE DMLU EPTC FASC PREVIMPA PROCEMPA CARRIS UFRGS PUCRS RS POA CMPA ECA CTB CF LC LOM PL PLL PLE PLCE PLCL PR PELO PDL SMF SMS SMED SMAMUS SMDS SMOI SMP SMTC SMSURB SMSEG SMDET CRAS CREAS CAPS UBS UPA EMEI EMEF EJA TEA TDAH HIV AIDS COVID MEI OAB STF STJ TJRS TCE MP CEEE CORSAN TRENSURB FURPGM CCHA TAC REURB ZEIS IPCA UFM URM CCJ CEFOR CUTHAB CECE COSMAM CEDECONDH'.split(' '));
+
+  if (!D) {
+    $('#lista').innerHTML = '<div class="vazio">Ainda não há dados. Execute <b>Atualizar-agora.bat</b> na pasta do sistema e recarregue esta página.</div>';
+    $('#infoColeta').textContent = 'Sem dados';
+    return;
+  }
+
+  // ------------------------------------------------------------------ preparação
+  const procs = arr(D.processos).map((p) => {
+    p.docs = arr(p.docs); p.tram = arr(p.tram); p.vot = arr(p.vot); p.temas = arr(p.temas);
+    p.relev = p.relev || { nivel: 'nenhuma', score: 0, motivos: [] };
+    p.relev.motivos = arr(p.relev.motivos);
+    p.ementaFmt = fraseado(p.ementa);
+    p.eventos = [];
+    return p;
+  });
+  const porId = new Map(procs.map((p) => [String(p.id), p]));
+  const eventos = arr(D.eventos);
+  eventos.forEach((e) => { const p = porId.get(String(e.id)); if (p) p.eventos.push(e); });
+  procs.forEach((p) => {
+    p.eventos.sort((a, b) => (b.data || '').localeCompare(a.data || ''));
+    p.busca = norm([p.materia, p.proc, p.tipo, p.sei, p.ementa, p.autores, p.situacao, p.localizacao, p.natureza,
+      p.temas.join(' '), p.relev.motivos.map((m) => m.motivo).join(' '), p.docs.map((d) => d.t + ' ' + d.tipo).join(' '),
+      p.eventos.map((e) => e.desc).join(' ')].join(' | '));
+    p.numOrd = ordNumero(p.proc);
+  });
+  const dataUltimaColeta = (D.ultimaColeta || '').slice(0, 10);
+  const ordRelev = { alta: 3, media: 2, baixa: 1, nenhuma: 0 };
+
+  function ordNumero(proc) { const m = /(\d+)\/(\d+)/.exec(proc || ''); return m ? (+m[2]) * 100000 + (+m[1]) : 0; }
+
+  // Converte ementas em CAIXA ALTA para frase legível, preservando siglas e numerais romanos.
+  function fraseado(s) {
+    s = String(s || '').trim();
+    const letras = s.replace(/[^A-Za-zÀ-ÿ]/g, '');
+    const maius = letras.replace(/[^A-ZÀ-Þ]/g, '').length;
+    if (!letras.length || maius / letras.length < 0.7) return s;
+    let out = s.toLowerCase().replace(/[A-Za-zÀ-ÿ0-9ºª$]+/g, (w) => {
+      const W = w.toUpperCase();
+      if (SIGLAS.has(W)) return W;
+      if (W.length <= 6 && ROMANO.test(W) && W !== 'DI' && W !== 'MIL') return W;
+      return w;
+    });
+    out = out.replace(/^(\W*)([a-zà-ÿ])/, (m, a, b) => a + b.toUpperCase());
+    out = out.replace(/porto alegre/g, 'Porto Alegre').replace(/\brio grande do sul\b/g, 'Rio Grande do Sul')
+      .replace(/\bbrasil\b/g, 'Brasil').replace(/\buniao\b/g, 'União').replace(/\blei org[aâ]nica\b/g, (m) => m.replace(/^l/, 'L').replace(/ o/, ' O'))
+      .replace(/\blei complementar\b/g, 'Lei Complementar').replace(/\b(lei|decreto|resolução|resolucao|emenda à lei orgânica)( nº| n\.º| municipal)/g, (m, a, b) => a[0].toUpperCase() + a.slice(1) + b)
+      .replace(/\bc[oó]digo tribut[aá]rio\b/g, (m) => 'C' + m.slice(1, 7) + 'T' + m.slice(8))
+      .replace(/\bn° /g, 'nº ');
+    return out;
+  }
+
+  // ------------------------------------------------------------------ estado da UI
+  const st = { aba: 'alteracoes', limite: POR_PAGINA };
+  const F = {
+    busca: $('#fBusca'), periodo: $('#fPeriodo'), alteracao: $('#fAlteracao'), tipo: $('#fTipo'),
+    relev: $('#fRelev'), tema: $('#fTema'), ordem: $('#fOrdem'), inativos: $('#fInativos'), integral: $('#fIntegral'),
+  };
+
+  // opções dinâmicas
+  const tipos = [...new Set(procs.map((p) => p.tipo).filter(Boolean))].sort();
+  const NOMES_TIPO = { PLL: 'PLL – Projeto de Lei do Legislativo', PLCL: 'PLCL – Lei Complementar do Legislativo', PLE: 'PLE – Projeto de Lei do Executivo', PLCE: 'PLCE – Lei Complementar do Executivo', PR: 'PR – Projeto de Resolução', PELO: 'PELO – Emenda à Lei Orgânica', PDL: 'PDL – Decreto Legislativo' };
+  tipos.forEach((t) => F.tipo.insertAdjacentHTML('beforeend', `<option value="${esc(t)}">${esc(NOMES_TIPO[t] || t)}</option>`));
+  const temas = [...new Set(procs.flatMap((p) => p.temas))].sort();
+  temas.forEach((t) => F.tema.insertAdjacentHTML('beforeend', `<option value="${esc(t)}">${esc(t)}</option>`));
+
+  // cabeçalho
+  (function () {
+    const uc = D.ultimaColeta || '';
+    const hojeIso = new Date().toISOString().slice(0, 10);
+    const dias = uc ? Math.floor((Date.parse(hojeIso) - Date.parse(uc.slice(0, 10))) / 864e5) : 99;
+    let h = `Última coleta: <b>${fmtData(uc)} ${esc(uc.slice(11, 16))}</b>`;
+    if (D.inicioMonitoramento) h += `<br>Monitorando desde ${fmtData(D.inicioMonitoramento)}`;
+    if (dias >= 2) h += `<br><span class="alerta">Dados com ${dias} dias – execute a atualização</span>`;
+    $('#infoColeta').innerHTML = h;
+  })();
+
+  // ------------------------------------------------------------------ filtros
+  function corte() {
+    const v = F.periodo.value;
+    if (v === 'tudo') return () => true;
+    if (v === 'ultima') return (e) => e.coleta === dataUltimaColeta && !e.inicial;
+    const d = new Date(); d.setDate(d.getDate() - (+v)); const lim = d.toISOString().slice(0, 10);
+    return (e) => (e.data || '') >= lim;
+  }
+  function filtroAlteracao(e) {
+    const v = F.alteracao.value; const td = e.tipoDoc || '';
+    if (!v) return true;
+    if (v === 'doc') return e.tipo === 'novo_documento';
+    if (v === 'doc_previo') return e.tipo === 'novo_documento' && /prévio|Procuradoria/i.test(td);
+    if (v === 'doc_comissao') return e.tipo === 'novo_documento' && /comiss/i.test(td);
+    if (v === 'doc_emenda') return e.tipo === 'novo_documento' && /emenda|substitutivo/i.test(td);
+    if (v === 'doc_veto') return e.tipo === 'novo_documento' && /veto/i.test(td);
+    return e.tipo === v;
+  }
+  function termos() {
+    const q = F.busca.value.trim(); const out = [];
+    q.replace(/"([^"]+)"|(\S+)/g, (m, a, b) => { const t = norm(a || b); if (t.length) out.push(t); });
+    return out;
+  }
+
+  // ------------------------------------------------------------------ projetos acompanhados (marcados pelo usuário)
+  const CHAVE_SEG = 'monitorLegSeguidos';
+  let seguidos = new Set();
+  try { seguidos = new Set(JSON.parse(localStorage.getItem(CHAVE_SEG) || '[]').map(String)); } catch (e) { /* ignorado */ }
+  const salvarSeguidos = () => { try { localStorage.setItem(CHAVE_SEG, JSON.stringify([...seguidos])); } catch (e) { /* ignorado */ } };
+  const segue = (p) => seguidos.has(String(p.id));
+
+  // ------------------------------------------------------------------ texto integral (carregado sob demanda)
+  let TEXTOS = null; let carregandoTextos = false;
+  function carregarTextos() {
+    if (TEXTOS || carregandoTextos) return;
+    carregandoTextos = true; $('#statusTexto').textContent = 'carregando textos…';
+    const s = document.createElement('script'); s.src = 'textos.js';
+    s.onload = () => { TEXTOS = window.TEXTOS || {}; carregandoTextos = false; $('#statusTexto').textContent = `${Object.keys(TEXTOS).length} projetos com texto`; render(); };
+    s.onerror = () => { carregandoTextos = false; $('#statusTexto').textContent = 'textos ainda não disponíveis'; F.integral.checked = false; };
+    document.head.appendChild(s);
+  }
+  const textoDe = (p) => (TEXTOS && F.integral.checked && TEXTOS[p.id]) || '';
+  function trechoIntegral(p, tt) {
+    const t = textoDe(p); if (!t || !tt.length) return '';
+    const termo = tt.find((x) => !p.busca.includes(x) && t.includes(x)) || tt.find((x) => t.includes(x));
+    if (!termo) return '';
+    const i = t.indexOf(termo); const a = Math.max(0, i - 120); const b = Math.min(t.length, i + termo.length + 120);
+    return (a > 0 ? '…' : '') + t.slice(a, b) + (b < t.length ? '…' : '');
+  }
+
+  function filtrar() {
+    const noPeriodo = corte();
+    const tt = termos();
+    const relMin = { alta: 3, media: 2, baixa: 1 }[F.relev.value] || 0;
+    const res = [];
+    for (const p of procs) {
+      const seg = st.aba === 'seguidos';
+      if (seg && !segue(p)) continue;
+      if (!seg && !p.ativo && !F.inativos.checked && !(st.aba === 'alteracoes' && p.eventos.some((e) => e.tipo === 'saiu_tramitacao' && noPeriodo(e)))) continue;
+      p.evPeriodo = p.eventos.filter((e) => noPeriodo(e) && filtroAlteracao(e));
+      if (st.aba === 'alteracoes' && !p.evPeriodo.length) continue;
+      if (st.aba !== 'alteracoes' && F.alteracao.value && !p.evPeriodo.length) continue;
+      if (st.aba === 'pgm' && ordRelev[p.relev.nivel] < 2 && relMin < 1) continue;
+      if (relMin && ordRelev[p.relev.nivel] < relMin) continue;
+      if (F.tipo.value && p.tipo !== F.tipo.value) continue;
+      if (F.tema.value && !p.temas.includes(F.tema.value)) continue;
+      if (tt.length) { const ti = textoDe(p); if (!tt.every((t) => p.busca.includes(t) || (ti && ti.includes(t)))) continue; }
+      res.push(p);
+    }
+    const o = F.ordem.value;
+    const ultEv = (p) => (p.evPeriodo[0] && p.evPeriodo[0].data) || (p.eventos[0] && p.eventos[0].data) || '';
+    res.sort((a, b) => {
+      if (o === 'relevancia') return (ordRelev[b.relev.nivel] - ordRelev[a.relev.nivel]) || (b.relev.score - a.relev.score) || ultEv(b).localeCompare(ultEv(a));
+      if (o === 'tramitacao') return (b.ultTram || '').localeCompare(a.ultTram || '');
+      if (o === 'numero') return b.numOrd - a.numOrd;
+      return ultEv(b).localeCompare(ultEv(a)) || (ordRelev[b.relev.nivel] - ordRelev[a.relev.nivel]);
+    });
+    return res;
+  }
+
+  // ------------------------------------------------------------------ renderização
+  function realcar(texto, tt) {
+    const t = String(texto || '');
+    if (!tt.length) return esc(t);
+    // mapeia texto normalizado -> posições originais
+    let n = ''; const mapa = [];
+    for (let i = 0; i < t.length; i++) { const c = norm(t[i]); for (let k = 0; k < c.length; k++) { n += c[k]; mapa.push(i); } }
+    const marcas = new Array(t.length).fill(false);
+    for (const termo of tt) {
+      let pos = n.indexOf(termo);
+      while (pos >= 0) { for (let k = pos; k < pos + termo.length; k++) marcas[mapa[k]] = true; pos = n.indexOf(termo, pos + termo.length); }
+    }
+    let out = ''; let aberto = false;
+    for (let i = 0; i < t.length; i++) {
+      if (marcas[i] && !aberto) { out += '<mark>'; aberto = true; }
+      if (!marcas[i] && aberto) { out += '</mark>'; aberto = false; }
+      out += esc(t[i]);
+    }
+    return out + (aberto ? '</mark>' : '');
+  }
+
+  function destacarTermo(trecho, termo) {
+    const t = String(trecho || ''); const k = String(termo || '');
+    const i = k ? t.indexOf(k) : -1;
+    return i < 0 ? esc(t) : esc(t.slice(0, i)) + '<mark>' + esc(k) + '</mark>' + esc(t.slice(i + k.length));
+  }
+  const ROTULO_RELEV = { alta: 'PGM · relação direta', media: 'PGM · relação indireta', baixa: 'PGM · relação remota' };
+  function classeEvento(e) {
+    if (e.tipo === 'novo_documento') {
+      const td = e.tipoDoc || '';
+      if (/prévio|Procuradoria/i.test(td)) return ['t-previo', 'Parecer prévio'];
+      if (/comiss/i.test(td)) return ['t-comissao', 'Parecer comissão'];
+      if (/emenda|substitutivo/i.test(td)) return ['t-emenda', td.split(' ')[0]];
+      if (/veto/i.test(td)) return ['t-veto', 'Veto'];
+      return ['t-doc', 'Documento'];
+    }
+    return ({ nova_tramitacao: ['t-tram', 'Tramitação'], mudanca_situacao: ['t-sit', 'Situação'], novo_processo: ['t-novo', 'Novo projeto'],
+      nova_votacao: ['t-vot', 'Votação'], saiu_tramitacao: ['t-saiu', 'Saiu de tramitação'] })[e.tipo] || ['t-doc', e.tipo];
+  }
+  function htmlEvento(e, tt) {
+    const [c, r] = classeEvento(e);
+    const desc = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${realcar(e.desc, tt)}</a>` : realcar(e.desc, tt);
+    return `<li class="ev"><span class="d">${fmtData(e.data)}</span><span class="t ${c}">${esc(r)}</span><span>${desc}${e.inicial ? ' <span class="ini" title="Registrado na carga inicial a partir do histórico de tramitação do site">(histórico)</span>' : ''}</span></li>`;
+  }
+
+  function cartao(p, tt) {
+    const r = p.relev.nivel;
+    const ehNovo = p.eventos.some((e) => e.tipo === 'novo_processo' && corte()(e));
+    const evs = p.evPeriodo.length ? p.evPeriodo : [];
+    const docsNovos = new Set(p.eventos.filter((e) => e.tipo === 'novo_documento' && corte()(e)).map((e) => e.url));
+    const sg = segue(p);
+    let h = `<article class="card r-${r}${sg ? ' seguido' : ''}">
+      <div class="card-topo">
+        <button type="button" class="estrela${sg ? ' on' : ''}" data-seguir="${esc(p.id)}" title="${sg ? 'Deixar de acompanhar' : 'Acompanhar este projeto'}" aria-pressed="${sg}">${sg ? '★' : '☆'}</button>
+        <a class="mat" href="${esc(p.url)}" target="_blank" rel="noopener" title="Abrir o processo no site da Câmara">${esc(p.materia || 'Processo')}</a>
+        <span class="proc">PROC. ${esc(p.proc)}${p.sei ? ' · SEI ' + esc(p.sei) : ''}</span>
+        ${r !== 'nenhuma' ? `<span class="selo ${r}">${ROTULO_RELEV[r]}</span>` : ''}
+        ${ehNovo ? '<span class="selo novo">Novo</span>' : ''}
+        ${!p.ativo ? '<span class="selo inativo">Fora de tramitação</span>' : ''}
+        <span class="selo sit" title="Situação atual">${esc(p.situacao || '')}</span>
+      </div>
+      <p class="ementa">${realcar(p.ementaFmt, tt)}</p>
+      <div class="meta">
+        <span><b>Autoria:</b> ${realcar(p.autores, tt)}</span>
+        <span><b>Natureza:</b> ${esc(p.natureza || '')}</span>
+        <span><b>Localização:</b> ${esc(p.localizacao || '')}</span>
+        <span><b>Últ. tramitação:</b> ${fmtData(p.ultTram)}</span>
+        <span><b>Abertura:</b> ${fmtData(p.abertura)}</span>
+      </div>`;
+    if (p.temas.length) h += `<div class="temas">${p.temas.map((t) => `<button type="button" class="tema" data-tema="${esc(t)}" title="Filtrar por este tema">${esc(t)}</button>`).join('')}</div>`;
+    if (r !== 'nenhuma') {
+      const cls = r === 'alta' ? '' : r === 'media' ? ' m' : ' b';
+      h += `<div class="bloco pgm${cls}"><h4>Por que pode interessar à PGM</h4><ul>${p.relev.motivos.map((m) => m.fonte === 'texto'
+        ? `<li>${esc(m.motivo)} <span class="termo">— encontrado no texto de <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.doc)}</a>:</span><blockquote class="trecho">${destacarTermo(m.trecho, m.termo)}</blockquote></li>`
+        : `<li>${esc(m.motivo)} <span class="termo">— termo encontrado: “${esc(m.termo)}”</span></li>`).join('')}</ul></div>`;
+    }
+    const ti = trechoIntegral(p, tt);
+    if (ti) h += `<div class="bloco integral"><h4>Encontrado no texto integral dos documentos</h4><blockquote class="trecho">${realcar(ti, tt)}</blockquote></div>`;
+    if (evs.length) {
+      const mostrar = evs.slice(0, 8);
+      h += `<div class="bloco alt"><h4>Alterações no período (${evs.length})</h4><ul style="list-style:none;padding:0">${mostrar.map((e) => htmlEvento(e, tt)).join('')}</ul>${evs.length > 8 ? `<div class="ini">… e mais ${evs.length - 8}</div>` : ''}</div>`;
+    }
+    h += `<details><summary>Documentos (${p.docs.length})</summary><ul class="docs">${p.docs.map((d) =>
+      `<li><span class="tp">${esc(d.tipo)}</span><a href="${esc(d.u)}" target="_blank" rel="noopener">${realcar(d.t, tt)}</a>${docsNovos.has(d.u) ? '<span class="nv">NOVO</span>' : ''}${d.txt === 'vazio' ? '<span class="semtxt" title="Documento digitalizado (imagem): o texto não pôde ser lido automaticamente">sem texto legível</span>' : ''}</li>`).join('') || '<li>Nenhum documento publicado.</li>'}</ul></details>`;
+    h += `<details><summary>Tramitação (${p.tram.length})</summary><table class="tram"><thead><tr><th>Setor</th><th>Chegada</th><th>Saída</th><th>Situação</th></tr></thead><tbody>${p.tram.map((t) =>
+      `<tr><td>${esc(t.setor)}</td><td>${fmtData(t.chegada)}</td><td>${fmtData(t.saida)}</td><td>${esc(t.situacao)}</td></tr>`).join('')}</tbody></table></details>`;
+    if (p.vot.length) h += `<details><summary>Votações (${p.vot.length})</summary><table class="tram"><thead><tr><th>Data</th><th>Título</th><th>Sim</th><th>Não</th><th>Abst.</th><th>Resultado</th></tr></thead><tbody>${p.vot.map((v) =>
+      `<tr><td>${fmtData(v.data)}</td><td>${esc(v.titulo)}</td><td>${esc(v.sim)}</td><td>${esc(v.nao)}</td><td>${esc(v.abst)}</td><td>${esc(v.resultado)}</td></tr>`).join('')}</tbody></table></details>`;
+    return h + '</article>';
+  }
+
+  let ultimoResultado = [];
+  function render(manterLimite) {
+    if (!manterLimite) st.limite = POR_PAGINA;
+    const res = filtrar(); ultimoResultado = res;
+    const tt = termos();
+    const lista = $('#lista');
+    if (!res.length) {
+      lista.innerHTML = st.aba === 'seguidos' && !seguidos.size
+        ? '<div class="vazio">Você ainda não marcou nenhum projeto.<br>Clique na estrela <b>☆</b> ao lado do número de qualquer projeto para acompanhá-lo aqui.</div>'
+        : `<div class="vazio">Nenhum projeto encontrado com os filtros atuais.${st.aba === 'alteracoes' ? '<br>Experimente ampliar o período de alterações.' : ''}</div>`;
+    } else {
+      lista.innerHTML = res.slice(0, st.limite).map((p) => cartao(p, tt)).join('');
+    }
+    $('#btnMais').hidden = res.length <= st.limite;
+    $('#btnMais').textContent = `Mostrar mais (${res.length - st.limite} restantes)`;
+    $('#contagem').textContent = `${res.length} projeto${res.length === 1 ? '' : 's'}`;
+    $('#nSeguidos').textContent = seguidos.size ? `(${seguidos.size})` : '';
+    $('#acoesSeguidos').hidden = st.aba !== 'seguidos';
+    renderKpis();
+    salvarFiltros();
+  }
+
+  function renderKpis() {
+    const noP = corte();
+    const ativos = procs.filter((p) => p.ativo);
+    const alterados = ativos.filter((p) => p.eventos.some(noP)).length;
+    const novos = ativos.filter((p) => p.eventos.some((e) => e.tipo === 'novo_processo' && noP(e))).length;
+    const docs = eventos.filter((e) => e.tipo === 'novo_documento' && noP(e)).length;
+    const alta = ativos.filter((p) => p.relev.nivel === 'alta').length;
+    const media = ativos.filter((p) => p.relev.nivel === 'media').length;
+    const altaAlt = ativos.filter((p) => ordRelev[p.relev.nivel] >= 2 && p.eventos.some(noP)).length;
+    const per = F.periodo.options[F.periodo.selectedIndex].text.toLowerCase();
+    const segAlt = procs.filter((p) => segue(p) && p.eventos.some(noP)).length;
+    $('#kpis').innerHTML = [
+      ['seguidos', seguidos.size ? `${segAlt}<small> / ${seguidos.size}</small>` : '0', seguidos.size ? `acompanhados com alterações (${per})` : 'projetos acompanhados (clique ☆ nos projetos)', 'k-seg'],
+      ['todos', ativos.length, 'projetos em tramitação', ''],
+      ['alterados', alterados, `com alterações (${per})`, ''],
+      ['novos', novos, `novos projetos (${per})`, ''],
+      ['docs', docs, `novos documentos (${per})`, ''],
+      ['alta', alta, 'relação direta com a PGM', 'k-alta'],
+      ['media', media, 'relação indireta com a PGM', 'k-media'],
+      ['pgmalt', altaAlt, `de interesse da PGM com alterações`, 'k-alta'],
+    ].map(([k, n, r, c]) => `<button type="button" class="kpi ${c}" data-kpi="${k}"><div class="n">${n}</div><div class="r">${r}</div></button>`).join('');
+  }
+
+  // ------------------------------------------------------------------ eventos
+  function setAba(a) {
+    st.aba = a;
+    document.querySelectorAll('.abas button').forEach((b) => b.classList.toggle('ativa', b.dataset.aba === a));
+    render();
+  }
+  document.querySelectorAll('.abas button').forEach((b) => b.addEventListener('click', () => setAba(b.dataset.aba)));
+  let tBusca;
+  F.busca.addEventListener('input', () => { clearTimeout(tBusca); tBusca = setTimeout(() => render(), 200); });
+  ['periodo', 'alteracao', 'tipo', 'relev', 'tema', 'ordem', 'inativos'].forEach((k) => F[k].addEventListener('change', () => render()));
+  F.integral.addEventListener('change', () => { if (F.integral.checked && !TEXTOS) carregarTextos(); else render(); });
+
+  // marcar / desmarcar projeto
+  $('#lista').addEventListener('click', (ev) => {
+    const b = ev.target.closest('.estrela'); if (!b) return;
+    const id = String(b.dataset.seguir);
+    if (seguidos.has(id)) seguidos.delete(id); else seguidos.add(id);
+    salvarSeguidos();
+    const p = porId.get(id);
+    toast(seguidos.has(id) ? `${p ? p.materia : 'Projeto'} adicionado aos acompanhados.` : `${p ? p.materia : 'Projeto'} removido dos acompanhados.`);
+    render(true);
+  });
+  // cópia de segurança da lista (o navegador guarda a lista localmente; exporte para levar a outro computador)
+  $('#btnExpSeg').addEventListener('click', () => {
+    const lista = [...seguidos].map((id) => { const p = porId.get(id); return { id, materia: p ? p.materia : '', proc: p ? p.proc : '' }; });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify({ projetosAcompanhados: lista }, null, 2)], { type: 'application/json' }));
+    a.download = 'projetos-acompanhados.json'; document.body.appendChild(a); a.click(); setTimeout(() => a.remove(), 1000);
+  });
+  $('#btnImpSeg').addEventListener('click', () => $('#arqSeg').click());
+  $('#arqSeg').addEventListener('change', async (ev) => {
+    const f = ev.target.files[0]; if (!f) return;
+    try {
+      const j = JSON.parse(await f.text());
+      const ids = (j.projetosAcompanhados || j || []).map((x) => String(typeof x === 'object' ? x.id : x));
+      let n = 0; ids.forEach((id) => { if (!seguidos.has(id)) { seguidos.add(id); n++; } });
+      salvarSeguidos(); toast(`${n} projeto(s) importado(s).`); render();
+    } catch (e) { alert('Arquivo inválido: ' + e.message); }
+    ev.target.value = '';
+  });
+  $('#btnMais').addEventListener('click', () => { st.limite += POR_PAGINA; render(true); });
+  $('#btnLimpar').addEventListener('click', () => {
+    F.busca.value = ''; F.periodo.value = '7'; F.alteracao.value = ''; F.tipo.value = ''; F.relev.value = ''; F.tema.value = ''; F.ordem.value = 'alteracao'; F.inativos.checked = false;
+    render();
+  });
+  $('#lista').addEventListener('click', (ev) => {
+    const b = ev.target.closest('.tema'); if (!b) return;
+    F.tema.value = b.dataset.tema; render(); window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  $('#kpis').addEventListener('click', (ev) => {
+    const b = ev.target.closest('.kpi'); if (!b) return;
+    const k = b.dataset.kpi;
+    F.alteracao.value = ''; F.relev.value = '';
+    if (k === 'seguidos') return setAba('seguidos');
+    if (k === 'todos') return setAba('todos');
+    if (k === 'alterados') return setAba('alteracoes');
+    if (k === 'novos') { F.alteracao.value = 'novo_processo'; return setAba('alteracoes'); }
+    if (k === 'docs') { F.alteracao.value = 'doc'; return setAba('alteracoes'); }
+    if (k === 'alta') { F.relev.value = 'alta'; return setAba('pgm'); }
+    if (k === 'media') { F.relev.value = 'media'; return setAba('pgm'); }
+    if (k === 'pgmalt') { F.relev.value = 'media'; return setAba('alteracoes'); }
+  });
+  $('#btnAjuda').addEventListener('click', () => $('#dlgAjuda').showModal());
+
+  function descricaoFiltros() {
+    const partes = [];
+    const nomeAba = { alteracoes: 'Projetos com alterações no período', pgm: 'Projetos relevantes à PGM', todos: 'Todos os projetos em tramitação', seguidos: 'Projetos acompanhados' }[st.aba];
+    partes.push(nomeAba);
+    partes.push('Período de alterações: ' + F.periodo.options[F.periodo.selectedIndex].text);
+    if (F.alteracao.value) partes.push('Tipo de alteração: ' + F.alteracao.options[F.alteracao.selectedIndex].text);
+    if (F.tipo.value) partes.push('Espécie: ' + F.tipo.value);
+    if (F.relev.value) partes.push('Relevância PGM: ' + F.relev.options[F.relev.selectedIndex].text);
+    if (F.tema.value) partes.push('Tema: ' + F.tema.value);
+    if (F.busca.value.trim()) partes.push('Busca: ' + F.busca.value.trim());
+    return { titulo: nomeAba, partes };
+  }
+  function toast(msg) {
+    const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t);
+    setTimeout(() => t.remove(), 3500);
+  }
+  async function exportar(tipo) {
+    if (!ultimoResultado.length) { toast('Nada a exportar com os filtros atuais.'); return; }
+    const info = descricaoFiltros();
+    const ctx = { processos: ultimoResultado, filtros: info, ultimaColeta: D.ultimaColeta, rotuloRelev: ROTULO_RELEV, classeEvento, fmtData, segue };
+    const btn = tipo === 'xlsx' ? $('#btnExcel') : $('#btnWord'); btn.disabled = true;
+    try {
+      if (tipo === 'xlsx') await window.Exportar.excel(ctx); else await window.Exportar.word(ctx);
+      toast(`${tipo === 'xlsx' ? 'Planilha' : 'Relatório'} gerado com ${ultimoResultado.length} projetos.`);
+    } catch (e) { console.error(e); alert('Falha ao gerar o arquivo: ' + e.message); }
+    finally { btn.disabled = false; }
+  }
+  $('#btnExcel').addEventListener('click', () => exportar('xlsx'));
+  $('#btnWord').addEventListener('click', () => exportar('docx'));
+
+  // lembra filtros entre visitas
+  function salvarFiltros() {
+    try { localStorage.setItem('monitorLeg', JSON.stringify({ aba: st.aba, periodo: F.periodo.value, ordem: F.ordem.value })); } catch (e) { /* ignorado */ }
+  }
+  try {
+    const s = JSON.parse(localStorage.getItem('monitorLeg') || '{}');
+    if (s.periodo) F.periodo.value = s.periodo;
+    if (s.ordem) F.ordem.value = s.ordem;
+    if (s.aba) st.aba = s.aba;
+  } catch (e) { /* ignorado */ }
+  document.querySelectorAll('.abas button').forEach((b) => b.classList.toggle('ativa', b.dataset.aba === st.aba));
+  render();
+})();
