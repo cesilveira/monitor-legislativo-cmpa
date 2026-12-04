@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '0 10 * * *'   # 10:00 UTC = 07:00 em Brasília
   workflow_dispatch:       # permite rodar manualmente (aba Actions > Run workflow)
+  push:                    # roda também quando o código, as regras ou o painel mudam
+    branches: [main]
+    paths: ['.github/workflows/**', 'coletor/**', 'config/**', 'painel/**']
 
 permissions:
   contents: write
@@ -23,7 +26,11 @@ jobs:
 
       - name: Coletar dados da Câmara
         shell: powershell
-        run: powershell -NoProfile -ExecutionPolicy Bypass -File coletor/coletor.ps1
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File coletor/coletor.ps1 *> saida-coleta.txt
+          $codigo = $LASTEXITCODE
+          Get-Content saida-coleta.txt
+          exit $codigo
 
       - name: Guardar o estado atualizado no repositório
         shell: powershell
@@ -41,15 +48,20 @@ jobs:
         if: failure()
         shell: powershell
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          New-Item -ItemType Directory -Force dados/falhas | Out-Null
-          Get-ChildItem dados/logs/*.log -ErrorAction SilentlyContinue | Copy-Item -Destination dados/falhas/
-          "Teste de acesso ao site:" | Out-File -Append -Encoding utf8 dados/falhas/rede.txt
-          try { $r = Invoke-WebRequest 'https://www.camarapoa.rs.gov.br/processos' -UseBasicParsing -TimeoutSec 60; "HTTP $($r.StatusCode) - $($r.RawContentLength) bytes" } catch { "ERRO: $($_.Exception.Message)" } | Out-File -Append -Encoding utf8 dados/falhas/rede.txt
-          git add -f dados/falhas
-          git commit -m "Log de coleta com falha"
-          git push
+          $ErrorActionPreference = 'Continue'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          $rede = try { $r = Invoke-WebRequest 'https://www.camarapoa.rs.gov.br/processos' -UseBasicParsing -TimeoutSec 60; "HTTP $($r.StatusCode) - $($r.RawContentLength) bytes" } catch { "ERRO: $($_.Exception.Message)" }
+          Write-Output "::warning title=Teste de acesso ao site::$rede"
+          $log = Get-ChildItem dados/logs/*.log -ErrorAction SilentlyContinue | Select-Object -Last 1
+          if ($log) {
+            $linhas = (Get-Content $log.FullName -Encoding UTF8 -Tail 25) -join '%0A'
+            Write-Output "::warning title=Final do log da coleta::$linhas"
+          } else { Write-Output "::warning title=Log::nenhum arquivo de log encontrado" }
+          if (Test-Path saida-coleta.txt) {
+            $saida = (Get-Content saida-coleta.txt -Tail 25) -join "%0A"
+            Write-Output "::warning title=Saida do coletor::$saida"
+          }
+          exit 0
 
       - name: Preparar publicação do painel
         uses: actions/upload-pages-artifact@v3
