@@ -2,7 +2,7 @@
 # que republica o painel online (https://cesilveira.github.io/monitor-legislativo-cmpa/).
 # O site da Câmara não aceita conexões dos servidores do GitHub, por isso a coleta é feita aqui.
 # Uso: powershell -ExecutionPolicy Bypass -File coletar-e-publicar.ps1
-param([switch]$SemEnviar)
+param([switch]$SemEnviar, [switch]$SemTextos, [switch]$SoTextos)
 
 $ErrorActionPreference = 'Continue'
 Set-Location $PSScriptRoot
@@ -20,7 +20,8 @@ if (-not $SemEnviar) {
 }
 
 Registrar 'Coletando dados da Câmara...'
-& powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'coletor\coletor.ps1')
+$args2 = @(); if ($SemTextos) { $args2 += '-SemTextos' }; if ($SoTextos) { $args2 += '-SoTextos' }
+& powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'coletor\coletor.ps1') @args2
 $codigo = $LASTEXITCODE
 if ($codigo -ne 0) { Registrar "A coleta terminou com erro (código $codigo). Nada foi enviado."; exit $codigo }
 
