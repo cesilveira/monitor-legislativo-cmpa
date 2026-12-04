@@ -315,6 +315,44 @@ function ListarEmTramitacao {
   return $ids
 }
 
+# O filtro "Somente em tramitação" do site é incompleto: deixa de fora, por exemplo, processos
+# recém-protocolados (situação EM TRAMITACAO na Diretoria Legislativa), em Ordem do Dia ou com
+# redação final. Por isso varremos também a listagem "Todos", por espécie (mais recentes primeiro),
+# e acrescentamos os processos dos últimos anos cuja situação não seja de encerramento.
+$TiposVarredura = 'PLL', 'PLCL', 'PLCE', 'PLE', 'PR', 'PELO', 'PDL'
+$ReSituacaoEncerrada = '^ARQUIVAD|PARA ARQUIVAR|LEI CONFERIDA|VETO MANTIDO|RETIRAD|PREJUDICAD|REJEITAD|PROMULGAD|SANCIONAD|TRANSFORMAD|ENCERRAD|DEVOLVID|CANCELAD'
+function ListarComplemento([int]$anoMin) {
+  $r = [ordered]@{}
+  foreach ($t in $TiposVarredura) {
+    $pagina = 1; $vistos = 0
+    while ($true) {
+      $raw = Baixar "$Base/processos?andamento=todos&tipo=$t&page=$pagina" -Xhr
+      $c = $raw -replace '\\"', '"' -replace '\\/', '/' -replace '\\n', "`n"
+      $sec = Trecho $c '<section class="ui relaxed items">' '</section>'
+      $arts = [regex]::Matches($sec, '(?s)<article class="item">(.*?)</article>')
+      if ($arts.Count -eq 0) { break }
+      $antigos = 0
+      foreach ($a in $arts) {
+        $h = $a.Groups[1].Value
+        if ($h -notmatch 'href="/processos/(\d+)">([^<]+)</a>') { continue }
+        $id = $Matches[1]; $tit = Limpar $Matches[2]
+        $ano = if ($tit -match 'PROC\.\s*\d+/(\d{2})\b') { 2000 + [int]$Matches[1] } else { 9999 }
+        if ($ano -lt $anoMin) { $antigos++; continue }
+        $vistos++
+        $sit = if ($h -match '(?s)<span class="header">Situa\S*</span>\s*([^<]*)') { (Limpar $Matches[1]).ToUpperInvariant() } else { '' }
+        if ($sit -and (Normalizar $sit) -match $ReSituacaoEncerrada) { continue }
+        $r[$id] = $tit
+      }
+      if ($antigos -eq $arts.Count) { break }   # página inteira anterior ao período: fim desta espécie
+      if ($c -notmatch 'rel="next"') { break }
+      $pagina++
+      Start-Sleep -Milliseconds $PausaMs
+      if ($pagina -gt 400) { break }
+    }
+  }
+  return $r
+}
+
 function LerProcesso([string]$id) {
   $h = Baixar "$Base/processos/$id"
   $p = @{ id = $id; url = "$Base/processos/$id" }
@@ -379,10 +417,10 @@ function NovoEvento($p, [string]$tipo, [string]$desc, [string]$data, $extra) {
   [void]$eventos.Add($e)
 }
 
-function Comparar($novo, $antigo) {
+function Comparar($novo, $antigo, [bool]$linhaBase = $cargaInicial) {
   $novo['primeiroVisto'] = if ($antigo) { $antigo['primeiroVisto'] } else { $Hoje }
   $novo['ativo'] = $true
-  if ($cargaInicial) {
+  if ($linhaBase -and -not $antigo) {
     # Linha de base: sem histórico anterior. Registra como "recentes" as tramitações dos últimos 30 dias.
     $corte = (Get-Date).AddDays(-30).ToString('yyyy-MM-dd')
     foreach ($d in $novo['docs']) { $d['visto'] = '' }
@@ -445,6 +483,13 @@ if ($coletaReal) {
   if ($ativosAntes -gt 50 -and $lista.Count -lt ($ativosAntes * 0.5)) {
     throw "Listagem retornou $($lista.Count) processos (antes: $ativosAntes). Possível falha no site; coleta abortada para não gerar alterações falsas."
   }
+  $anoMin = $AgoraDt.Year - 2
+  $compl = ListarComplemento $anoMin
+  $acrescidos = 0
+  foreach ($id in $compl.Keys) { if (-not $lista.Contains($id)) { $lista[$id] = $compl[$id]; $acrescidos++ } }
+  Log "Varredura complementar (espécies $($TiposVarredura -join ', '), desde $anoMin): +$acrescidos processos não exibidos pelo filtro do site. Total: $($lista.Count)."
+  # na primeira varredura, os processos acrescidos entram como linha de base (sem gerar "novo projeto" falso)
+  $baseComplemento = -not ($estado -and $estado['varreduraComplementar'])
   $alvo = @($lista.Keys)
   if ($Limite -gt 0) { $alvo = $alvo | Select-Object -First $Limite }
   $n = 0; $falhas = 0
@@ -452,7 +497,7 @@ if ($coletaReal) {
     $n++
     try {
       $novo = LerProcesso $id
-      Comparar $novo $procs[$id]
+      Comparar $novo $procs[$id] ($cargaInicial -or ($baseComplemento -and -not $procs.Contains($id)))
       $procs[$id] = $novo
     } catch {
       $falhas++
@@ -502,6 +547,7 @@ $saida = [ordered]@{
   ultimaColeta  = if (-not $coletaReal -and $estado) { $estado['ultimaColeta'] } else { $Agora }
   reclassificadoEm = $Agora
   inicioMonitoramento = if ($estado -and $estado['inicioMonitoramento']) { $estado['inicioMonitoramento'] } else { $Hoje }
+  varreduraComplementar = [bool](($coletaReal -and $Limite -eq 0) -or ($estado -and $estado['varreduraComplementar']))
   processos     = @($procs.Values | Sort-Object { $_['ultTram'] } -Descending)
   eventos       = $eventosFinais
 }
