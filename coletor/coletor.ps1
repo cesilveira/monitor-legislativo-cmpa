@@ -483,15 +483,16 @@ if ($coletaReal) {
   Log "=== Início da coleta ($Agora) ==="
   $lista = ListarEmTramitacao
   Log "Listagem obtida: $($lista.Count) processos em tramitação."
-  $ativosAntes = @($procs.Values | Where-Object { $_['ativo'] }).Count
-  if ($ativosAntes -gt 50 -and $lista.Count -lt ($ativosAntes * 0.5)) {
-    throw "Listagem retornou $($lista.Count) processos (antes: $ativosAntes). Possível falha no site; coleta abortada para não gerar alterações falsas."
-  }
   $anoMin = $AgoraDt.Year - 2
   $compl = ListarComplemento $anoMin
   $acrescidos = 0
   foreach ($id in $compl.Keys) { if (-not $lista.Contains($id)) { $lista[$id] = $compl[$id]; $acrescidos++ } }
   Log "Varredura complementar (espécies $($TiposVarredura -join ', '), desde $anoMin): +$acrescidos processos não exibidos pelo filtro do site. Total: $($lista.Count)."
+  # trava de segurança: se o site devolver bem menos processos que antes, aborta (evita "saídas" falsas)
+  $ativosAntes = @($procs.Values | Where-Object { $_['ativo'] }).Count
+  if ($ativosAntes -gt 50 -and $lista.Count -lt ($ativosAntes * 0.5)) {
+    throw "Listagem retornou $($lista.Count) processos (antes: $ativosAntes). Possível falha no site; coleta abortada para não gerar alterações falsas."
+  }
   # na primeira varredura, os processos acrescidos entram como linha de base (sem gerar "novo projeto" falso)
   $baseComplemento = -not ($estado -and $estado['varreduraComplementar'])
   $alvo = @($lista.Keys)
