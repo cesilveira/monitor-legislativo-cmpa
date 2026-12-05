@@ -1,0 +1,158 @@
+Av. Loureiro da Silva, 255 
+- Bairro Centro Histórico, Porto Alegre/RS, CEP 90013-901
+Telefone: 
+- http://www.camarapoa.rs.gov.br/
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+Este Projeto de Lei nasceu das discussões realizadas na Frente Parlamentar de Discussão pela
+Regulamentação do Transporte dos Patinetes e tem como objetivo principal regulamentar a operação dos serviços de
+locação de patinetes elétricos em Porto Alegre, com vistas à integração harmoniosa desses novos modais à dinâmica
+urbana.
+A crescente popularidade dos patinetes elétricos como opção de transporte exige um arcabouço legal que
+garanta a segurança de usuários e pedestres, a organização do espaço público e a sustentabilidade do serviço.
+A Lei busca equilibrar a inovação e a praticidade oferecidas pelos patinetes com a necessidade de um
+ambiente urbano seguro e ordenado. Para isso, estabelece regras claras de circulação, estacionamento, idade mínima
+para uso e proibições específicas, como as de carona ou transporte de cargas.
+A previsão de contrapartidas financeiras e a criação de um Fundo Municipal de Mobilidade Sustentável
+demonstram o compromisso com a utilização desses recursos em benefício da população, seja através de campanhas
+educativas, seja da expansão e manutenção da infraestrutura cicloviária. A inclusão da expansão para bairros
+periféricos e a integração com o sistema de bilhetagem eletrônica Transporte Integrado (Tri) reforçam o caráter de
+inclusão e democratização do acesso à mobilidade.
+Por fim, a denominação Lei Vinícius Cordeiro é uma forma de homenagear um usuário que foi vítima de
+acidente envolvendo patinete elétrico, fato que gerou a mobilização de familiares e amigos em prol da regulamentação
+do serviço, conferindo um caráter humano e simbólico à legislação que trata de um tema tão presente no dia a dia da
+mobilidade urbana.
+Por essas razões, assim submeto este Projeto de Lei para análise e aprovação.
+Sala das Sessões, 17 de junho de 2025.
+PROJETO DE LEI Nº 341/25
+Dispõe sobre a regulamentação do
+serviço de locação de patinetes
+elétricos por aplicativos no Município
+de Porto Alegre.
+Art. 1º 
+Fica regulamentado no Município de Porto Alegre o serviço de locação de patinetes elétricos por
+aplicativos, visando garantir a segurança viária, a organização do espaço urbano e a promoção da mobilidade
+sustentável.
+Parágrafo único. 
+Para os fins desta Lei, considera-se patinete elétrico o equipamento de mobilidade
+individual autopropelido, nos termos da legislação federal de trânsito.
+TÍTULO I
+Do Cadastro e Operação das Empresas
+Art. 2º
+As empresas interessadas em operar o serviço de locação de patinetes elétricos deverão obter
+prévio credenciamento junto ao órgão municipal competente, que será regulamentado por decreto do Executivo
+Municipal, observando-se as diretrizes desta Lei.
+Art. 3º
+O credenciamento das empresas será condicionado à apresentação de plano de operação que
+contemple, no mínimo:
+I – indicação da frota máxima de patinetes a ser disponibilizada;
+II – estratégias para distribuição e recolhimento dos equipamentos;
+Projeto de Lei 0936187 SEI 050.00067/2025-61 / pg. 1
+III – canais de atendimento e suporte aos usuários;
+IV – medidas para manutenção e segurança dos equipamentos; e
+V – proposta de expansão para bairros periféricos, com previsão de integração aos demais modais de
+transporte da capital, incluindo o sistema de bilhetagem eletrônica Transporte Integrado (Tri).
+TÍTULO II
+Das Normas de Circulação
+Art. 4º
+A circulação de patinetes elétricos no Município de Porto Alegre será permitida exclusivamente em:
+I – ciclovias;
+II – ciclofaixas;
+III – vias com velocidade máxima regulamentada de até 40 km/h (quarenta quilômetros por hora).
+Art. 5º
+Fica proibida a circulação de patinetes elétricos sobre calçadas com largura inferior a 2m (dois
+metros).
+Art. 6º
+A velocidade máxima de circulação dos patinetes elétricos será de 20 km/h (vinte quilômetros por
+hora).
+Parágrafo único.
+Em áreas onde não for possível trafegar em ciclovias ou ciclofaixas, a velocidade máxima
+deverá ser automaticamente reduzida para 10 km/h (dez quilômetros por hora), por meio de geolocalização e sistema
+eletrônico do equipamento.
+TÍTULO III
+Do Estacionamento
+Art. 7º
+O estacionamento dos patinetes elétricos será permitido apenas em locais devidamente demarcados
+pelo Poder Público Municipal, em conjunto com as empresas operadoras.
+§ 1º
+Os locais de estacionamento deverão ser planejados de forma a não prejudicar o passeio público, a
+circulação de pedestres e veículos e o acesso a edificações.
+§ 2º
+Será estabelecido um número máximo de patinetes permitidos em cada local de estacionamento, a fim
+de evitar a superlotação e a desorganização do espaço público.
+TÍTULO IV
+Da Segurança e Conscientização
+Art. 8º
+As empresas operadoras, em conjunto com o órgão municipal competente, deverão realizar 
+blitzes
+e
+campanhas de conscientização periódicas sobre as normas de segurança e utilização dos patinetes elétricos.
+§ 1º
+As campanhas deverão abordar, de forma clara e visível, a recomendação da utilização de
+equipamentos de segurança, tais como capacetes e joelheiras.
+§ 2º
+O descumprimento reiterado das normas de segurança e utilização por parte do usuário poderá
+acarretar sua exclusão do serviço, a ser comunicada pela empresa ao órgão municipal.
+§ 3º
+O descumprimento grave ou reiterado das normas por parte da empresa operadora poderá resultar na
+suspensão temporária ou cassação do seu credenciamento, conforme regulamentação a ser estabelecida em decreto.
+Art. 9º
+Fica proibida a utilização de patinetes elétricos por menores de 18 (dezoito) anos.
+Art. 10.
+Fica vedado o transporte de passageiros ("carona") ou de cargas nos patinetes elétricos, sendo o
+equipamento destinado exclusivamente à mobilidade individual.
+TÍTULO V
+Das Contrapartidas e Fundo Municipal
+Art. 11. 
+As empresas operadoras deverão recolher ao Município de Porto Alegre, a título de contrapartida
+pela exploração do serviço, um valor a ser definido por decreto regulamentar, com base na frota de equipamentos
+disponibilizados e na quantidade de utilizações.
+Art. 12.
+Fica criado o Fundo Municipal de Mobilidade Sustentável (FMMS), a ser gerido por órgão
+municipal competente, cujos recursos serão provenientes, dentre outras fontes, das contrapartidas das empresas
+Projeto de Lei 0936187 SEI 050.00067/2025-61 / pg. 2
+operadoras.
+Parágrafo único.
+Os recursos do FMMS serão destinados prioritariamente a:
+I – realização de campanhas educativas sobre a utilização segura e responsável dos patinetes elétricos e
+demais equipamentos de mobilidade individual; e
+II – manutenção e ampliação da malha cicloviária do Município.
+TÍTULO VI
+Do Canal de Denúncias
+Art. 13.
+O Executivo Municipal criará um canal específico para o recebimento de denúncias de má
+utilização dos equipamentos, descarte irregular ou descumprimento das normas estabelecidas nesta Lei, garantindo o
+devido encaminhamento e fiscalização.
+TÍTULO VII
+Das Disposições Finais
+Art. 14.
+O Executivo Municipal, por meio de decreto, regulamentará esta Lei em todos os seus aspectos, no
+prazo de 90 (noventa) dias a contar da data de sua publicação.
+Art. 15.
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Carlos Roberto de Souza Robaina
+, 
+Vereador (a)
+, em 22/07/2025, às
+14:19, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e
+nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por 
+Alexandre Bublitz
+, 
+Vereador (a)
+, em 27/10/2025, às 15:17, conforme
+horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções
+de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+0936187
+e o código CRC 
+F17F5381
+.
+Referência:
+Processo nº 050.00067/2025-61
+SEI nº 0936187
+Projeto de Lei 0936187 SEI 050.00067/2025-61 / pg. 3

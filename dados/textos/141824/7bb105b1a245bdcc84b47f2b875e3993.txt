@@ -1,0 +1,154 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+A presente Proposição institui a Política Municipal “Porto Alegre Sem Papel”, com o objetivo de eliminar
+progressivamente o uso de documentos em papel na Administração Pública Municipal e adotar tecnologias digitais
+seguras, como por exemplo o 
+blockchain
+, para a gestão documental, a tramitação processual, os registros públicos e os
+serviços administrativos.
+A iniciativa inspira-se na experiência internacional da 
+Dubai Paperless Strategy
+(2018–2021) e da 
+Dubai
+Blockchain Strategy
+, que transformaram o governo de Dubai no primeiro do mundo 100% digital, eliminando mais de 1
+bilhão de folhas de papel por ano e alcançando uma economia anual superior a US$ 100 milhões.
+No contexto de Porto Alegre, a adoção desta política representa não apenas um avanço tecnológico, mas
+uma medida concreta de eficiência administrativa, sustentabilidade fiscal e inovação institucional, alinhada à Lei
+Federal nº 14.129, de 29 de março de 2021 (Lei do Governo Digital), e à Lei Complementar nº 960, de 5 de outubro de
+2022, que instituiu o Programa +4D de Regeneração Urbana do 4º Distrito.
+1. Impactos Financeiros Estimados
+Com base em estimativas atualizadas da estrutura administrativa do Município de Porto Alegre, os
+benefícios econômicos diretos e indiretos da Política de que trata este Projeto de Lei podem alcançar aproximadamente
+R$ 78 milhões por ano, distribuídos conforme os seguintes eixos:
+I – eliminação de papel, toner e impressão: R$ 18 milhões (economia direta);
+II – ganho de eficiência administrativa (tempo de servidores): R$ 25 milhões;
+III – economia logística e ambiental (armazenamento e transporte): R$ 2 milhões; e
+IV – incremento potencial de arrecadação e geração de novos negócios: R$ 33 milhões.
+Total anual estimado: cerca de R$ 78 milhões de retorno total previsto.
+Esses valores decorrem da eliminação de aproximadamente 45 milhões de folhas de papel por ano, da
+digitalização integral dos processos administrativos e da redução de prazos em até 70%, conforme experiências já
+consolidadas em governos digitais internacionais.
+O investimento inicial em infraestrutura digital, estimado entre R$ 120 e R$ 150 milhões, apresenta retorno
+inferior a dois anos, sendo passível de financiamento por meio de parcerias público-privadas, convênios com
+organismos internacionais e fundos de inovação.
+2. Benefícios Estratégicos e Ambientais
+A Política proposta trará ganhos intangíveis e estruturantes, tais como:
+I – transparência e rastreabilidade total dos atos públicos, com registros imutáveis em 
+blockchain
+;
+II – redução do impacto ambiental, evitando o corte de cerca de 4 mil árvores por ano e reduzindo emissões
+de carbono;
+III – fortalecimento da governança e do combate às fraudes, com trilhas digitais auditáveis;
+IV – melhoria da imagem institucional e do posicionamento de Porto Alegre como capital de referência em
+governo digital na América Latina;
+Projeto de Lei 1021024 SEI 420.00012/2025-12 / pg. 1
+V – integração tecnológica com o ecossistema do 4º Distrito, estimulando startups, 
+hubs 
+de inovação e
+projetos de tokenização de ativos urbanos.
+3. Sustentabilidade e alinhamento institucional
+A Proposta dialoga diretamente com os princípios do Programa +4D, que busca transformar o 4º Distrito em
+um polo de inovação, tecnologia e regeneração urbana, bem como com os objetivos de sustentabilidade da Agenda 2030
+da Organização das Nações Unidas (ONU), especialmente os Objetivos de Desenvolvimento Sustentável (ODS) 9
+(Indústria, Inovação e Infraestrutura), 11 (Cidades Sustentáveis) e 16 (Instituições Eficazes e Transparentes).
+Além disso, consolida o compromisso do Executivo Municipal com a transformação digital prevista no Plano
+Estratégico de Governo, reforçando a modernização administrativa, a governança de dados e a prestação de serviços
+públicos de alta eficiência ao cidadão.
+4. Conclusão
+Diante do exposto, a aprovação deste Projeto de Lei representa uma oportunidade histórica de
+modernização da gestão pública de Porto Alegre, com impactos positivos sobre a eficiência administrativa, a
+sustentabilidade ambiental e a confiança da sociedade na transparência das ações governamentais.
+Trata-se de uma política pública com forte retorno econômico, baixo risco operacional e grande valor
+simbólico, alinhada às melhores práticas de governo digital do mundo.
+Por essas razões, solicita-se o apoio dos Senhores Vereadores à aprovação deste Projeto de Lei, que coloca
+Porto Alegre na vanguarda das cidades inteligentes e transparentes do século XXI.
+Sala das Sessões, 11 de novembro de 2025.
+VEREADOR CORONEL USTRA
+VEREADOR JESSÉ SANGALLI
+VEREADOR PAULO FIGUEIRÓ SOBRINHO
+PROJETO DE LEI Nº 602/25
+Institui a Política Municipal
+Porto Alegre Sem Papel,
+destinada à eliminação
+progressiva do uso de papel na
+Administração Pública Municipal
+e à adoção de tecnologias
+digitais seguras para a gestão
+documental, tramitação
+processual, registros públicos e a
+prestação de serviços
+administrativos.
+Art. 1º 
+Fica instituída, no âmbito do Município de Porto Alegre, a Política Municipal Porto Alegre Sem
+Papel, com a finalidade de:
+I – eliminar progressivamente o uso de documentos em papel na Administração Pública direta e indireta;
+II – promover a digitalização integral dos processos administrativos e dos serviços públicos;
+III – garantir a autenticidade, a integridade, a segurança, a rastreabilidade e a transparência dos
+documentos digitais;
+Projeto de Lei 1021024 SEI 420.00012/2025-12 / pg. 2
+IV – incentivar o uso de tecnologias digitais seguras e inovadoras para o registro e a verificação de atos
+públicos; e
+V – reduzir custos operacionais, impactos ambientais e prazos de tramitação internos e externos.
+Art. 2º
+A Política instituída por esta Lei observará os seguintes princípios:
+I – legalidade;
+II – interoperabilidade entre sistemas;
+III – transparência e rastreabilidade;
+IV – eficiência administrativa e sustentabilidade ambiental; e
+V – segurança da informação e proteção de dados pessoais.
+Art. 3º
+São diretrizes da Política instituída por
+esta Lei:
+I – digitalização progressiva dos fluxos e documentos administrativos, com o objetivo de alcançar a
+integralização dos processos até o ano de 2028;
+II – adoção de sistema integrado de gestão documental e protocolo digital;
+III – utilização de certificação digital e de assinatura eletrônica com validade jurídica;
+IV – implementação de registros digitais públicos com uso de tecnologias distribuídas de segurança, tal
+como o 
+blockchain
+;
+V – incentivo a 
+startups 
+e empresas locais de tecnologia; e
+VI – integração com o Programa +4D (mais quatro D), instituído pela Lei Complementar nº 960, de 5 de
+outubro de 2022, e com iniciativas de inovação urbana e de governo digital.
+Art. 4º
+A coordenação e a implementação da Política instituída por esta Lei caberá ao Gabinete da Inovação
+em articulação com a Secretaria Municipal de Administração e Patrimônio (SMAP) e com a Secretaria Municipal de
+Desenvolvimento Econômico, Turismo e Eventos (SMDETE), podendo ser firmados convênios com universidades,
+entidades de pesquisa e empresas de tecnologia.
+Art. 5º
+O Gabinete da Inovação elaborará, no prazo de 180 (cento e oitenta) dias, contados da data de
+publicação desta Lei, o Plano Municipal Porto Alegre Sem Papel, contendo:
+I – diagnóstico da situação atual dos fluxos administrativos e dos documentos físicos;
+II – cronograma de digitalização e de redução progressiva do uso de papel;
+III – definição de padrões técnicos de interoperabilidade, segurança da informação e tecnologias digitais
+aplicáveis;
+IV – parâmetros de segurança, privacidade e auditoria; e
+V – metas e indicadores de economia de recursos e de sustentabilidade ambiental.
+Art. 6º 
+Terão prioridade na implantação da Política instituída por esta Lei:
+I – os processos de licenciamento urbano e ambiental;
+II – a tramitação de contratos e convênios municipais;
+III – os registros de imóveis e de obras no 4º Distrito;
+IV – os processos administrativos internos do Executivo Municipal; e
+V – os sistemas de arrecadação e fiscalização tributária.
+Art. 7º 
+Todos os atos registrados digitalmente com uso de tecnologias distribuídas de segurança
+deverão
+ser disponibilizados em formato aberto, acessível e auditável.
+Art. 8º 
+O Executivo Municipal poderá disponibilizar painel público eletrônico com informações
+consolidadas sobre a tramitação processual e os registros digitais.
+Projeto de Lei 1021024 SEI 420.00012/2025-12 / pg. 3
+Art. 9º 
+O Executivo Municipal poderá criar linhas de incentivo fiscal e edital de inovação para empresas
+que desenvolvam soluções tecnológicas voltadas à eliminação do uso de papel, à interoperabilidade de sistemas e ao
+uso de tecnologias distribuídas de segurança nos serviços públicos.
+Art. 10. 
+Esta Lei entra em vigor na data de sua publicação.
+Referência:
+Processo nº 420.00012/2025-12
+SEI nº 1021024
+Projeto de Lei 1021024 SEI 420.00012/2025-12 / pg. 4

@@ -1,0 +1,124 @@
+Av. Loureiro da Silva, 255 
+- Bairro Centro Histórico, Porto Alegre/RS, CEP 90013-901
+Telefone: 
+- http://www.camarapoa.rs.gov.br/
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+As mudanças climáticas têm se intensificado, resultando em temperaturas mais elevadas e eventos
+climáticos extremos que impactam diretamente a saúde da população.
+O aumento das temperaturas pode levar a condições como desidratação, insolação e agravamento de
+doenças cardiovasculares e respiratórias. Populações vulneráveis, especialmente aquelas em áreas periféricas de baixa
+renda, são mais suscetíveis a esses efeitos. Além disso, eventos climáticos extremos podem sobrecarregar os serviços
+de saúde, tornando a preparação e a resposta adequadas ainda mais cruciais.
+Conforme as diretrizes do Programa Nacional de Vigilância em Saúde dos Riscos Associados aos Desastres
+(Vigidesastres), no âmbito do Sistema Único de Saúde (SUS), no qual um dos objetivos é a redução do risco de
+desastres é uma função essencial da saúde pública, que deve integrar ações de prevenção, mitigação, preparação,
+resposta e reabilitação no planejamento, é crucial estabelecer uma colaboração intersetorial e interinstitucional para
+mitigar os impactos das emergências, sejam elas de origem natural e proteger a saúde em todas as suas dimensões.
+Conforme a Nota Informativa nº 15/2022-DEMSP/SVS/MS, as Emergências em Saúde Pública (ESP) são
+situações que demandem o emprego urgente de medidas de prevenção, controle e contenção de riscos, danos e agravos
+à saúde pública. No Brasil as Emergências em Saúde Pública de Importância Nacional (ESPIN) são os desastres, as
+emergências epidemiológicas e a desassistência à população.
+O Protocolo Municipal de Enfrentamento ao Calor Extremo
+As cidades com alta densidade populacional e atividades econômicas estão especialmente vulneráveis,
+necessitando de sistemas de saúde resilientes e adaptativos. São Paulo e Rio de Janeiro já estabeleceram seus
+protocolos.
+Porto Alegre vive um verão com altas temperaturas e acima da média, já foram três ondas de calor de
+extremo. Em 10 de fevereiro de 2025, 
+foi capital mais quente do País
+, superando cidades como Rio de Janeiro, Cuiabá e
+Campo Grande, que são cidades tradicionalmente mais quentes.
+O Protocolo Municipal de Enfrentamento ao Calor Extremo de Porto Alegre estabelece diretrizes e ações
+para minimizar os impactos do calor intenso na saúde da população e nos serviços públicos. Ele visa reduzir riscos de
+desidratação, insolação, agravamento de doenças cardiovasculares e respiratórias, e garantir assistência adequada
+durante períodos de temperatura extrema.
+Em suma, o Protocolo Municipal de Enfrentamento ao Calor Extremo de Porto Alegre é uma ferramenta
+vital para proteger a saúde pública diante dos desafios impostos pelas mudanças climáticas, assegurando uma resposta
+eficaz e integrada às necessidades da população.
+Sala das Sessões, 25 de fevereiro de 2025.
+PROJETO DE LEI Nº 140/25
+Cria o Protocolo Municipal de Enfrentamento ao Calor Extremo de Porto
+Alegre.
+Art. 1º 
+Fica criado o Protocolo Municipal de Enfrentamento ao Calor Extremo de Porto Alegre, que
+estabelece diretrizes e ações para minimizar os impactos do calor intenso na saúde da população e nos serviços
+públicos do Município.
+Parágrafo único.
+O Protocolo de que trata esta Lei objetiva reduzir riscos de desidratação, insolação,
+agravamento de doenças cardiovasculares e respiratórias, e garantir assistência adequada durante períodos de
+temperatura extrema.
+Projeto de Lei 0887013 SEI 360.00048/2025-77 / pg. 1
+Art. 2º
+Fica estabelecido o Nível de Calor (NC), baseado em temperatura e umidade, com foco no Índice de
+Calor (IC), que representa a sensação térmica percebida.
+Parágrafo único.
+O NC tem por finalidade definir diretrizes de atuação para os diversos órgãos
+governamentais das diferentes esferas de governo, concessionárias de serviços públicos e empresas que prestam
+serviço na Cidade de Porto Alegre, bem como ser referência para a comunicação com os cidadãos, atuando como
+parâmetro de deflagração para o enfrentamento do risco climático de calor extremo.
+Art. 3º 
+Para os fins desta Lei, considera-se:
+I – Índice de Calor (IC) a medida para definir qual a intensidade de calor, variando em função da
+temperatura e da umidade relativa do ar;
+II – cenário de risco relacionado ao calor extremo a circunstância com possibilidade de agravamento, tendo
+em vista um cenário com potencial de provocar lesão, doença ou morte de pessoas, danos ao patrimônio, ao meio
+ambiente e à imagem, ou uma combinação destes fatores, relacionados aos efeitos do risco climático calor extremo;
+III – Previsão de Índice de Calor a adoção de modelos numéricos de previsão de temperatura, umidade e IC
+estimados para 3 (três) dias e atualizados a cada 4 (quatro) horas;
+IV – atividade de risco para calor extremo a atividade laboral realizada em áreas externas sujeitas à
+radiação solar, sem climatização, refrigeração ou sombreamento adequado, ou de concentração de público; e
+V – onda de calor o período de 3 (três) dias consecutivos em que ocorra:
+a) IC entre 32°C e 44°C por pelo menos 4 (quatro) horas por dia; ou
+b) IC maior que 40°C por pelo menos 2 (duas) horas por dia.
+Art. 4º
+Para o estabelecimento do NC, será considerada a relação entre o IC e o tempo de exposição ao
+calor.
+Art. 5º 
+O NC será classificado em 3 (três) níveis de risco:
+I – NC1 – moderado (de 32°C a 34°C, sensação de 35°C a 39°C);
+II – NC2 – elevado (de 35°C a 37°C, sensação de 40°C a 44°C); e
+III – NC3 – perigoso (de 38°C a 40°C, sensação de 45°C a 49°C)
+.
+Art. 6º
+Ficam estabelecidas ações para cada NC, conforme segue:
+I – para o NC1:
+a) divulgação de alertas para população por meio de mensagens via 
+short message service 
+(SMS), redes
+sociais e mídia;
+b) recomendação para consumo de água e uso de protetor solar; e
+c) orientação para evitar atividades físicas intensas nos horários mais quentes;
+II – para o NC2:
+a) monitoramento da demanda das unidades de saúde;
+b) ajustes nos horários de atividades físicas em escolas municipais;
+c) aumento da frota de ônibus com ar-condicionado;
+d) distribuição de água potável para pessoas em situação de vulnerabilidade social, levando em
+consideração bairros, vilas, ocupações, assentamentos e demais territórios; e
+e) redução da jornada de trabalhadores expostos ao sol em atividades tais como a varrição de ruas; e
+III – para o NC3:
+a) suspensão de aulas presenciais em escolas públicas e privadas;
+b) reforço nos serviços de hidratação e alimentação para a população em situação de rua;
+c) atendimento prioritário para idosos, crianças, gestantes e doentes crônicos nas unidades de saúde; e
+d) restrição de eventos ao ar livre no período crítico.
+Projeto de Lei 0887013 SEI 360.00048/2025-77 / pg. 2
+Art. 7º
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Alexandre Bublitz
+, 
+Vereador (a)
+, em 07/05/2025, às 11:21, conforme
+horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções
+de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+0887013
+e o código CRC 
+1D55AC45
+.
+Referência:
+Processo nº 360.00048/2025-77
+SEI nº 0887013
+Projeto de Lei 0887013 SEI 360.00048/2025-77 / pg. 3

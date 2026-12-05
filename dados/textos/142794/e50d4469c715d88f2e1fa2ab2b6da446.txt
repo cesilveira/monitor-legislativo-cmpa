@@ -1,0 +1,477 @@
+SECRETARIA MUNICIPAL GERAL DE GOVERNO
+REDAÇÃO LEGISLATIVA - DAL/SMGG
+Ofício - nº 3913 / 2026 Porto Alegre, 09 de novembro de 2026.
+Senhor Presidente:
+Dirijo-me a Vossa Excelência para encaminhar-lhe, no uso da prerrogativa que me é
+conferida pelo inc. VII do art. 94 da Lei Orgânica do Município de Porto Alegre, o Projeto de Lei que altera o
+caput do art. 2º e o caput e o § 1º do art. 7º; inclui os incs. I a XI no caput, o § 1º, § 2º com os incs. I e II e o
+§ 3º e § 4º no art. 2º, os incs. I e II no caput, os incs. I a VI no § 1º e o § 3º no art. 7º na Lei nº 4.267, de 7 de
+janeiro de 1977, que tratam sobre o objeto social, o relevante interesse coletivo de criação da Estatal, a
+estrutura administrativa da PROCEMPA e adequações do Estatuto à Lei das Estatais e altera o caput dos arts.
+3º e 4º e inclui os §§ 3º, 4º, 5º, 6º e 7º do art. 3º e os §§ 1º, 2º e 3º do art. 4º; revoga os incs. I a V e IX e X do
+art. 3º e o Anexo da Lei nº 11.403, de 27 de dezembro de 2012, que tratam de empregos em comissão ou
+funções em comissão na estrutura organizacional da Companhia de Processamento de Dados do Município
+de Porto Alegre (PROCEMPA), a fim de ser submetido à apreciação dessa Egrégia Câmara Municipal de
+Vereadores, rogando aprovação.
+A justificativa que acompanha o projeto evidencia as razões e a finalidade da presente
+proposta.
+Atenciosamente,
+Sebastião Melo,
+Prefeito de Porto Alegre.
+Excelentíssimo Senhor Vereador Moisés Barboza,
+Presidente da Câmara Municipal de Porto Alegre.
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 1/12
+PROJETO DE LEI Nº 036 /26.
+Altera o caput do art. 2ºe o caput e o § 1ºdo art. 7º; inclui os
+incs. I a XI no caput, o § 1º, § 2º com os incs. I e II e o § 3º e §
+4º no art. 2º, os incs. I e II no caput, os incs. I a VI no § 1º e o
+§ 3º no art. 7º na Lei nº 4.267, de 7 de janeiro de 1977, que
+tratam sobre o objeto social, o relevante interesse coletivo de
+criação da Estatal, a estrutura administrativa da
+PROCEMPA e adequações do Estatuto à Lei das Estatais e
+altera o caput dos arts. 3º e 4º e inclui os §§ 3º, 4º, 5º, 6º e 7º
+do art. 3º e os §§ 1º, 2º e 3º do art. 4º; revoga os incs. I a V e
+IX e X do art. 3º e o Anexo da Lei nº 11.403, de 27 de
+dezembro de 2012, que tratam de empregos em comissão ou
+funções em comissão na estrutura organizacional da
+Companhia de Processamento de Dados do Município de
+Porto Alegre (PROCEMPA).
+Art. 1º Ficam alterados o caput e incluídos os incs. I a XI no caput, o § 1º, § 2º com os incs. I
+e II e o § 3º e § 4º, todos no art. 2º da Lei nº 4.267, de 7 de janeiro de 1977, conforme segue:
+“Art. 2º. O objeto social da Companhia compreende todos os serviços englobados no conceito
+de Tecnologia da Informação e Comunicação, Inovação Tecnológica e Infraestrutura para Cidades
+Inteligentes, incluindo-se, entre outros, os seguintes objetivos societários, desde que voltados ao
+aprimoramento da gestão pública municipal, à prestação de serviços para outros entes federativos ou à
+comercialização no mercado, observados os limites da autonomia administrativa e financeira da empresa:
+I – pesquisar, desenvolver, manter, comercializar e licenciar soluções e serviços de Tecnologia
+da Informação e Comunicação, informática, telemática e inovação tecnológica e demais serviços englobados
+no conceito de Tecnologia de Informação e Comunicação (TIC);
+II – prestar assessoramento técnico, consultoria especializada e assistência técnica atuando
+como braço executor da Política de Governo Digital, interoperabilidade, da integração de processos públicos
+e da gestão de projetos complexos;
+III – realizar o tratamento, gestão, custódia e inteligência de dados, garantindo a segurança da
+informação, a privacidade e o provimento de infraestrutura de nuvem segura;
+IV – prover e administrar infraestrutura de conectividade, redes de telecomunicações e
+plataformas de gestão urbana inteligente, visando à inclusão digital e a eficiência dos serviços públicos;
+V – promover o desenvolvimento sustentável e a inovação tecnológica, fomentando a pesquisa
+e o desenvolvimento de soluções tecnológicas emergentes voltadas ao setor público;
+VII – desenvolver e operar plataformas de Gestão Urbana Inteligente em centros de operações
+integrados;
+VIII – executar pesquisa básica ou aplicada de caráter científico ou tecnológico, desenvolver
+tecnologicamente novos produtos, processos e serviços, e a promover a inovação no setor público.
+§ 1º Os serviços prestados pelo PROCEMPA envolvem matérias afetas a imperativos de
+segurança da informação, essenciais quanto à garantia da privacidade e inviolabilidade dos dados custodiados
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 2/12
+pela administração pública municipal direta e indireta, bem como aquelas relacionadas a relevante interesse
+coletivo, orientadas a inclusão e evolução digital e tecnológica da cidade, a promoção de soluções
+tecnológicas especializadas e inovadoras para a gestão pública e ao desenvolvimento e ao emprego de
+tecnologia para produção e oferta de produtos e serviços de maneira economicamente justificável, em
+benefício da sociedade.
+§ 2º A realização do interesse coletivo de que trata este artigo deverá ser orientada para o
+alcance do bem-estar econômico e para a alocação socialmente eficiente dos recursos geridos pela
+PROCEMPA, bem como para:
+I – ampliação economicamente sustentada do acesso de consumidores e usuários aos produtos
+e serviços da PROCEMPA;
+II – desenvolvimento ou emprego de tecnologia brasileira para produção e oferta de produtos e
+serviços de Tecnologia da Informação e Comunicação, sempre de maneira economicamente justificada.
+§ 3º A PROCEMPA atenderá prioritariamente aos órgãos da Administração Direta e Indireta do
+Município de Porto Alegre, podendo prestar serviços, de maneira suplementar, a outros órgãos públicos e
+privados e à população em geral.
+§ 4º Fica a PROCEMPA autorizada a criar, alterar e extinguir subsidiárias, bem como a
+participar do capital de outras empresas, públicas ou privadas, para o estrito cumprimento de seu objeto
+social e em observância ao relevante interesse coletivo que justificou a sua criação.” (NR)
+Art. 2º Ficam alterados o caput e o § 1º e incluídos os incs. I e II no caput, os incs. I a VI no §
+1º e o § 3º, todos no art. 7º da Lei nº 4.267, de 1977, conforme segue:
+“Art. 7º A administração da PROCEMPA será exercida pelo(a):
+I – Diretoria Executiva: Órgão colegiado de gestão tática e operacional, composto, no mínimo,
+por 3 (três) Diretores, sendo um Diretor-Presidente e os demais Diretores com atribuições especializadas;
+II – Conselho de Administração: Órgão de Direção Estratégica e Fiscalização, composto por
+no mínimo 7 (sete) e no máximo 9 (nove) membros, eleitos nos termos da legislação vigente, cujas
+competências, composição e funcionamento serão definidos no Estatuto Social e regulamentados pelo
+Regimento do Conselho de Administração.
+§ 1º O Estatuto da Companhia disporá sobre:
+I – requisitos e vedações para o exercício de cargos administrativos, estabelecendo requisito
+adicional, além dos previstos na legislação, para o exercício do cargo de diretor;
+II – avaliação de desempenho, individual e coletiva, de periodicidade anual, dos
+administradores e dos membros de comitês estatutários, observados os seguintes quesitos mínimos:
+a) exposição dos atos de gestão praticados, quanto à licitude e à eficácia da ação
+administrativa;
+b) contribuição para o resultado do exercício;
+c) consecução dos objetivos estabelecidos no plano de negócios e atendimento à estratégia de
+longo prazo;
+III – constituição e funcionamento do Conselho Fiscal, que exercerá suas atribuições de modo
+permanente;
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 3/12
+IV – constituição e funcionamento do Comitê de Auditoria Estatutário, que exercerá suas
+atribuições de modo permanente;
+V – prazo de gestão dos membros do Conselho de Administração e dos indicados para o cargo
+de diretor, que será unificado e não superior a 2 (dois) anos, sendo permitidas, no máximo, 3 (três)
+reconduções consecutivas;
+VI – prazo de gestão dos membros do Conselho Fiscal não superior a 2 (dois) anos, permitidas
+2 (duas) reconduções consecutivas.
+...............................................................................................................................
+§ 3º A definição do número de Diretorias e sua estruturação será estabelecida no Estatuto
+Social da Companhia e as regras de funcionamento, atribuições e requisitos específicos para o exercício do
+cargo de Diretor serão definidos pelo Regimento Interno da Companhia.” (NR)
+Art. 3º Ficam alterados o caput e incluídos os §§ 3º, 4º, 5º, 6º e 7º, todos no art. 3º da Lei nº
+11.403, de 27 de dezembro de 2012, conforme segue:
+“Art. 3º A estrutura organizacional da Companhia, bem como a definição dos empregos em
+comissão e das funções de confiança, será de competência exclusiva do Conselho de Administração, devendo
+tais definições serem submetidas à aprovação da Assembleia Geral e detalhadas no Regimento Interno da
+Companhia, onde constarão as atribuições, descrição de funções, requisitos para exercício e remuneração.
+....................................................................................................................................
+§ 3º O Regimento Interno, ao regular a estrutura e os cargos, deverá detalhar, de forma clara e
+objetiva:
+I – as atribuições e competências de cada unidade organizacional e dos empregos/função em
+comissão vinculados a cada unidade;
+II – os requisitos de formação, experiência e qualificação para o exercício das funções;
+III – a política de remuneração, adicionais e gratificações, observados os limites legais.
+§ 4º A definição da estrutura organizacional e dos cargos em comissão deverá observar os
+princípios da eficiência, da economicidade e da necessidade de adaptação às demandas tecnológicas e de
+inovação, garantindo a autonomia administrativa da Companhia, nos termos da Lei nº 13.303, de 30 de junho
+de 2016.
+§ 5º A remuneração, incluídas as vantagens pessoais ou de qualquer outra natureza
+remuneratória, permanente, eventual ou temporária, percebidos cumulativamente ou não, dos ocupantes de
+cargos, empregos públicos e funções públicas na Procempa, independentemente da denominação adotada,
+bem como os proventos e as pensões, não poderá exceder o subsídio mensal bruto do Prefeito de Porto
+Alegre.
+§ 6º Os atos de criação, alteração e extinção de cargos e funções deverão ser amplamente
+divulgados, inclusive em portal de transparência.
+§ 7º As decisões relativas à estrutura de pessoal estarão sujeitas à fiscalização dos órgãos de
+controle interno e externo.”(NR)
+Art. 4º Ficam alterados o caput e incluídos os §§ 1º, 2º e 3º todos do art. 4º da Lei nº 11.403,
+de 2012, conforme segue:
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 4/12
+“Art. 4º Fica estabelecido que a reserva de vagas para o preenchimento preferencial por
+integrantes do quadro de empregados efetivos da Companhia, nas funções de emprego em comissão e em
+função de confiança, será disciplinada nos termos do Estatuto Social e do Regimento Interno, observados os
+princípios da eficiência, da meritocracia e da adequação às necessidades de gestão previstos na Lei Federal nº
+13.303/2016.
+§ 1º O Estatuto Social definirá as diretrizes gerais e os percentuais máximos de reserva,
+considerando o total de vagas.
+§ 2º O Regimento Interno detalhará a distribuição dessas vagas por cargo, os requisitos de
+qualificação e os critérios de elegibilidade para o acesso aos cargos de direção, chefia e assessoramento.
+§ 3º A definição dos percentuais e critérios de reserva não poderá comprometer a capacidade
+da Companhia de contratar profissionais com especialização técnica indispensável para o cumprimento de
+seu objeto social, devendo prevalecer o interesse público e a eficiência na gestão de tecnologia da
+informação.” (NR)
+Art. 5º Esta Lei entra em vigor na data de sua publicação.
+Parágrafo único. A Companhia terá o prazo de até 3 (três) meses, a contar da publicação
+desta Lei, para providenciar a extinção formal dos atuais cargos e a criação das novas funções e estruturas
+administrativas através de ato do Conselho de Administração e subsequente homologação ou aprovação da
+Assembleia Geral, mantendo-se os cargos existentes vigentes e plenamente válidos até a publicação das
+novas normas.
+Art. 6º Ficam revogados os incs. I a V e IX e X do art. 3º e o Anexo da Lei nº 11.403, de 27 de
+dezembro de 2012.
+J U S T I F I C A T I V A
+O presente projeto de iniciativa privativa do Chefe do Poder Executivo trata de alterar
+a Lei nº 4.267, de 7 de janeiro de 1977, que autoriza o executivo a constituir a Companhia de Processamento
+de Dados do Município de Porto Alegre (PROCEMPA) e a Lei nº 11.403, de 27 de dezembro de 2012, que
+Q E C F Comissão da Companhia de Processamento
+de Dados do Município de Porto Alegre (PROCEMPA).
+1. Do contexto, reposicionamento e mercado de atuação da Procempa
+A PROCEMPA, como uma Estatal Municipal de Tecnologia da Informação e
+Comunicação, está diante de um desafio significativo em um mercado em constante mudança.
+A dinâmica do mercado de Tecnologia da Informação, caracterizada pela intensa
+concorrência e pela constante evolução, torna a inovação um imperativo para as organizações que buscam
+manter-se relevantes e competitivas. Para as organizações públicas, como a Procempa, é fundamental
+desenvolver uma cultura de inovação e criar estruturas organizacionais que permitam a captura de
+oportunidades e o desenvolvimento das competências críticas para as atividades voltadas à inovação. Isso
+inclui a capacidade de desenvolver soluções inovadoras e de se adaptar às necessidades dos clientes e ao um
+mercado em constante mudança.
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 5/12
+Outro fator relevante, que modificou substancialmente a atuação da PROCEMPA, com
+consequências sobre sua estrutura e funcionamento, é a chamada Lei da Liberdade Tecnológica - Lei nº
+12.828, de 21 de maio de 2021. A referida norma, em seu art. 2º, autorizou que os órgãos da administração
+direta e indireta do Poder Executivo Municipal contratem equipamentos e/ou serviços de informática de
+empresas privadas, retirando a obrigatoriedade de contratação com a PROCEMPA (texto vigente até 1998) e
+a "vedação de contratação sem a supervisão técnica da Procempa" (texto em vigor de 1998 até 2021).
+Diante desta nova realidade, a Procempa necessita, para sua viabilização, de áreas
+estratégicas de prospecção de novos clientes, gestão de negócios, relacionamento com startups e o
+ecossistema de inovação. Atualmente, a área de Gestão de Clientes atua exclusivamente com “clientes” da
+Administração Pública do munícipio de Porto Alegre, dentro de um olhar mais formal e focado no catálogo
+de serviços prestados. A estrutura atual da Companhia atua de forma responsiva, com dinâmica operacional
+de recepção das demandas de TIC do cliente PMPA, retroalimentando-se, sem considerar outros players,
+mercado e soluções. Atualmente a atuação tem um foco interno muito forte, sendo apenas reativo às
+demandas recebidas do principal cliente.
+O cenário, entretanto, exige melhoria contínua e rapidez na criação e disponibilização
+de novas soluções para a gestão pública municipal de Porto Alegre (cuja prioridade de atuação pela
+PROCEMPA é inalterável), mas também para viabilizar a ampliação da receita através da oferta de serviços e
+produtos para outros clientes, públicos ou privados. É preciso gerar maior agilidade e liberdade para
+identificação de oportunidade de inovação ancorada em modelos de desenvolvimento de ecossistemas de
+inovação aberta, procurando ser um elo tecnológico importante em transformação social e inclusão digital. É
+necessário preparar, suprir e gerenciar novas áreas para a viabilização do futuro da Procempa, como
+Inteligência Artificial, Realidade Aumentada e Realidade Virtual, Internet das Coisas (IoT), Cibersegurança,
+Blockchain, Computação Quântica, Redes Neurais Artificiais, Cognição Computacional, entre tantos outros
+temas que fazem o presente ou o futuro muito próximo do segmento da Tecnologia da Informação e
+Comunicação:
+Nesse sentido, a flexibilidade administrativa para reorganizar o organograma, definir
+sua estrutura interna, criar cargos e gratificações tem como objetivo fundamental a adequação a este novo
+contexto regulatório e tecnológico, onde a PROCEMPA, sem deixar de direcionar seus principais esforços,
+estruturas e parque tecnológico para os órgãos da administração direta e indireta do Poder Executivo
+Municipal, também se viabiliza através de uma estrutura de novos negócios. Desta forma, fortalece a
+realização do INTERESSE PÚBLICO legitimador de sua existência como Estatal na medida em que:
+I – possibilita o desenvolvimento de novas tecnologias nos seus produtos, processos e
+serviços, gerando inovação e promovendo a melhoria contínua de processos internos;
+II – possibilita identificar de forma ágil as necessidades dos clientes públicos e
+privados, prospectando inovação e direcionando suas ações para fortalecer as características de uma
+organização inovadora;
+III – constrói relacionamento claro com o ecossistema de inovação, contribuindo para o
+posicionamento da Procempa como uma empresa inovadora e conectada;
+IV – alinha-se com a estratégia da empresa visando responder aos desafios e objetivos
+do mercado de TIC, principalmente no que tange a experiência e usabilidade do cidadão aos serviços
+públicos.
+As despesas decorrentes destas alterações sempre deverão estar adequadas com o
+orçamento anual e Planejamento Estratégico da Companhia, e eventual acréscimo identificado no custeio de
+pessoal é amplamente suplantando pelas receitas extras advindas do reposicionamento da Companhia, ao
+oferecer serviços a outras entidades públicas e privadas. Ou seja, este projeto apresenta uma base financeira
+autossustentável,
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 6/12
+Cabe salientar que a Procempa possui uma dinâmica econômico-financeira equilibrada,
+permitindo a retomada de investimentos e atualização do seu parque tecnológico. Além disso, vem renovando
+seu quadro funcional com a promoção de programas de incentivos à aposentadoria, combinado com a
+contratação de novos concursados, principalmente na área de desenvolvimento de sistemas e aplicativos.
+Outrossim, tem seus cases de sucessos sendo requisitados por outros entes públicos, em destaque o
+Complexo Regulador da Saúde e o Cercamento Eletrônico.
+O case de sucesso da integração dos Sistemas do Complexo Regulador da Saúde
+exemplifica o potencial desta ampliação de mercado da PROCEMPA. Desde 2016 a PROCEMPA desenvolve
+o “Complexo Regulador”, sistema composto pelas “Centrais de Regulação”, que regulam o acesso à
+assistência aos serviços da rede de atenção à saúde sob a gestão do Município ou Estado, denominados
+Sistemas GERCON, GERINT e GERPAC. O “Complexo Regulador” foi implantado em 2018 no Município
+de Porto Alegre e hoje é utilizado em todo o Estado do Rio Grande do Sul. O sucesso de sua implementação e
+ampliação para todo Estado do Rio Grande do Sul evidencia o potencial de fornecimento/licenciamento dos
+produtos de software produzidos pela PROCEMPA para outros entes públicos. Importante referir que a
+ampliação do mercado de atuação da PROCEMPA, com venda de serviços para outros órgãos públicos
+poderá gerar também recursos para a Prefeitura de Porto Alegre, pois quando se tratar de sistemas
+desenvolvidos para a Prefeitura, esta participa da receita advinda de sua comercialização com terceiros.
+Como exemplo, já estão ativos os contratos de licenciamento de software firmados com
+os Estados de Goiás e Rio Grande do Sul, com montante de captação de R$ 16,25 milhões de reais anuais,
+cujos valores serão compartilhados entre a Prefeitura e a PROCEMPA. O potencial de receita somente com
+contratações do Complexo Regulador da Saúde em âmbito nacional ultrapassa os R$ 200 milhões de reais, a
+serem divididos entre a PROCEMPA e a Prefeitura Municipal de Porto Alegre.
+Também resultado deste reposicionamento, o lucro anual auferido pela Companhia
+poderá ser distribuído entre seus acionistas, considerando sua política de dividendos e decisão da Assembleia
+Geral, gerando um potencial ainda maior de agregação de receitas pelo Munícipio.
+Em maio de 2024, em função do evento adverso Chuvas Intensas, foi Decretado Estado
+de Calamidade Pública no município de Porto Alegre - Decreto nº 22.647, de 2 de maio de 2024. Como
+consequência deste fato, todos os órgãos municipais da administração direta e indireta tiveram que avaliar
+investimentos, despesas e contratos, direcionando-os exclusivamente para o atendimento da calamidade, o
+que impactou de maneira direta ou indireta os recursos previstos no planejamento da Companhia. Trata-se de
+mais uma evidência de que o fortalecimento da autonomia administrativa da Companhia, com a expansão dos
+serviços prestados a outros entes públicos, poderia contribuir para a própria manutenção da Procempa. Além
+disso, como já referido, poderia auxiliar no redimensionamento de despesas da administração pública
+municipal, pois os resultados financeiros positivos da Companhia poderão ser distribuídos aos seus
+acionistas, dentre os quais o município de Porto Alegre, que detêm mais de 95% (noventa e cinco por cento)
+das ações da Procempa.
+Com essa distribuição de lucros, os investimentos realizados pela Administração
+Pública nos serviços adquiridos da Procempa poderiam ser mitigados e revertidos em ações importantes em
+prol da população de Porto Alegre.
+Sobre a Discricionariedade Administrativa das Empresas Estatais
+Diante de todo exposto, considerando a própria natureza jurídica das Estatais
+(entidades administrativas de direito privado) é preciso assegurar aos administradores das Companhias
+Estatais o poder de definir sua organização interna, garantido o balizamento legal. De fato, enquanto para a
+Administração Direta e entidades de Direito Público há exigências e requisitos constitucionais específicos,
+para as Estatais essas regras são instituídas por atos infra legais.
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 7/12
+Nesse sentido, a criação de cargos da Estatal através de Lei é prática que não condiz
+com a própria finalidade da organização empresarial, neste caso, uma Sociedade de Economia Mista. As
+razões para criação de Estatais por parte da Administração Pública e não usar a Administração Direta são a
+agilidade administrativa, a autonomia financeira e a flexibilidade na administração de pessoal. Fosse
+necessária Lei para criação de postos de trabalho e - mais grave - com a descrição de funções e atribuições
+específicas de níveis médios como uma supervisão, a flexibilidade almejada ficaria comprometida.
+Especialmente em áreas de intensa modificação e inovação, por vezes disruptiva, como a Tecnologia da
+Informação e Comunicação.
+A doutrina já vem tratando dessas hipóteses, como reproduzimos a seguir:
+"Ocorre que nem todos os empregos públicos são criados pela via legislativa. Os da
+Administração direta e das entidades de direito público (...) certamente o são, em
+virtude de expressa exigência do art. 61, § 1º, II, a, da Constituição Federal, contudo, os
+postos das empresas estatais não o são. Estes, observadas as balizas da lei que autoriza
+a criação da empresa, podem ser criados por disposição dela própria, nos termos do seu
+Estatuto Social. Daí não fazer sentido supor que para estes postos das empresas
+estatais, que sequer são criados por lei, deva existir uma lei que discrimine quais serão
+de livre provimento e quais serão providos mediante concurso. (...)
+Para os postos nas empresas estatais, entretanto, não há exigência do gênero. Inexiste
+norma constitucional que imponha esta instituição de postos pela via legislativa nas
+empresas públicas, sociedades de economia mista; tampouco norma infraconstitucional.
+Alíás, há justamente o contrário: A Constituição da República, bem se vê, exige lei
+apenas para os postos da administração direta e das entidades de direito público, de tal
+sorte que o seu silêncio, quanto às demais situações, é eloquente, isto é, tem o propósito
+deliberado de exclui-las da exigência ali consubstanciada. (...)
+Em âmbito infraconstitucional também se nota a ausência de suporte para a afirmação
+de que o pessoal das empresas estatais deveria ter seus postos fixados em lei. A lei das
+Sociedades Anônimas (Lei 6.404/1976) assegura aos administradores destas
+companhias o poder de, observadas as balizas legais, definir a sua organização interna,
+inclusive o seu quadro de pessoal."
+O próprio Tribunal de Contas do Rio Grande do Sul, em Auditoria para verificar o
+cumprimento de Decisão (Decisão nº TP- 0410/2017), que versava sobre necessidade de norma para
+especificar as áreas de atuação de cada supervisão, definir as atribuições específicas de cada supervisor e
+regulamentar os casos, condições e percentuais mínimos para o preenchimento das funções de confiança e
+cargos em comissão, afirma que:
+“está adequado o posicionamento dos auditores contido no nas Folhas de Instrução do
+Expediente de Auditoria de 2022. Naquela ocasião, defenderam que o apontamento
+constante no relatório de auditoria não sustenta que a regulamentação deve ser
+realizada exclusivamente por lei, mas sim por norma em sentido amplo (lei, Resolução
+de Diretoria, etc)”
+No sentido acima referido, o Estatuto da PROCEMPA, em seu art. 24, inc. VII atribui
+ao Conselho de Administração a competência para "aprovar a política de pessoal e salarial da Companhia" e
+no inc. XXII "aprovar o Regulamento de Pessoal, bem como quantitativo de pessoal próprio e de cargos em
+comissão, acordos coletivos de trabalho, plano de cargos e salários, plano de funções, benefícios de
+empregados e programa de desligamento de empregados". E à Diretoria, conforme art. 32, inc. VI, compete
+"Elaborar o Regimento Interno e quadro de Pessoal, fixando a remuneração, a serem aprovados pelo
+Conselho de Administração".
+O art. 62 do Estatuto reproduz o texto da Lei das Estatais, ao referir que "Aplica-se ao
+pessoal da Companhia o regime jurídico estabelecido pela legislação trabalhista" e estabelecendo que "os
+requisitos para o provimento de cargos, exercício de funções e respectivos salários, serão fixados em Plano
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 8/12
+de Cargos e Salários e Plano de Funções" e em seu parágrafo único que "A Diretoria disporá sobre a
+organização e pessoal da Companhia através de resoluções até a aprovação do Regimento Interno".
+Da Adequação à Lei das Estatais
+Em complemento ao acima descrito, diante das alterações propostas no Estatuto Social
+da Procempa e da criação do Regulamento Interno, é essencial alinhar a Lei autorizativa da criação da
+Procempa aos termos da Lei das Estatais, Lei nº 13.303, de 2016, que traz comandos específicos a serem
+inseridos nas Leis que autorizam a criação de Estatais, em especial o previsto no §1º do art. 2º e no art. 13:
+Art. 2º A exploração de atividade econômica pelo Estado será exercida por meio de
+empresa pública, de sociedade de economia mista e de suas subsidiárias.
+§ 1º A constituição de empresa pública ou de sociedade de economia mista dependerá
+de prévia autorização legal que indique, de forma clara, relevante interesse coletivo ou
+imperativo de segurança nacional, nos termos do caput do art. 173 da Constituição
+Federal. (...)
+Art. 13. A lei que autorizar a criação da empresa pública e da sociedade de economia
+mista deverá dispor sobre as diretrizes e restrições a serem consideradas na elaboração
+do estatuto da companhia, em especial sobre:
+I - constituição e funcionamento do Conselho de Administração, observados o número
+mínimo de 7 (sete) e o número máximo de 11 (onze) membros;
+II - requisitos específicos para o exercício do cargo de diretor, observado o número
+mínimo de 3 (três) diretores;
+III - avaliação de desempenho, individual e coletiva, de periodicidade anual, dos
+administradores e dos membros de comitês, observados os seguintes quesitos mínimos:
+a) exposição dos atos de gestão praticados, quanto à licitude e à eficácia da ação
+administrativa;
+b) contribuição para o resultado do exercício;
+c) consecução dos objetivos estabelecidos no plano de negócios e atendimento à
+estratégia de longo prazo;
+IV - constituição e funcionamento do Conselho Fiscal, que exercerá suas atribuições de
+modo permanente;
+V - constituição e funcionamento do Comitê de Auditoria Estatutário;
+VI - prazo de gestão dos membros do Conselho de Administração e dos indicados para o
+cargo de diretor, que será unificado e não superior a 2 (dois) anos, sendo permitidas, no
+máximo, 3 (três) reconduções consecutivas;
+VIII - prazo de gestão dos membros do Conselho Fiscal não superior a 2 (dois) anos,
+permitidas 2 (duas) reconduções consecutivas.
+Neste sentido, a redação proposta ao parágrafo primeiro do art. 7º da Lei nº 4.267, de 7
+de janeiro de 1977 reproduz o requerido pela Lei das Estatais, indicando sua disposição através do Estatuto
+da Companhia. Em tempo, é importante referir que o comando da Lei das Estatais já está contemplado pela
+redação atual do Estatuto Social da Procempa, e nesse sentido a previsão legal agiria para sua validação.
+Da mesma maneira, o art. 2º da Lei das Estatais refere a necessidade de a lei
+autorizadora da Estatal definir “de forma clara, o relevante interesse coletivo ou imperativo de segurança
+nacional” que justifica sua criação.
+Para cumprir com as exigências da Lei das Estatais, este projeto revisa os objetivos
+societários da PROCEMPA, atualizando-os para refletir a nova realidade e sua função estratégica. Além
+disso, define os imperativos de segurança e interesse coletivo que justificam a criação e manutenção da
+PROCEMPA como uma Estatal. Para isso, propomos a inclusão e a revisão dos §§ 1º e 2º do art. 2º da Lei nº
+4.267, de 1977, conforme apresentado no Projeto de Lei.
+Outras Alterações:
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=403… 9/12
+Em complemento às alterações estruturais e às adequações à Lei das Estatais acima
+referidas, o projeto também estabelece algumas correções fundamentais, como justificamos a seguir:
+I – autorização para Criação de Subsidiárias e Participação Societária: a inclusão de
+dispositivo autorizando a criação de subsidiárias e a participação da PROCEMPA no capital de outras
+empresas atende ao requisito estabelecido pelo inc. XX do art. 37 da Constituição Federal. Diante do cenário
+de intensa evolução tecnológica e da necessidade de reposicionamento estratégico da Companhia no
+ecossistema de inovação, tal prerrogativa é fundamental.
+A autorização legislativa genérica permitirá que a Estatal atue com a agilidade
+necessária para o mercado de Tecnologia da Informação e Comunicação (TIC), possibilitando a formação de
+parcerias estratégicas ou a segregação de atividades específicas em estruturas societárias vocacionadas. Essa
+medida visa ampliar a eficiência operacional e a sustentabilidade econômica da empresa, garantindo que a
+PROCEMPA possa acompanhar as transformações digitais e continuar prestando serviços de excelência ao
+Município de Porto Alegre e à sociedade.
+Essa questão está prevista com a inclusão do § 4º do art. 2º da Lei nº 4.267, de 1977.
+II – O projeto mantém expressamente a limitação de remuneração de quaisquer
+empregados da PROCEMPA ao subsídio mensal bruto do Prefeito de Poro Alegre, em conformidade ao
+previsto no Decreto Municipal nº 21.095, de 29 de junho de 2021. É importante que essa limitação conste em
+Lei, de maneira a garantir o teto constitucional, diante da condição de "estatal não dependente", concretizada
+nos últimos anos.
+Essa questão está prevista na nova redação do §5º do art. 3º da Lei nº 11.403, de 27 de
+dezembro de 2012.
+III – O Tribunal de Contas do RS, em diversas oportunidades, requereu à Procempa a
+regularização de apontamentos nos quais identifica: “omissão na legislação local quanto à especificação das
+áreas de atuação de cada Supervisão e não definição das atribuições especificas de cada Supervisor” e
+“Ausência de norma que regulamente na plenitude os casos, condições e percentuais mínimos para
+preenchimento das funções de confiança e cargos em comissão” (Processo de Contas de Gestão 2632-
+0200/14-4 e Requisição de documentos e Informações – RDI n. 544375 e 611092).
+Quanto aos requisitos de cada função e atribuições especificas de cada cargo, o Projeto
+de Lei ora encaminhado prevê, na nova redação do §3º do art. 3º da Lei 11.403, de 2012, que o Regimento
+Interno da Companhia estabelecerá os requisitos específicos e as qualificações necessárias para cada
+emprego/função em comissão. Esta adequação interna já ocorreu, conforme pode se verificar especialmente
+no art. 35 do Regimento Interno da Procempa.
+No que se refere aos percentuais mínimos para preenchimento das funções de
+confiança, a Lei nº 11.403, de 2012 estabelece atualmente, em seu art. 4º: “o equivalente a 80% (oitenta por
+cento) das vagas destinadas ao emprego em comissão ou à função em comissão de Supervisor fica reservado
+para preenchimento preferencial por integrantes do quadro de empregados efetivos da Procempa”. Essa
+redação, por estabelecer a reserva de vagas exclusivamente para os cargos de Supervisores, não foi
+considerada suficiente pelo TCE.
+Considerando que a Procempa é uma empresa que precisa ser ágil e adaptável às
+mudanças, propomos uma nova redação ao art. 4º da Lei 11.403, de 2012, incluindo parágrafos de
+detalhamento, submetendo ao Estatuto Social da Companhia (cuja alteração requer Assembleia Geral) as
+diretrizes gerais e ao Regimento Interno da Procempa (cuja alteração requer decisão do Conselho de
+Administração) os percentuais específicos de cada cargo. Isso porque alguns cargos já têm regras específicas
+para serem preenchidos exclusivamente por empregados efetivos, enquanto outros são mais flexíveis e
+podem ser preenchidos por cargos comissionados. Essa regulamentação já existe no art. 34 do Regimento
+Interno da Companhia.
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=40… 10/12
+Esta proposta está alinhada com o entendimento do próprio TCE/RS, que assevera no
+processo acima referido: “está adequado o posicionamento dos auditores contido nas Folhas de Instrução do
+Expediente de Auditoria de 2022. Naquela ocasião, defenderam que o apontamento constante no relatório de
+auditoria não sustenta que a regulamentação deve ser realizada exclusivamente por lei, mas sim por norma
+em sentido amplo (Lei, Resolução de Diretoria etc.)”.
+Conclusão:
+Encaminho, para apreciação desta Casa Legislativa, o Projeto de Lei que propõe
+alterações na Lei nº 4.267, de 7 de janeiro de 1977, que trata sobre a estrutura e governança da Procempa e na
+Lei nº 11.403, de 27 de dezembro de 2012 e seu anexo, que trata de empregos em comissão ou funções em
+comissão na estrutura organizacional da Companhia de Processamento de Dados do Município de Porto
+Alegre – PROCEMPA.
+As modificações propostas foram minuciosamente analisadas quanto à sua viabilidade
+técnica e interesse público, contando com a aprovação do Conselho de Administração e dos controladores da
+Companhia.
+Embora a missão primordial de uma estatal permaneça a implementação de políticas
+públicas em consonância com o interesse coletivo e a segurança nacional, o cenário atual exige da
+PROCEMPA um novo posicionamento estratégico. O avanço tecnológico e as mudanças legislativas,
+notadamente a Lei da Liberdade Tecnológica (Lei nº 12.828, de 2021), demandam uma estrutura
+organizacional flexível e ágil, capaz de potencializar os objetivos societários e garantir a competitividade da
+Companhia no mercado de Tecnologia da Informação e Comunicação (TIC).
+A redação atual, que exige a definição detalhada de atribuições de cargos e a fixação de
+percentuais mínimos de preenchimento de funções de confiança em Lei, revela-se inadequada para uma
+empresa de tecnologia. Tal rigidez tende a gerar o engessamento institucional, dificultando a adaptação a
+demandas de mercado que evoluem rapidamente.
+Para mitigar esse risco e assegurar a eficiência na gestão, o Projeto de Lei transfere a
+regulamentação específica das atribuições, condições e percentuais de preenchimento das funções de direção,
+chefia e assessoramento para o Estatuto Social e Regimento Interno da Companhia.
+Esta mudança é fundamental, pois proporciona: a) agilidade: permite atualizações ágeis
+e ágeis, sem a necessidade de tramitação legislativa para cada ajuste operacional; b) especialização: garante
+que a estrutura de cargos possa ser desenhada conforme a necessidade técnica de cada unidade, sem as
+restrições de uma lei estática; c) governança: alinha a PROCEMPA às melhores práticas de governança
+corporativa para estatais, conferindo autonomia administrativa sem prejuízo ao controle e à transparência.
+São estas, Senhor Presidente, as considerações que faço, ao mesmo tempo em que
+submeto o Projeto de Lei à apreciação desta Casa, aguardando breve tramitação legislativa e a necessária
+aprovação da matéria.
+Documento assinado eletronicamente por Sebastião Melo, Prefeito do Município de Porto Alegre,
+em 09/11/2026, às 18:05, conforme o art. 1º, III, "b", da Lei 11.419/2006, e o Decreto Municipal
+18.916/2015.
+A autenticidade do documento pode ser conferida no site
+http://sei.procempa.com.br/autenticidade/seipmpa informando o código verificador 42319471 e o
+código CRC F189684A.
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=40… 11/12
+23.12.000001448-2 42319471v2
+10/11/2026, 09:05 SEI/PMPA - 42319471 - Ofício
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_download_anexo&acao_origem=procedimento_visualizar&id_anexo=40… 12/12

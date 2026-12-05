@@ -1,0 +1,174 @@
+39,34%
+Número processo Histórico Impacto mês 2026 Impacto restante 2026 % no ano
+26.0.000070768-5 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para PGM 19.969,93 119.819,58 0,001%
+26.0.000089708-5 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para SMF 19.694,25 118.165,47 0,001%
+24.0.000114796-6 Impacto Financeiro Nomeação de 03 Técnicos em Nutrição para SMED 23.048,29 138.289,73 0,001%
+26.13.000001645-4 Impacto Financeiro Nomeação de 01 Administrador para PREVIMPA 16.883,41 101.300,43 0,001%
+26.0.000077401-3 Impacto Financeiro Nomeação de 02 Economistas para SMAMUS 24.966,77 124.833,85 0,001%
+26.0.000042750-0 Impacto Financeiro Nomeação de 01 Economista para SMF 18.739,98 149.919,87 0,001%
+26.0.000103432-3 Impacto Financeiro Nomeação de 01 Administrador para SMF 18.892,38 94.461,89 0,001%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMS 6.934,09 41.604,53 0,000%
+26.0.000034222-9 Impacto Financeiro Nomeação de 122 Cargos Diversos para SMS 1.320.454,90 6.602.274,50 0,066%
+26.0.000073224-8 Impacto Financeiro Nomeação de 01 Economista para SMPG 19.603,18 98.015,92 0,001%
+26.0.000073586-7 Impacto Financeiro Nomeação de 01 Técnico em Agropecuária para SMGOV 5.107,75 22.984,88 0,000%
+26.0.000019089-5 Impacto Financeiro Nomeação de 01 Engenheiro Eletricista para SMSEG 16.279,54 73.257,95 0,001%
+26.17.000002266-6 Impacto Financeiro Nomeação de 01 Assistente Administrativo para DMLU 6.034,68 30.173,39 0,000%
+25.0.000099615-0 Impacto Financeiro Nomeação de 14 Assistentes Administrativos para SMSEG 63.584,99 254.339,96 0,003%
+26.14.000003530-8 Impacto Financeiro Nomeação de 01 Assistente Social para DEMHAB 15.367,05 76.835,24 0,001%
+26.0.000105253-4 Impacto Financeiro Nomeação de 01 Administrador para SMSURB 19.163,22 86.234,49 0,001%
+25.0.000027575-4 Impacto Financeiro Nomeação de 01 Assistente Social para SMIDH 12.520,90 50.083,60 0,000%
+26.0.000053593-0 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMGG 8.964,98 53.789,88 0,001%
+25.0.000132860-6 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMF 7.690,07 38.450,37 0,000%
+26.0.000088005-0 Impacto Financeiro Nomeação de 01 Eletrotécnico para SMOI 5.910,15 23.640,58 0,000%
+26.0.000122337-1 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMAP 14.527,86 58.111,42 0,001%
+26.0.000122444-0 Impacto Financeiro Nomeação de 02 Médicos Especialistas para SMAP 40.815,89 163.263,54 0,002%
+26.0.000034222-9 Impacto Financeiro Nomeação de 02 Eletrotécnicos para SMS 17.776,11 71.104,42 0,001%
+26.0.000117216-5 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMEL 4.541,79 18.167,14 0,000%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Administrador para SMAS 12.479,63 49.918,52 0,000%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Administrador para SMEL 12.479,63 49.918,52 0,000%
+26.0.000115121-4 Impacto Financeiro Nomeação de 02 Auditores de Controle Interno para SMF 37.786,60 132.253,10 0,001%
+26.0.000090322-0 Impacto Financeiro Nomeação de 01 Administrador para SMGG 12.479,63 43.678,70 0,000%
+26.0.000112281-8 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para PGM 18.929,48 85.182,66 0,001%
+26.0.000120306-0 Impacto Financeiro Nomeação de 01 Assistente Administrativo para PGM 7.740,79 30.963,17 0,000%
+25.0.000160238-4 Impacto Financeiro Nomeação de 01 Engenheiro Agrônomo para SMSURB 19.126,19 76.504,74 0,001%
+26.0.000055547-8 Impacto Financeiro Nomeação de 01 Economista para SMPG 22.726,45 90.905,79 0,001%
+26.0.000087168-0 Impacto Financeiro Nomeação de 33 Guardas Civis Metropolitanos para SMSEG 225.250,44 788.376,55 0,008%
+26.0.000021310-0 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMIDH 9.083,57 31.792,49 0,000%
+26.0.000090322-0 Impacto Financeiro Nomeação de 01 Administrador para SMGG 12.453,34 37.360,03 0,000%
+26.0.000022589-3 Impacto Financeiro Nomeação de 02 Engenheiros Civis e 01 Engenheiro Mecânico para PGM 56.679,90 198.379,64 0,002%
+26.10.000007882-2 Impacto Financeiro Nomeação de 02 Engenheiros para SMOI 32.499,79 97.499,38 0,001%
+26.14.000002408-0 Impacto Financeiro Nomeação de 02 Administradores para DEMHAB 30.735,50 122.942,00 0,001%
+25.0.000028293-9 Impacto Financeiro Nomeação de 01 Assistente Administrativo para PGM 8.784,53 26.353,59 0,000%
+26.0.000144747-4 Impacto Financeiro Nomeação de 01 Médico Especialista para SMAP 20.326,03 60.978,09 0,001%
+26.0.000135672-0 Impacto Financeiro Nomeação de 03 Engenheiros Civis para SMOI 48.749,69 146.249,07 0,001%
+26.0.000117216-5 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMEL 4.532,22 13.596,65 0,000%
+25.0.000027579-7 Impacto Financeiro Nomeação de 02 Profissionais de Educação Física para SMEL 24.698,24 74.094,73 0,001%
+26.0.000087076-4 Impacto Financeiro PL de Dissídio 2026 para PMPA 4.383.840,49 8.767.680,98 0,087%
+6.728.854,30 19.533.751,03 0,19%
+39,91%
+3.999.882.651,99
+Comprometimento da RCL
+Receita Corrente Líquida - Estimada 2026 - conforme LDO 2026 - Lei 14.343/25 - Pag. 24/63 10.070.118.460,00
+Município de Porto Alegre
+Contadoria-Geral do Município
+Divisão de Informações Legais e Gerenciais
+Receita Corrente Líquida Ajustada - Conforme Certidão TCE nº 7988/2026 - 2º quadrimestre 2026 10.167.791.854,61
+Despesa de Pessoal Realizada - Conforme Certidão TCE nº 7988/2026 - 2º quadrimestre 2026
+Obs.: Não consideramos outros incrementos cuja repercussão não nos foi fornecida, tais como: avanços temporais, incorporações de funções gratificadas, progressões, nomeações, entre outros.
+Despesa de Pessoal prevista para dezembro 2026 4.019.416.403,02
+Comprometimento previsto da RCL
+Incremento previsto da Despesa de Pessoal para o ano de 2026
+38,20%
+Número processo Histórico Impacto mês 2027 Impacto restante 2027 % no ano
+26.0.000070768-5 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para PGM 20.846,61 250.159,33 0,002%
+26.0.000089708-5 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para SMF 20.623,81 247.485,75 0,002%
+24.0.000114796-6 Impacto Financeiro Nomeação de 03 Técnicos em Nutrição para SMED 24.060,11 288.721,30 0,003%
+26.13.000001645-4 Impacto Financeiro Nomeação de 01 Administrador para PREVIMPA 18.162,83 217.953,90 0,002%
+26.0.000077401-3 Impacto Financeiro Nomeação de 02 Economistas para SMAMUS 26.125,23 313.502,73 0,003%
+26.0.000042750-0 Impacto Financeiro Nomeação de 01 Economista para SMF 20.816,87 249.802,49 0,002%
+26.0.000103432-3 Impacto Financeiro Nomeação de 01 Administrador para SMF 19.659,60 235.915,25 0,002%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMS 7.238,49 86.861,93 0,001%
+26.0.000034222-9 Impacto Financeiro Nomeação de 122 Cargos Diversos para SMS 1.381.724,01 16.580.688,09 0,165%
+26.0.000073224-8 Impacto Financeiro Nomeação de 01 Economista para SMPG 20.512,77 246.153,25 0,002%
+26.0.000073586-7 Impacto Financeiro Nomeação de 01 Técnico em Agropecuária para SMGOV 5.344,75 64.137,00 0,001%
+26.0.000019089-5 Impacto Financeiro Nomeação de 01 Engenheiro Eletricista para SMSEG 17.034,92 204.418,98 0,002%
+26.17.000002266-6 Impacto Financeiro Nomeação de 01 Assistente Administrativo para DMLU 6.314,69 75.776,25 0,001%
+25.0.000099615-0 Impacto Financeiro Nomeação de 14 Assistentes Administrativos para SMSEG 66.408,16 796.897,96 0,008%
+26.14.000003530-8 Impacto Financeiro Nomeação de 01 Assistente Social para DEMHAB 16.080,08 192.960,94 0,002%
+26.0.000105253-4 Impacto Financeiro Nomeação de 01 Administrador para SMSURB 20.052,39 240.628,72 0,002%
+25.0.000027575-4 Impacto Financeiro Nomeação de 01 Assistente Social para SMIDH 13.100,12 157.201,39 0,002%
+26.0.000053593-0 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMGG 9.388,13 112.657,52 0,001%
+25.0.000132860-6 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMF 8.053,05 96.636,56 0,001%
+26.0.000088005-0 Impacto Financeiro Nomeação de 01 Eletrotécnico para SMOI 6.196,22 74.354,62 0,001%
+26.0.000122337-1 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMAP 15.201,95 182.423,36 0,002%
+26.0.000122444-0 Impacto Financeiro Nomeação de 02 Médicos Especialistas para SMAP 42.709,74 512.516,92 0,005%
+26.0.000034222-9 Impacto Financeiro Nomeação de 02 Eletrotécnicos para SMS 18.636,54 223.638,43 0,002%
+26.0.000117216-5 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMEL 4.743,44 56.921,28 0,001%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Administrador para SMAS 13.033,73 156.404,71 0,002%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Administrador para SMEL 13.033,73 156.404,71 0,002%
+26.0.000115121-4 Impacto Financeiro Nomeação de 02 Auditores de Controle Interno para SMF 39.464,32 473.571,89 0,005%
+26.0.000090322-0 Impacto Financeiro Nomeação de 01 Administrador para SMGG 13.033,73 156.404,71 0,002%
+26.0.000112281-8 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para PGM 19.807,81 237.693,69 0,002%
+26.0.000120306-0 Impacto Financeiro Nomeação de 01 Assistente Administrativo para PGM 8.084,49 97.013,82 0,001%
+25.0.000160238-4 Impacto Financeiro Nomeação de 01 Engenheiro Agrônomo para SMSURB 19.975,39 239.704,66 0,002%
+26.0.000055547-8 Impacto Financeiro Nomeação de 01 Economista para SMPG 23.735,50 284.826,02 0,003%
+26.0.000087168-0 Impacto Financeiro Nomeação de 33 Guardas Civis Metropolitanos para SMSEG 245.457,72 2.945.492,58 0,029%
+26.0.000021310-0 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMIDH 9.486,88 113.842,57 0,001%
+26.0.000090322-0 Impacto Financeiro Nomeação de 01 Administrador para SMGG 12.978,87 155.746,48 0,002%
+26.0.000022589-3 Impacto Financeiro Nomeação de 02 Engenheiros Civis e 01 Engenheiro Mecânico para PGM 59.196,49 710.357,83 0,007%
+26.10.000007882-2 Impacto Financeiro Nomeação de 02 Engenheiros para SMOI 33.871,29 406.455,43 0,004%
+26.14.000002408-0 Impacto Financeiro Nomeação de 02 Administradores para DEMHAB 32.032,54 384.390,46 0,004%
+25.0.000028293-9 Impacto Financeiro Nomeação de 01 Assistente Administrativo para PGM 9.155,24 109.862,84 0,001%
+26.0.000144747-4 Impacto Financeiro Nomeação de 01 Médico Especialista para SMAP 21.183,79 254.205,47 0,003%
+26.0.000135672-0 Impacto Financeiro Nomeação de 03 Engenheiros Civis para SMOI 50.806,93 609.683,14 0,006%
+26.0.000117216-5 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMEL 4.723,48 56.681,73 0,001%
+25.0.000027579-7 Impacto Financeiro Nomeação de 02 Profissionais de Educação Física para SMEL 25.740,51 308.886,12 0,003%
+26.0.000087076-4 Impacto Financeiro PL de Dissídio 2026 para PMPA 4.749.160,53 56.989.926,34 0,566%
+7.212.997,48 86.555.969,15 0,82%
+39,02% Comprometimento previsto da RCL
+10.522.065.343,00
+Obs.: Não consideramos outros incrementos cuja repercussão não nos foi fornecida, tais como: avanços temporais, incorporações de funções gratificadas, progressões, nomeações, entre outros.
+Incremento previsto da Despesa de Pessoal para o ano de 2027
+Receita Corrente Líquida - Estimada 2027 - conforme LDO 2026 - Lei 14.343/25 - Pag. 24/63
+Despesa de Pessoal prevista para dezembro 2027 4.105.972.372,17
+Comprometimento previsto da RCL
+Despesa de Pessoal prevista para dezembro 2026 4.019.416.403,02
+37,02%
+Número processo Histórico Impacto mês 2027 Impacto restante 2027 % no ano
+26.0.000070768-5 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para PGM 21.761,78 261.141,32 0,003%
+26.0.000089708-5 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para SMF 21.597,26 259.167,08 0,003%
+24.0.000114796-6 Impacto Financeiro Nomeação de 03 Técnicos em Nutrição para SMED 25.116,35 301.396,17 0,003%
+26.13.000001645-4 Impacto Financeiro Nomeação de 01 Administrador para PREVIMPA 18.707,71 224.492,52 0,002%
+26.0.000077401-3 Impacto Financeiro Nomeação de 02 Economistas para SMAMUS 27.337,44 328.049,26 0,003%
+26.0.000042750-0 Impacto Financeiro Nomeação de 01 Economista para SMF 21.678,69 260.144,31 0,003%
+26.0.000103432-3 Impacto Financeiro Nomeação de 01 Administrador para SMF 20.522,66 246.271,93 0,002%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMS 7.556,26 90.675,17 0,001%
+26.0.000034222-9 Impacto Financeiro Nomeação de 122 Cargos Diversos para SMS 1.445.836,00 17.350.032,02 0,172%
+26.0.000073224-8 Impacto Financeiro Nomeação de 01 Economista para SMPG 21.464,56 257.574,76 0,003%
+26.0.000073586-7 Impacto Financeiro Nomeação de 01 Técnico em Agropecuária para SMGOV 5.592,75 67.112,96 0,001%
+26.0.000019089-5 Impacto Financeiro Nomeação de 01 Engenheiro Eletricista para SMSEG 17.825,34 213.904,02 0,002%
+26.17.000002266-6 Impacto Financeiro Nomeação de 01 Assistente Administrativo para DMLU 6.607,69 79.292,27 0,001%
+25.0.000099615-0 Impacto Financeiro Nomeação de 14 Assistentes Administrativos para SMSEG 69.356,69 832.280,23 0,008%
+26.14.000003530-8 Impacto Financeiro Nomeação de 01 Assistente Social para DEMHAB 16.826,19 201.914,33 0,002%
+26.0.000105253-4 Impacto Financeiro Nomeação de 01 Administrador para SMSURB 20.982,82 251.793,89 0,003%
+25.0.000027575-4 Impacto Financeiro Nomeação de 01 Assistente Social para SMIDH 13.707,96 164.495,54 0,002%
+26.0.000053593-0 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMGG 9.831,25 117.974,96 0,001%
+25.0.000132860-6 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMF 8.433,15 101.197,80 0,001%
+26.0.000088005-0 Impacto Financeiro Nomeação de 01 Eletrotécnico para SMOI 6.483,72 77.804,67 0,001%
+26.0.000122337-1 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMAP 15.907,32 190.887,81 0,002%
+26.0.000122444-0 Impacto Financeiro Nomeação de 02 Médicos Especialistas para SMAP 44.691,48 536.297,70 0,005%
+26.0.000034222-9 Impacto Financeiro Nomeação de 02 Eletrotécnicos para SMS 19.501,27 234.015,26 0,002%
+26.0.000117216-5 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMEL 4.954,05 59.448,59 0,001%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Administrador para SMAS 13.612,42 163.349,07 0,002%
+25.0.000067169-2 Impacto Financeiro Nomeação de 01 Administrador para SMEL 13.612,42 163.349,07 0,002%
+26.0.000115121-4 Impacto Financeiro Nomeação de 02 Auditores de Controle Interno para SMF 41.216,54 494.598,48 0,005%
+26.0.000090322-0 Impacto Financeiro Nomeação de 01 Administrador para SMGG 13.612,42 163.349,07 0,002%
+26.0.000112281-8 Impacto Financeiro Nomeação de 01 Auditor de Controle Interno para PGM 20.726,89 248.722,68 0,002%
+26.0.000120306-0 Impacto Financeiro Nomeação de 01 Assistente Administrativo para PGM 8.443,44 101.321,23 0,001%
+25.0.000160238-4 Impacto Financeiro Nomeação de 01 Engenheiro Agrônomo para SMSURB 20.862,30 250.347,55 0,002%
+26.0.000055547-8 Impacto Financeiro Nomeação de 01 Economista para SMPG 24.789,36 297.472,29 0,003%
+26.0.000087168-0 Impacto Financeiro Nomeação de 33 Guardas Civis Metropolitanos para SMSEG 256.356,04 3.076.272,46 0,031%
+26.0.000021310-0 Impacto Financeiro Nomeação de 02 Assistentes Administrativos para SMIDH 9.908,10 118.897,18 0,001%
+26.0.000090322-0 Impacto Financeiro Nomeação de 01 Administrador para SMGG 13.526,58 162.318,98 0,002%
+26.0.000022589-3 Impacto Financeiro Nomeação de 02 Engenheiros Civis e 01 Engenheiro Mecânico para PGM 61.824,81 741.897,72 0,007%
+26.10.000007882-2 Impacto Financeiro Nomeação de 02 Engenheiros para SMOI 35.300,65 423.607,84 0,004%
+26.14.000002408-0 Impacto Financeiro Nomeação de 02 Administradores para DEMHAB 33.384,31 400.611,74 0,004%
+25.0.000028293-9 Impacto Financeiro Nomeação de 01 Assistente Administrativo para PGM 9.541,59 114.499,06 0,001%
+26.0.000144747-4 Impacto Financeiro Nomeação de 01 Médico Especialista para SMAP 22.077,75 264.932,94 0,003%
+26.0.000135672-0 Impacto Financeiro Nomeação de 03 Engenheiros Civis para SMOI 52.950,98 635.411,77 0,006%
+26.0.000117216-5 Impacto Financeiro Nomeação de 01 Assistente Administrativo para SMEL 4.933,20 59.198,40 0,001%
+25.0.000027579-7 Impacto Financeiro Nomeação de 02 Profissionais de Educação Física para SMEL 26.826,76 321.921,11 0,003%
+26.0.000087076-4 Impacto Financeiro PL de Dissídio 2026 para PMPA 4.749.160,53 56.989.926,34 0,566%
+7.324.947,48 87.899.369,55 0,79%
+37,81%
+Obs.: Não consideramos outros incrementos cuja repercussão não nos foi fornecida, tais como: avanços temporais, incorporações de funções gratificadas, progressões, nomeações, entre outros.
+Incremento previsto da Despesa de Pessoal para o ano de 2028
+Receita Corrente Líquida - Estimada 2028 - conforme LDO 2026 - Lei 14.343/25 - Pag. 24/63 11.091.414.590,00
+Despesa de Pessoal prevista para dezembro 2027 4.105.972.372,17
+Comprometimento previsto da RCL
+Despesa de Pessoal prevista para dezembro 2028 4.193.871.741,72
+Comprometimento previsto da RCL
+Administrador
+DILG/CTGM/SMF
+Porto Alegre, 13 de Outubro de 2026
+Leo Fernando Gorodicht

@@ -1,0 +1,16 @@
+EMENDA
+Emenda nº 01 ao PLL 441/25 – PROC. Nº 953/25
+I F PLL 
+J 
+D 
+I CR 
+V MDB
+D I CR V P RA B A
+M P R M C M P A
+A RP CRC
+FEC
+09/07/2026, 11:47 SEI/CMPA - 1113239 - Emenda
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=1195319&infra_sistema=100000100&infra_unidade_atual=110000203&infra_has… 1/2
+R P SEI 
+09/07/2026, 11:47 SEI/CMPA - 1113239 - Emenda
+https://sei.camarapoa.rs.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=1195319&infra_sistema=100000100&infra_unidade_atual=110000203&infra_has… 2/2
