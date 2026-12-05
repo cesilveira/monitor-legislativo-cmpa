@@ -33,8 +33,10 @@
     p.eventos.sort((a, b) => (b.data || '').localeCompare(a.data || ''));
     p.busca = norm([p.materia, p.proc, p.tipo, p.sei, p.ementa, p.autores, p.situacao, p.localizacao, p.natureza,
       p.temas.join(' '), p.relev.motivos.map((m) => m.motivo).join(' '), p.docs.map((d) => d.t + ' ' + d.tipo).join(' '),
-      p.eventos.map((e) => e.desc).join(' ')].join(' | '));
+      p.eventos.map((e) => e.desc).join(' '), p.desfecho, p.lei ? p.lei.t : ''].join(' | '));
     p.numOrd = ordNumero(p.proc);
+    // em tramitação = ativo e não encerrado (aprovados aguardando sanção continuam em tramitação)
+    p.emTram = p.cat ? (p.ativo && (p.cat === 'tramitacao' || p.aguardando)) : p.ativo;
   });
   const dataUltimaColeta = (D.ultimaColeta || '').slice(0, 10);
   const ordRelev = { alta: 3, media: 2, baixa: 1, nenhuma: 0 };
@@ -66,8 +68,10 @@
   const st = { aba: 'alteracoes', limite: POR_PAGINA };
   const F = {
     busca: $('#fBusca'), periodo: $('#fPeriodo'), alteracao: $('#fAlteracao'), tipo: $('#fTipo'),
-    relev: $('#fRelev'), tema: $('#fTema'), ordem: $('#fOrdem'), inativos: $('#fInativos'), integral: $('#fIntegral'),
+    relev: $('#fRelev'), tema: $('#fTema'), ordem: $('#fOrdem'), inativos: $('#fInativos'), integral: $('#fIntegral'), ano: $('#fAno'),
   };
+  [...new Set(procs.filter((p) => p.cat === 'aprovado' || p.cat === 'arquivado').map((p) => (p.dataDesfecho || p.ultTram || '').slice(0, 4)).filter(Boolean))]
+    .sort().reverse().forEach((a) => F.ano.insertAdjacentHTML('beforeend', `<option value="${a}">${a}</option>`));
 
   // opções dinâmicas
   const tipos = [...new Set(procs.map((p) => p.tipo).filter(Boolean))].sort();
@@ -142,10 +146,15 @@
     const tt = termos();
     const relMin = { alta: 3, media: 2, baixa: 1 }[F.relev.value] || 0;
     const res = [];
+    const encerradoAba = st.aba === 'aprovados' || st.aba === 'arquivados';
     for (const p of procs) {
       const seg = st.aba === 'seguidos';
       if (seg && !segue(p)) continue;
-      if (!seg && !p.ativo && !F.inativos.checked && !(st.aba === 'alteracoes' && p.eventos.some((e) => e.tipo === 'saiu_tramitacao' && noPeriodo(e)))) continue;
+      if (st.aba === 'aprovados' && p.cat !== 'aprovado') continue;
+      if (st.aba === 'arquivados' && p.cat !== 'arquivado') continue;
+      if (encerradoAba && F.ano.value && !(p.dataDesfecho || p.ultTram || '').startsWith(F.ano.value)) continue;
+      if (st.aba === 'alteracoes' && !p.ativo && !F.inativos.checked && !p.eventos.some((e) => e.tipo === 'saiu_tramitacao' && noPeriodo(e))) continue;
+      if ((st.aba === 'todos' || st.aba === 'pgm') && !p.emTram && !F.inativos.checked) continue;
       p.evPeriodo = p.eventos.filter((e) => noPeriodo(e) && filtroAlteracao(e));
       if (st.aba === 'alteracoes' && !p.evPeriodo.length) continue;
       if (st.aba !== 'alteracoes' && F.alteracao.value && !p.evPeriodo.length) continue;
@@ -159,6 +168,7 @@
     const o = F.ordem.value;
     const ultEv = (p) => (p.evPeriodo[0] && p.evPeriodo[0].data) || (p.eventos[0] && p.eventos[0].data) || '';
     res.sort((a, b) => {
+      if (encerradoAba && o === 'alteracao') return (b.ultTram || '').localeCompare(a.ultTram || '') || b.numOrd - a.numOrd;
       if (o === 'relevancia') return (ordRelev[b.relev.nivel] - ordRelev[a.relev.nivel]) || (b.relev.score - a.relev.score) || ultEv(b).localeCompare(ultEv(a));
       if (o === 'tramitacao') return (b.ultTram || '').localeCompare(a.ultTram || '');
       if (o === 'numero') return b.numOrd - a.numOrd;
@@ -212,6 +222,16 @@
     return `<li class="ev"><span class="d">${fmtData(e.data)}</span><span class="t ${c}">${esc(r)}</span><span>${desc}${e.inicial ? ' <span class="ini" title="Registrado na carga inicial a partir do histórico de tramitação do site">(histórico)</span>' : ''}</span></li>`;
   }
 
+  function seloDesfecho(p) {
+    if (p.cat === 'aprovado') {
+      if (p.lei) return `<span class="selo aprov" title="Aprovado – norma publicada">${esc(p.lei.t)}</span>`;
+      return p.aguardando ? '<span class="selo aprov aguard" title="Aprovado em plenário; aguardando sanção ou promulgação">Aprovado · aguardando sanção</span>'
+        : '<span class="selo aprov">Aprovado</span>';
+    }
+    if (p.cat === 'arquivado') return `<span class="selo arq">${esc((p.desfecho || 'Arquivado').replace(/ \(.*$/, ''))}</span>`;
+    return !p.ativo ? '<span class="selo inativo">Fora de tramitação</span>' : '';
+  }
+
   function cartao(p, tt) {
     const r = p.relev.nivel;
     const ehNovo = p.eventos.some((e) => e.tipo === 'novo_processo' && corte()(e));
@@ -225,10 +245,13 @@
         <span class="proc">PROC. ${esc(p.proc)}${p.sei ? ' · SEI ' + esc(p.sei) : ''}</span>
         ${r !== 'nenhuma' ? `<span class="selo ${r}">${ROTULO_RELEV[r]}</span>` : ''}
         ${ehNovo ? '<span class="selo novo">Novo</span>' : ''}
-        ${!p.ativo ? '<span class="selo inativo">Fora de tramitação</span>' : ''}
+        ${seloDesfecho(p)}
         <span class="selo sit" title="Situação atual">${esc(p.situacao || '')}</span>
       </div>
       <p class="ementa">${realcar(p.ementaFmt, tt)}</p>
+      ${p.cat === 'aprovado' || p.cat === 'arquivado' ? `<div class="desfecho d-${p.cat}${p.aguardando ? ' d-aguard' : ''}"><b>${p.cat === 'aprovado' ? 'Resultado' : 'Desfecho'}:</b> ${p.lei
+        ? `Aprovado – <a href="${esc(p.lei.u)}" target="_blank" rel="noopener" title="Abrir o texto da norma publicada">${realcar(p.lei.t, tt)}</a>`
+        : esc(p.desfecho || '')}</div>` : ''}
       <div class="meta">
         <span><b>Autoria:</b> ${realcar(p.autores, tt)}</span>
         <span><b>Natureza:</b> ${esc(p.natureza || '')}</span>
@@ -258,6 +281,8 @@
     return h + '</article>';
   }
 
+  const nAprov = procs.filter((p) => p.cat === 'aprovado').length;
+  const nArq = procs.filter((p) => p.cat === 'arquivado').length;
   let ultimoResultado = [];
   function render(manterLimite) {
     if (!manterLimite) st.limite = POR_PAGINA;
@@ -275,6 +300,11 @@
     $('#btnMais').textContent = `Mostrar mais (${res.length - st.limite} restantes)`;
     $('#contagem').textContent = `${res.length} projeto${res.length === 1 ? '' : 's'}`;
     $('#nSeguidos').textContent = seguidos.size ? `(${seguidos.size})` : '';
+    $('#nAprovados').textContent = `(${nAprov})`;
+    $('#nArquivados').textContent = `(${nArq})`;
+    const encAba = st.aba === 'aprovados' || st.aba === 'arquivados';
+    $('#lblInativos').hidden = encAba || st.aba === 'seguidos';
+    $('#lblAno').hidden = !encAba; $('#lblPeriodo').hidden = encAba; $('#lblAlteracao').hidden = encAba;
     $('#acoesSeguidos').hidden = st.aba !== 'seguidos';
     renderKpis();
     salvarFiltros();
@@ -282,7 +312,7 @@
 
   function renderKpis() {
     const noP = corte();
-    const ativos = procs.filter((p) => p.ativo);
+    const ativos = procs.filter((p) => p.emTram);
     const alterados = ativos.filter((p) => p.eventos.some(noP)).length;
     const novos = ativos.filter((p) => p.eventos.some((e) => e.tipo === 'novo_processo' && noP(e))).length;
     const docs = eventos.filter((e) => e.tipo === 'novo_documento' && noP(e)).length;
@@ -312,7 +342,7 @@
   document.querySelectorAll('.abas button').forEach((b) => b.addEventListener('click', () => setAba(b.dataset.aba)));
   let tBusca;
   F.busca.addEventListener('input', () => { clearTimeout(tBusca); tBusca = setTimeout(() => render(), 200); });
-  ['periodo', 'alteracao', 'tipo', 'relev', 'tema', 'ordem', 'inativos'].forEach((k) => F[k].addEventListener('change', () => render()));
+  ['periodo', 'alteracao', 'tipo', 'relev', 'tema', 'ordem', 'inativos', 'ano'].forEach((k) => F[k].addEventListener('change', () => render()));
   F.integral.addEventListener('change', () => { if (F.integral.checked && !TEXTOS) carregarTextos(); else render(); });
 
   // marcar / desmarcar projeto
@@ -345,7 +375,7 @@
   });
   $('#btnMais').addEventListener('click', () => { st.limite += POR_PAGINA; render(true); });
   $('#btnLimpar').addEventListener('click', () => {
-    F.busca.value = ''; F.periodo.value = '7'; F.alteracao.value = ''; F.tipo.value = ''; F.relev.value = ''; F.tema.value = ''; F.ordem.value = 'alteracao'; F.inativos.checked = false;
+    F.busca.value = ''; F.periodo.value = '7'; F.alteracao.value = ''; F.tipo.value = ''; F.relev.value = ''; F.tema.value = ''; F.ordem.value = 'alteracao'; F.inativos.checked = false; F.ano.value = '';
     render();
   });
   $('#lista').addEventListener('click', (ev) => {
@@ -369,7 +399,7 @@
 
   function descricaoFiltros() {
     const partes = [];
-    const nomeAba = { alteracoes: 'Projetos com alterações no período', pgm: 'Projetos relevantes à PGM', todos: 'Todos os projetos em tramitação', seguidos: 'Projetos acompanhados' }[st.aba];
+    const nomeAba = { alteracoes: 'Projetos com alterações no período', pgm: 'Projetos relevantes à PGM', todos: 'Todos os projetos em tramitação', seguidos: 'Projetos acompanhados', aprovados: 'Projetos aprovados (com o número da norma)', arquivados: 'Projetos arquivados' }[st.aba];
     partes.push(nomeAba);
     partes.push('Período de alterações: ' + F.periodo.options[F.periodo.selectedIndex].text);
     if (F.alteracao.value) partes.push('Tipo de alteração: ' + F.alteracao.options[F.alteracao.selectedIndex].text);

@@ -323,6 +323,7 @@ $TiposVarredura = 'PLL', 'PLCL', 'PLCE', 'PLE', 'PR', 'PELO', 'PDL'
 $ReSituacaoEncerrada = '^ARQUIVAD|PARA ARQUIVAR|LEI CONFERIDA|VETO MANTIDO|RETIRAD|PREJUDICAD|REJEITAD|PROMULGAD|SANCIONAD|TRANSFORMAD|ENCERRAD|DEVOLVID|CANCELAD'
 function ListarComplemento([int]$anoMin) {
   $r = [ordered]@{}
+  $script:Encerrados = [ordered]@{}   # id -> data/hora da última tramitação (para só reler quando mudar)
   foreach ($t in $TiposVarredura) {
     $pagina = 1; $vistos = 0
     while ($true) {
@@ -340,7 +341,10 @@ function ListarComplemento([int]$anoMin) {
         if ($ano -lt $anoMin) { $antigos++; continue }
         $vistos++
         $sit = if ($h -match '(?s)<span class="header">Situa\S*</span>\s*([^<]*)') { (Limpar $Matches[1]).ToUpperInvariant() } else { '' }
-        if ($sit -and (Normalizar $sit) -match $ReSituacaoEncerrada) { continue }
+        if ($sit -and (Normalizar $sit) -match $ReSituacaoEncerrada) {
+          $script:Encerrados[$id] = if ($h -match '<time datetime="([^"]+)"') { $Matches[1] } else { '' }
+          continue
+        }
         $r[$id] = $tit
       }
       if ($antigos -eq $arts.Count) { break }   # página inteira anterior ao período: fim desta espécie
@@ -526,15 +530,81 @@ if ($coletaReal) {
     }
   }
   Log "Leitura concluída: $n processos, $falhas falhas."
+  # processos encerrados (aprovados/arquivados) desde $anoMin: guardados para as abas Aprovados e Arquivados.
+  # Só são relidos quando a data da última tramitação muda na listagem.
+  if ($Limite -eq 0) {
+    $ne = 0; $fe = 0
+    foreach ($id in @($script:Encerrados.Keys)) {
+      if ($lista.Contains($id)) { continue }
+      $ant = $procs[$id]
+      if ($ant -and $ant['ativo']) { continue }   # tratado acima como "saiu de tramitação"
+      $ult = $script:Encerrados[$id]
+      if ($ant -and $ult -and $ant['ultLista'] -eq $ult) { continue }
+      try {
+        $novo = LerProcesso $id
+        $novo['primeiroVisto'] = if ($ant) { $ant['primeiroVisto'] } else { $Hoje }
+        $vis = @{}; if ($ant) { foreach ($d in $ant['docs']) { $vis[$d['u']] = $d['visto'] } }
+        foreach ($d in $novo['docs']) { $d['visto'] = if ($vis.ContainsKey($d['u'])) { $vis[$d['u']] } else { '' } }
+        $novo['ativo'] = $false
+        $novo['ultLista'] = $ult
+        $procs[$id] = $novo; $ne++
+      } catch { $fe++; if ($fe -le 10) { Log "  ERRO no processo encerrado ${id}: $($_.Exception.Message)" } }
+      if ($ne -gt 0 -and $ne % 100 -eq 0) { Log "  ... $ne processos encerrados lidos" }
+      Start-Sleep -Milliseconds $PausaMs
+    }
+    Log "Encerrados (aprovados/arquivados desde $anoMin): $($script:Encerrados.Count) na listagem, $ne lidos/atualizados, $fe falhas."
+  }
 } elseif ($SoReclassificar) {
   Log "=== Reclassificação (sem coleta) ==="
 }
 if (-not $SoReclassificar -and -not $SemTextos) { ObterTextos @($procs.Values) }
 
+# Desfecho: aprovado (com o número da lei/resolução, quando publicado), arquivado ou em tramitação
+$ReNorma = '^(LEI COMPLEMENTAR|LEI|RESOLUCAO|DECRETO LEGISLATIVO|EMENDA A LEI ORGANICA)\s+N\S{0,2}\s*\d'
+function Desfecho($p) {
+  $lei = $null
+  foreach ($d in $p['docs']) {
+    $tn = Normalizar ([string]$d['t'])
+    if ($tn -match $ReNorma -and $tn -notmatch 'ANEXO|AUTOGRAFO|MINUTA|PROJETO') {
+      $t = ([string]$d['t'] -replace '\s+', ' ').Trim()
+      if ($t -match '^(.*?\d[\d.]*\s*/\s*\d{2,4})') { $t = $Matches[1] }
+      $lei = @{ t = $t; u = $d['u'] }
+    }
+  }
+  $sit = Normalizar ([string]$p['situacao']); $plen = Normalizar ([string]$p['sitPlenaria'])
+  $enc = $sit -match $ReSituacaoEncerrada
+  $aprov = [bool]$lei -or ($plen -match 'APROVAD' -and $plen -notmatch 'REJEIT')
+  $vetoTotal = @($p['docs'] | Where-Object { (Normalizar ([string]$_['t'])) -match '^VETO TOTAL' }).Count -gt 0
+  $vetado = -not $lei -and ($sit -match 'VETO MANTIDO' -or ($vetoTotal -and $enc))
+  if ($vetado) { $aprov = $false }
+  $p['lei'] = $lei
+  $p['cat'] = if ($aprov) { 'aprovado' } elseif ($enc -or $vetado) { 'arquivado' } else { 'tramitacao' }
+  $p['aguardando'] = [bool]($aprov -and -not $lei -and -not $enc)   # aprovado, aguardando sanção/promulgação
+  $p['desfecho'] = switch ($p['cat']) {
+    'aprovado' {
+      if ($lei) { "Aprovado – $($lei['t'])" }
+      elseif ($p['aguardando']) { 'Aprovado – aguardando sanção/promulgação' }
+      else { 'Aprovado – nº da norma não informado no site' }
+    }
+    'arquivado' {
+      if ($vetado) { 'Vetado totalmente (veto mantido)' }
+      elseif ($plen -match 'REJEIT') { 'Rejeitado em plenário' }
+      elseif ($sit -match 'ART\.? ?108') { 'Arquivado (art. 108 do Regimento)' }
+      elseif ($sit -match 'RETIRAD') { 'Retirado' }
+      elseif ($sit -match 'PREJUDICAD') { 'Prejudicado' }
+      else { 'Arquivado' }
+    }
+    default { '' }
+  }
+  # data do desfecho: última votação aprovada ou última tramitação
+  $p['dataDesfecho'] = if ($p['cat'] -ne 'tramitacao') { [string]$p['ultTram'] } else { '' }
+}
+
 # classificação
 foreach ($p in $procs.Values) {
   foreach ($d in $p['docs']) { if (-not $d['tipo']) { $d['tipo'] = TipoDocumento $d['t'] } }
   Classificar $p
+  Desfecho $p
 }
 
 # limpa eventos antigos (mantém 1 ano)

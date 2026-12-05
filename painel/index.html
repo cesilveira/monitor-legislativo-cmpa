@@ -27,6 +27,8 @@
     <button role="tab" data-aba="alteracoes" class="ativa">Alterações no período</button>
     <button role="tab" data-aba="pgm">Relevantes à PGM</button>
     <button role="tab" data-aba="todos">Todos em tramitação</button>
+    <button role="tab" data-aba="aprovados" class="aba-apr">Aprovados <span id="nAprovados" class="n-aba"></span></button>
+    <button role="tab" data-aba="arquivados" class="aba-arq">Arquivados <span id="nArquivados" class="n-aba"></span></button>
     <button role="tab" data-aba="seguidos" class="aba-seg">★ Acompanhando <span id="nSeguidos"></span></button>
   </nav>
 
@@ -37,7 +39,10 @@
     </div>
     <label class="chk integral-chk"><input type="checkbox" id="fIntegral"> buscar também no <b>texto integral</b> dos documentos (projetos, emendas, vetos…) <span id="statusTexto" class="status-txt"></span></label>
     <div class="linha-filtros">
-      <label>Alterações em
+      <label id="lblAno" hidden>Ano do desfecho
+        <select id="fAno"><option value="">Todos</option></select>
+      </label>
+      <label id="lblPeriodo">Alterações em
         <select id="fPeriodo">
           <option value="ultima">Última coleta</option>
           <option value="1">Últimas 24 horas</option>
@@ -48,7 +53,7 @@
           <option value="tudo">Todo o período</option>
         </select>
       </label>
-      <label>Tipo de alteração
+      <label id="lblAlteracao">Tipo de alteração
         <select id="fAlteracao">
           <option value="">Todas</option>
           <option value="novo_processo">Novos projetos</option>
@@ -120,6 +125,7 @@
       <li><b>Detecção de alterações.</b> A cada coleta, o sistema compara com a anterior e registra: novos projetos, novos documentos (pareceres de comissão, parecer prévio da Procuradoria da Câmara, emendas, vetos etc.), novas tramitações, mudança de situação, votações e processos que saíram de tramitação.</li>
       <li><b>Relevância para a PGM.</b> Ementa e títulos dos documentos são comparados com regras que identificam relação <b>direta</b> (PGM, procuradores, LC 701/2012, Leis 11.979/2015, 13.474/2023, 9.877/2005, honorários, FURPGM…) ou <b>indireta</b> (dívida ativa, execução fiscal, precatórios, desapropriação, regularização fundiária, transação, matéria tributária…). As regras ficam em <code>config\regras-pgm.json</code> e podem ser editadas.</li>
       <li><b>Texto integral.</b> O texto dos documentos (projeto, emendas, substitutivos, vetos, redação final; pareceres não) é lido automaticamente. Matérias sobre <b>honorários advocatícios</b> encontradas no texto são marcadas como relação direta, com o trecho exibido. Marque "buscar também no texto integral" para pesquisar dentro dos documentos. PDFs digitalizados (imagem) não podem ser lidos.</li>
+      <li><b>Aprovados e arquivados.</b> A aba "Aprovados" reúne os projetos aprovados em plenário, com o número da lei (ou resolução) e o link para o texto publicado, ou a indicação "aguardando sanção/promulgação". A aba "Arquivados" reúne os encerrados sem virar norma (arquivados, rejeitados, retirados, vetados totalmente). Abrangem os processos protocolados desde 2024.</li>
       <li><b>Acompanhar projetos.</b> Clique na estrela ☆ ao lado do número de um projeto para acompanhá-lo na aba "Acompanhando". A lista fica guardada neste navegador; use "Salvar lista" para fazer uma cópia de segurança ou levar a outro computador.</li>
       <li><b>Links.</b> Clique no número do projeto para abrir a página do processo na Câmara, ou no nome do documento para abrir o PDF.</li>
       <li><b>Atualização.</b> A coleta roda automaticamente de segunda a sexta, às 09:00 (horário de Brasília), no computador onde o sistema está instalado, e o painel online é republicado em seguida. Para forçar uma atualização, use <code>Atualizar-agora.bat</code> nesse computador. A data da última coleta aparece no alto da página.</li>

@@ -86,13 +86,15 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
 
   async function excel(ctx) {
     const { processos, classeEvento, fmtData } = ctx;
-    const cab1 = ['Matéria', 'Processo', 'Espécie', 'Ementa (objeto)', 'Autoria', 'Situação', 'Localização atual', 'Abertura', 'Últ. tramitação', 'Relevância PGM', 'Motivos da relevância', 'Temas', 'Natureza', 'Alterações no período', 'Novos documentos no período', 'Endereço do processo', 'Acompanhado'];
-    const lar1 = [14, 11, 8, 70, 26, 20, 24, 11, 12, 22, 60, 22, 24, 60, 50, 42, 12];
+    const cab1 = ['Matéria', 'Processo', 'Espécie', 'Ementa (objeto)', 'Autoria', 'Situação', 'Resultado / desfecho', 'Norma (lei/resolução)', 'Localização atual', 'Abertura', 'Últ. tramitação', 'Relevância PGM', 'Motivos da relevância', 'Temas', 'Natureza', 'Alterações no período', 'Novos documentos no período', 'Endereço do processo', 'Acompanhado'];
+    const lar1 = [14, 11, 8, 70, 26, 20, 30, 22, 24, 11, 12, 22, 60, 22, 24, 60, 50, 42, 12];
     const l1 = processos.map((p) => {
       const evs = p.evPeriodo || [];
       const docs = evs.filter((e) => e.tipo === 'novo_documento');
       return [
-        { v: p.materia, link: p.url }, p.proc, p.tipo, p.ementaFmt || p.ementa, p.autores, p.situacao, p.localizacao,
+        { v: p.materia, link: p.url }, p.proc, p.tipo, p.ementaFmt || p.ementa, p.autores, p.situacao,
+        p.cat === 'aprovado' || p.cat === 'arquivado' ? (p.desfecho || '') : 'Em tramitação',
+        p.lei ? { v: p.lei.t, link: p.lei.u } : '', p.localizacao,
         fmtData(p.abertura), fmtData(p.ultTram), NIVEL[p.relev.nivel] || '', p.relev.motivos.map(motivoTxt).join('\n'),
         p.temas.join(', '), p.natureza || '',
         evs.map((e) => `${fmtData(e.data)} – ${classeEvento(e)[1]}: ${e.desc}`).join('\n'),
@@ -117,7 +119,7 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
       ['docProps/core.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>Monitor Legislativo – ${x(ctx.filtros.titulo)}</dc:title><dc:creator>Monitor Legislativo</dc:creator></cp:coreProperties>`],
       ['xl/workbook.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Projetos" sheetId="1" r:id="rId1"/><sheet name="Alterações" sheetId="2" r:id="rId2"/></sheets><definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">Projetos!$A$1:$Q$${l1.length + 1}</definedName><definedName name="_xlnm._FilterDatabase" localSheetId="1" hidden="1">'Alterações'!$A$1:$G$${l2.length + 1}</definedName></definedNames></workbook>`],
+<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Projetos" sheetId="1" r:id="rId1"/><sheet name="Alterações" sheetId="2" r:id="rId2"/></sheets><definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">Projetos!$A$1:$S$${l1.length + 1}</definedName><definedName name="_xlnm._FilterDatabase" localSheetId="1" hidden="1">'Alterações'!$A$1:$G$${l2.length + 1}</definedName></definedNames></workbook>`],
       ['xl/_rels/workbook.xml.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet2.xml"/><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
       ['xl/styles.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -184,6 +186,10 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
         corpo += par(hl(p.materia || 'Processo', p.url, { b: true, sz: 24 }) + run(`   Proc. ${p.proc}${p.sei ? ' · SEI ' + p.sei : ''}`, { cor: '52606D', sz: 18 }) + (p.ativo ? '' : run('   (fora de tramitação)', { i: true, cor: '9AA5B1', sz: 18 })),
           { estilo: 'Heading2', keep: true, borda: COR[nivel] });
         corpo += par(run('Objeto: ', { b: true }) + run(p.ementaFmt || p.ementa), { depois: 40 });
+        if (p.cat === 'aprovado' || p.cat === 'arquivado') {
+          corpo += par(run(p.cat === 'aprovado' ? 'Resultado: ' : 'Desfecho: ', { b: true, cor: p.cat === 'aprovado' ? '166534' : '374151' })
+            + (p.lei ? run('Aprovado – ') + hl(p.lei.t, p.lei.u, { b: true }) : run(p.desfecho || '')), { depois: 40 });
+        }
         corpo += par(run(`Autoria: ${p.autores || '—'}  |  Situação: ${p.situacao || '—'}  |  Localização: ${p.localizacao || '—'}  |  Últ. tramitação: ${fmtData(p.ultTram)}  |  Natureza: ${p.natureza || '—'}`, { cor: '52606D', sz: 18 }), { depois: 40 });
         if (p.relev.nivel !== 'nenhuma') {
           const doEmenta = p.relev.motivos.filter((m) => m.fonte !== 'texto');
