@@ -153,7 +153,40 @@ function ArqTexto($p, $d) {
 }
 # Normalização que preserva o tamanho (posições batem com o texto original, para extrair trechos)
 $MapaNorm = @{}
+# versão compilada (muito mais rápida para textos longos); se a compilação falhar, usa a versão em PowerShell
+$NormRapida = $false
+try {
+  if (-not ('NormTxt' -as [type])) {
+    Add-Type -Language CSharp -TypeDefinition @'
+public static class NormTxt {
+  static char[] tab;
+  static void Init() {
+    tab = new char[65536];
+    for (int i = 0; i < 65536; i++) {
+      char c = (char)i; char n;
+      if (i < 128) n = char.ToUpperInvariant(c);
+      else if (char.IsSurrogate(c) || c == 'º' || c == 'ª' || c == '°' || char.IsWhiteSpace(c)) n = ' ';
+      else {
+        string d;
+        try { d = c.ToString().Normalize(System.Text.NormalizationForm.FormD); } catch { d = c.ToString(); }
+        n = char.ToUpperInvariant(d.Length > 0 ? d[0] : c);
+      }
+      tab[i] = n;
+    }
+  }
+  public static string MesmoTamanho(string s) {
+    if (tab == null) Init();
+    char[] a = s.ToCharArray();
+    for (int i = 0; i < a.Length; i++) a[i] = tab[a[i]];
+    return new string(a);
+  }
+}
+'@
+  }
+  $NormRapida = ([NormTxt]::MesmoTamanho('Ação º') -eq 'ACAO  ')
+} catch { $NormRapida = $false }
 function NormalizarMesmoTamanho([string]$s) {
+  if ($NormRapida) { return [NormTxt]::MesmoTamanho($s) }
   $ch = $s.ToCharArray()
   for ($i = 0; $i -lt $ch.Length; $i++) {
     $c = $ch[$i]
@@ -179,6 +212,7 @@ function ObterTextos([array]$listaProcs) {
   $pend = New-Object Collections.ArrayList
   foreach ($p in $listaProcs) {
     if (-not $p['ativo']) { continue }
+    if ($p['cat'] -eq 'arquivado' -or ($p['cat'] -eq 'aprovado' -and -not $p['aguardando'])) { continue }   # encerrados: sem texto integral
     foreach ($d in $p['docs']) { if ((DocComTexto $d) -and -not (Test-Path (ArqTexto $p $d))) { [void]$pend.Add(@($p, $d)) } }
   }
   if ($pend.Count -eq 0) { return }
@@ -341,7 +375,9 @@ function ListarComplemento([int]$anoMin) {
         if ($ano -lt $anoMin) { $antigos++; continue }
         $vistos++
         $sit = if ($h -match '(?s)<span class="header">Situa\S*</span>\s*([^<]*)') { (Limpar $Matches[1]).ToUpperInvariant() } else { '' }
-        if ($sit -and (Normalizar $sit) -match $ReSituacaoEncerrada) {
+        # na listagem, os arquivados costumam vir com a situação em branco e localização "ARQ - SETOR DE ARQUIVO"
+        $loc = if ($h -match 'pointing label">([^<]*)') { Normalizar (Limpar $Matches[1]) } else { '' }
+        if (($sit -and (Normalizar $sit) -match $ReSituacaoEncerrada) -or (-not $sit -and $loc -match '^ARQ\b|ARQUIVO')) {
           $script:Encerrados[$id] = if ($h -match '<time datetime="([^"]+)"') { $Matches[1] } else { '' }
           continue
         }
@@ -516,6 +552,13 @@ if ($coletaReal) {
     foreach ($id in @($procs.Keys)) {
       $p = $procs[$id]
       if ($p['ativo'] -and -not $lista.Contains($id)) {
+        # já se sabia encerrado (aprovado com norma ou arquivado): passa a "encerrado" sem gerar alteração
+        $jaEncerrado = ($p['cat'] -eq 'arquivado') -or ($p['cat'] -eq 'aprovado' -and -not $p['aguardando'])
+        if ($jaEncerrado) {
+          $p['ativo'] = $false
+          if ($script:Encerrados -and $script:Encerrados.Contains($id)) { $p['ultLista'] = $script:Encerrados[$id] }
+          continue
+        }
         try {
           $novo = LerProcesso $id
           $novo['primeiroVisto'] = $p['primeiroVisto']
