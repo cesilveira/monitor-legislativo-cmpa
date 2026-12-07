@@ -37,8 +37,9 @@ function Enviar([string]$rotulo) {
 }
 
 function Executar([string[]]$opcoes) {
-  & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'coletor\coletor.ps1') @opcoes
-  return $LASTEXITCODE
+  # a saída do coletor vai para a tela/registro (Out-Host), para não se misturar ao código de retorno
+  & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'coletor\coletor.ps1') @opcoes | Out-Host
+  return [int]$LASTEXITCODE
 }
 
 if (-not $SemEnviar) {
