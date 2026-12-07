@@ -1,0 +1,88 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+Porto Alegre, como metrópole com mais de 1,3 milhão de habitantes, carece de um sistema integrado que
+facilite o acesso a serviços básicos. Pesquisas apontam que 40% da população enfrenta dificuldades para encontrar
+banheiros públicos (ObservaPOA, 2023), 60% dos usuários de transporte coletivo desconhecem pontos de 
+wi-fi
+gratuito
+(EPTC, 2022) e regiões como Lomba do Pinheiro e Partenon têm menos de 1 fonte de água potável por 10 mil habitantes
+(SMAM, 2023).
+Experiências bem-sucedidas em outras cidades demonstram a eficácia desta proposta. Em Curitiba, o “Mapa da
+Cidadania” reduziu em 30% as demandas por informações básicas nos centros de atendimento, enquanto, em Belo
+Horizonte, a integração de dados de serviços públicos aumentou em 25% a utilização de equipamentos urbanos.
+A Proposta mostra-se técnica e financeiramente viável por meio da integração com a estrutura já existente do
+aplicativo 156+ POA, sob gestão do Gabinete da Inovação, órgão com 
+expertise
+em tecnologia e dados. Além disso, está
+alinhada com o Plano Diretor de Tecnologia (2023-2030) e com os Objetivos de Desenvolvimento Sustentável (ODS 11 –
+Cidades Sustentáveis).
+Entre os benefícios esperados, destacam-se a redução de desigualdades por meio da democratização do acesso
+à informação, a melhoria na experiência de visitantes e turistas e o fortalecimento da transparência pública por meio da
+disponibilização de dados abertos.
+Sala das Sessões, 12 de janeiro de 2026.
+PROJETO DE LEI Nº 019/26
+Institui o Mapa do Bem Viver no Município de Porto Alegre.
+Art. 1º 
+Fica instituído o Mapa do Bem Viver no Município de Porto Alegre.
+Parágrafo único. 
+O Mapa do Bem Viver é uma plataforma digital georreferenciada, de acesso público e gratuito,
+com a finalidade de mapear e disponibilizar, em tempo real, informações sobre os seguintes serviços essenciais:
+I – fontes de água potável;
+II – farmácias populares e unidades de saúde;
+III – banheiros públicos;
+IV – pontos de acesso gratuito à internet sem fio (
+wi-fi
+);
+V – locais com carregadores públicos para dispositivos móveis;
+Projeto de Lei 1057262 SEI 254.00361/2025-31 / pg. 1
+VI – paradas de transporte público com informações em tempo real;
+VII – bancos de alimentos e restaurantes populares;
+VIII – praças públicas equipadas com mobiliário urbano acessível; e
+IX – centros de atendimento social e assistência à população em situação de vulnerabilidade.
+Art. 2º 
+O Mapa do Bem Viver deve:
+I – possuir interface acessível, com opções de tradução para línguas estrangeiras e para a Língua Brasileira de
+Sinais;
+II – disponibilizar atualizações em tempo real, com colaboração de órgãos públicos;
+III – permitir filtros por tipo de serviço, localização e horário de funcionamento; e
+IV – ser integrada ao aplicativo 156+POA e a outros serviços digitais do Município.
+Art. 3º 
+A gestão do Mapa do Bem Viver ficará a cargo do Gabinete da Inovação, em parceria com:
+I – a Secretaria Municipal de Saúde;
+II – a Secretaria Municipal de Serviços Urbanos;
+III – a Secretaria Municipal da Inclusão e Desenvolvimento Humano; e
+IV – a Empresa Pública de Transporte e Circulação.
+Art. 4º 
+A implementação do Mapa do Bem Viver ocorrerá de forma gradual, com prioridade para regiões de maior
+vulnerabilidade social, conforme o Índice de Desenvolvimento Humano municipal.
+Art. 5º 
+O Executivo Municipal regulamentará esta Lei no prazo de 120 (cento e vinte) dias, contados da data de sua
+publicação, definindo:
+I – o cronograma de implantação;
+II – os mecanismos de manutenção e atualização do Mapa do Bem Viver; e
+III – as fontes de custeio, que poderão incluir recursos estaduais, federais, emendas parlamentares e dotações
+orçamentárias existentes.
+Art. 6º 
+As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias,
+sem impacto fiscal, mediante realocação de recursos existentes ou captação externa.
+Art. 7º
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Erick Dênil Machado Pimentel
+, 
+Vereador (a)
+, em 13/05/2026, às 16:49,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+1057262
+e o código CRC 
+BBD955A1
+.
+Referência:
+Processo nº 254.00361/2025-31
+SEI nº 1057262
+Projeto de Lei 1057262 SEI 254.00361/2025-31 / pg. 2

@@ -1,0 +1,114 @@
+Av. Loureiro da Silva, 255 
+- Bairro Centro Histórico, Porto Alegre/RS, CEP 90013-901
+Telefone: 
+- http://www.camarapoa.rs.gov.br/
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+O Alvará 
+Web
+já representa avanço tecnológico e de transparência no licenciamento municipal, permitindo
+consulta por diversos critérios, 
+download
+de dados e orientação via Sala do Empreendedor. No entanto, carece de
+maior funcionalidade participativa, como a exibição de datas de vistorias, a identificação de pendências e,
+principalmente, um canal cidadão para denúncias e 
+feedback
+.
+Este Projeto de Lei busca conceder caráter permanente ao sistema, institucionalizando-o e ampliando-o de
+forma democrática e participativa. Isso fortalece o controle social, evita retrocessos técnicos e torna a administração
+municipal mais eficiente e próxima da população.
+Ademais, cabe ressaltar que um programa, um 
+site
+ou uma página de rede social, que não é parte de uma
+política pública institucionalizada, podem ser revogados ou desfeitos a qualquer momento; portanto, tornar essa prática
+acessível e permanente garante a execução contínua da ferramenta de transparência e sua aplicação bem como devida
+atualização.
+Sala das Sessões, 5 de setembro de 2025.
+PROJETO DE LEI Nº 467/25
+Institui o Sistema Eletrônico Alvará
+Web
+como política pública municipal
+permanente.
+Art. 1º 
+Fica instituído o Sistema Eletrônico Alvará 
+Web
+como política pública municipal permanente.
+Parágrafo único.
+Para fins desta Lei, o Sistema Eletrônico Alvará 
+Web
+é aquele disponibilizado pelo
+Executivo Municipal em ferramenta oficial para consulta de Alvarás, incluindo filtros por número, endereço, atividade e
+nome e razão social.
+Art. 2º
+O Sistema Eletrônico Alvará 
+Web
+deverá garantir:
+I – a consulta dos alvarás ativos, com opção de 
+download
+por tipo de atividade, tais como comércio, serviço
+ou indústria;
+II – a exibição das datas de vistorias realizadas ou agendadas, disponibilizadas em campo próprio de
+visualização, bem como o andamento dado às denúncias ou vistorias realizadas;
+III – a identificação clara dos alvarás inativos sem baixa formal, com recomendação de regularização; e
+IV – os relatórios mensais das ações de fiscalização e de prevenção realizadas pela Diretoria de Vigilância
+em Saúde.
+Art. 3º 
+O Executivo Municipal deverá criar um canal eletrônico de participação cidadã relacionado ao
+Sistema Eletrônico Alvará 
+Web
+, para:
+I – protocolar denúncias sobre irregularidades ou descumprimentos nos locais licenciados;
+II – acompanhar o andamento das demandas e receber resposta em tempo razoável; e
+III – enviar sugestões de aperfeiçoamento do Sistema Eletrônico Alvará 
+Web
+.
+Art. 4º
+A plataforma para o Sistema Eletrônico Alvará 
+Web
+deverá:
+I – estimular a transparência ativa, a acessibilidade digital e a interoperabilidade com dados abertos;
+Projeto de Lei 0970298 SEI 265.00146/2025-29 / pg. 1
+II – utilizar linguagem clara e com visualização amigável; e
+III – apresentar 
+links
+para consulta e 
+downloads
+integrados à Sala do Empreendedor, à Vigilância em Saúde
+e à Diretoria-Geral de Fiscalização, contendo informações tais como dados, horários e telefone.
+Art. 5º 
+O Executivo Municipal poderá integrar os dados do Sistema Alvará 
+Web
+com o Portal Transparência
+Porto Alegre, o Dados Abertos POA, o 156
+web
+ou o sistema eletrônico do Serviço de Informações ao Cidadão (
+e
+-SIC).
+Art. 6º
+O Executivo Municipal regulamentará esta Lei no prazo de 120 (cento e vinte) dias, contados da
+data de sua publicação.
+Art. 7º 
+As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias
+próprias, suplementadas se necessário
+.
+Art. 8º
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Mariana Doernte Lescano
+, 
+Vereador (a)
+, em 29/09/2025, às 17:43,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+0970298
+e o código CRC 
+F44691C6
+.
+Referência:
+Processo nº 265.00146/2025-29
+SEI nº 0970298
+Projeto de Lei 0970298 SEI 265.00146/2025-29 / pg. 2

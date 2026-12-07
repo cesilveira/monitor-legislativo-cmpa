@@ -1,0 +1,114 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+O presente Projeto de Lei tem por finalidade instituir, no âmbito do transporte coletivo urbano de Porto
+Alegre, o Sistema Municipal de Botão de Alerta de Segurança, mecanismo destinado a permitir que motoristas
+comuniquem, de forma imediata e silenciosa, situações de risco ou suspeita de crimes ocorridos no interior dos
+veículos, garantindo maior proteção aos trabalhadores, usuários e ao patrimônio público e privado envolvido na
+prestação do serviço.
+A iniciativa encontra fundamento no histórico recente de enfrentamento aos delitos praticados no transporte
+coletivo da Capital. Entre os anos de 2015 e 2016, Porto Alegre enfrentou um cenário crítico de criminalidade, com
+número expressivo de roubos e agressões contra motoristas, cobradores e passageiros, situação que mobilizou
+empresários, trabalhadores, lideranças comunitárias e diversos órgãos públicos. Essa mobilização resultou na
+estruturação da Força Tarefa da Polícia Civil, que se consolidou, em 2018, com a criação da Delegacia Especializada de
+Repressão a Roubos no Transporte Coletivo, fato que representou um avanço significativo na repressão qualificada a
+esse tipo de crime.
+Os dados apresentados pelo Fórum Transporte Seguro evidenciam de forma incontestável que a cooperação
+entre Município, Estado, empresas operadoras e sociedade civil produziu resultados concretos. Em 2016, foram
+registradas 915 ocorrências de roubo no transporte coletivo; em 2025, esse número caiu para 55, demonstrando
+redução superior a 90% ao longo do período. A queda expressiva não apenas comprova a eficiência da ação integrada,
+como revela que a continuidade de políticas de prevenção, monitoramento e resposta rápida é fundamental para evitar
+a retomada da escalada criminosa vivenciada anos atrás.
+Apesar dos avanços, o motorista, que permanece na linha de frente, ainda se encontra exposto a riscos
+elevados e, muitas vezes, sem meios adequados para comunicar de forma discreta uma situação de perigo iminente. O
+botão de alerta de segurança surge como instrumento tecnológico simples, acessível e amplamente utilizado em outros
+setores, permitindo que a informação chegue com maior precisão e agilidade à Central de Operações, sem colocar o
+profissional ou os passageiros em risco. A partir da comunicação silenciosa, abre-se a possibilidade de respostas mais
+rápidas, coordenação entre órgãos de segurança e melhor aproveitamento dos recursos já existentes, como câmeras,
+geolocalização e equipes operacionais.
+Ressalte-se que o Projeto respeita rigorosamente os limites de iniciativa legislativa, ao impor obrigações
+apenas às concessionárias e permissionárias do serviço, que são responsáveis pela operação e pela adoção de
+equipamentos mínimos de segurança, sem interferir na estrutura administrativa do Poder Executivo. As medidas
+atribuídas à Secretaria Municipal de Mobilidade Urbana mantêm caráter meramente autorizativo, preservando a
+discricionariedade e a autonomia administrativa do Município. Da mesma forma, o texto prevê a possibilidade de
+celebração de convênios e instrumentos de cooperação, reconhecendo o papel indispensável da integração com a
+Brigada Militar, Guarda Civil Metropolitana, Polícia Civil, Delegacia Especializada e demais entidades que,
+historicamente, participam da proteção do transporte coletivo em Porto Alegre.
+A obrigatoriedade da instalação do dispositivo não gera impacto orçamentário ao Município, uma vez que
+recai exclusivamente sobre as empresas operadoras, que já possuem obrigações semelhantes em razão do serviço
+público delegado. Pelo contrário, a adoção do sistema proposto tende a gerar economia indireta, reduzindo danos
+patrimoniais, retrabalho operacional e litígios decorrentes de falhas de segurança.
+Por todas essas razões, o Projeto de Lei ora apresentado fortalece a política de segurança no transporte
+coletivo, atualiza o sistema de prevenção a ilícitos conforme as melhores práticas disponíveis e responde a uma
+necessidade real apontada por trabalhadores, usuários e órgãos de controle.
+Diante da relevância da matéria, da compatibilidade jurídica e do potencial impacto positivo na vida da
+população, solicita-se o apoio dos demais Parlamentares para sua aprovação.
+Sala das Sessões, 10 de dezembro de 2025.
+PROJETO DE LEI Nº 687/25
+Institui o Sistema Municipal de
+Botão de Alerta de Segurança no
+Transporte Coletivo e estabelece
+diretrizes para resposta a
+situações de risco no âmbito do
+transporte coletivo urbano
+.
+Projeto de Lei 1036427 SEI 362.00125/2025-97 / pg. 1
+Art. 1º
+Fica instituído o Sistema Municipal de Botão de Alerta de Segurança no Transporte Coletivo,
+destinado à comunicação imediata, pelo motorista, de situações de risco ou suspeita de ilícitos no interior dos veículos
+do sistema de transporte coletivo urbano.
+Parágrafo único.
+Para fins desta Lei, considera-se botão de alerta de segurança o dispositivo eletrônico de
+alerta silencioso, de acionamento exclusivo pelo motorista, integrado ao sistema de monitoramento operacional.
+Art. 2º
+Ficam as empresas concessionárias e permissionárias do serviço de transporte coletivo urbano
+obrigadas a instalar, em todos os veículos da frota em operação, o botão de alerta de que trata esta Lei, observadas as
+especificações técnicas definidas em regulamentação.
+Art. 3º
+O acionamento do botão de alerta de que trata esta Lei produzirá, conforme regulamentação e
+disponibilidade tecnológica:
+I – transmissão imediata do alerta à Central de Operações da Secretaria Municipal de Mobilidade Urbana
+(SMMU);
+II – envio da localização em tempo real do veículo;
+III – registro eletrônico do evento no sistema municipal de monitoramento; e
+IV – disponibilização das imagens internas captadas pelas câmeras de segurança ou fornecimento das
+imagens às autoridades competentes no menor prazo possível.
+Art. 4º 
+A Central de Operações da SMMU poderá, após o recebimento do alerta, adotar as seguintes
+providências, nos termos de regulamentação administrativa:
+I – realizar análise preliminar da situação comunicada;
+II – informar, quando necessário, a Brigada Militar, a Guarda Civil Metropolitana ou a Delegacia
+Especializada de Repressão a Roubos no Transporte Coletivo; e
+III – comunicar a empresa responsável pelo veículo para apoio operacional.
+Art. 5º
+O Executivo Municipal regulamentará esta Lei, definindo, no que couber, especificações técnicas,
+fluxos de comunicação, protocolos de atendimento, procedimentos de segurança, responsabilidades operacionais e
+formas de integração com os órgãos estaduais de segurança pública.
+Art. 6º
+O Executivo Municipal poderá celebrar convênios, termos de cooperação e instrumentos
+congêneres com órgãos estaduais, entidades representativas do setor de transporte, empresas operadoras e
+organizações da sociedade civil, com vistas à melhoria da segurança, da agilidade operacional e da resposta a
+ocorrências no transporte coletivo urbano.
+Art. 7º
+O descumprimento da obrigação prevista no art. 2º desta Lei sujeitará a concessionária ou
+permissionária às sanções previstas nos contratos de concessão e na legislação municipal aplicável.
+Art. 8º
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Carlo Carotenuto Filho
+, 
+Vereador (a)
+, em 24/02/2026, às 10:35,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+1036427
+e o código CRC 
+7836A4E1
+.
+Referência:
+Processo nº 362.00125/2025-97
+SEI nº 1036427
+Projeto de Lei 1036427 SEI 362.00125/2025-97 / pg. 2
