@@ -7,7 +7,7 @@
     { "casa": "cd", "sigla": "PL",  "numero": 1893, "ano": 2026, "nota": "Negociação coletiva e representação sindical dos servidores" },
     { "casa": "sf", "sigla": "PL",  "numero": 6099, "ano": 2026, "nota": "Verbas indenizatórias fora do teto (§ 11 do art. 37 da CF)" },
     { "casa": "cd", "sigla": "PL",  "numero": 3544, "ano": 2025, "nota": "Honorários de sucumbência da União como recurso público" },
-    { "casa": "cd", "sigla": "PL",  "numero": 2318, "ano": 2026, "nota": "Honorários de sucumbência (apensado ao PL 3544/2025)" }
+    { "casa": "cd", "sigla": "PL",  "numero": 2318, "ano": 2026, "nota": "Proposta associada a Van Hattem – acaba com os honorários de sucumbência (apensado ao PL 3544/2025)" }
   ],
   "tipos_cd": ["PEC", "PLP", "PL", "PDL", "MPV", "PLV"],
   "tipos_sf": ["PEC", "PLP", "PL", "PLS", "PDL", "MPV", "PLV", "PLN"],
