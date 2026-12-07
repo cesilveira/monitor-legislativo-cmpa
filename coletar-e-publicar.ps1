@@ -2,6 +2,10 @@
 # que republica o painel online (https://cesilveira.github.io/monitor-legislativo-cmpa/).
 # O site da Câmara não aceita conexões dos servidores do GitHub, por isso a coleta é feita aqui.
 # Uso: powershell -ExecutionPolicy Bypass -File coletar-e-publicar.ps1
+#
+# Sem opções, roda em duas etapas, publicando ao fim de cada uma:
+#   1) leitura dos processos (~20 min)  -> painel atualizado
+#   2) extração dos textos integrais pendentes (pode demorar) -> painel atualizado de novo
 param([switch]$SemEnviar, [switch]$SemTextos, [switch]$SoTextos)
 
 $ErrorActionPreference = 'Continue'
@@ -14,32 +18,45 @@ function Registrar([string]$m) { $l = "[{0:HH:mm:ss}] {1}" -f (Get-Date), $m; Wr
 $git = Get-Command git -ErrorAction SilentlyContinue
 if (-not $git) { Registrar 'git não encontrado: a coleta será feita, mas não enviada ao GitHub.'; $SemEnviar = $true }
 
+function Enviar([string]$rotulo) {
+  if ($SemEnviar) { Registrar "$rotulo concluída (sem envio ao GitHub)."; return $true }
+  git add dados 2>&1 | Out-Null
+  git diff --cached --quiet
+  if ($LASTEXITCODE -eq 0) { Registrar "$rotulo – sem alterações a enviar."; return $true }
+  $data = '{0:dd/MM/yyyy}' -f (Get-Date)
+  git commit -q -m "$rotulo de $data" 2>&1 | Out-Null
+  for ($tent = 1; $tent -le 3; $tent++) {
+    $o = git push -q 2>&1
+    if ($LASTEXITCODE -eq 0) { Registrar "$rotulo enviada ao GitHub; o painel online será republicado em alguns minutos."; return $true }
+    Registrar "Falha ao enviar (tentativa $tent): $o"
+    git pull --rebase -q 2>&1 | Out-Null
+    Start-Sleep -Seconds 20
+  }
+  Registrar 'Não foi possível enviar ao GitHub. Os dados ficaram salvos localmente e serão enviados na próxima execução.'
+  return $false
+}
+
+function Executar([string[]]$opcoes) {
+  & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'coletor\coletor.ps1') @opcoes
+  return $LASTEXITCODE
+}
+
 if (-not $SemEnviar) {
   Registrar 'Atualizando cópia local (git pull)...'
   $o = git pull --rebase --autostash -q 2>&1; if ($LASTEXITCODE -ne 0) { Registrar "Aviso no git pull: $o" }
 }
 
-Registrar 'Coletando dados da Câmara...'
-$args2 = @(); if ($SemTextos) { $args2 += '-SemTextos' }; if ($SoTextos) { $args2 += '-SoTextos' }
-& powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'coletor\coletor.ps1') @args2
-$codigo = $LASTEXITCODE
-if ($codigo -ne 0) { Registrar "A coleta terminou com erro (código $codigo). Nada foi enviado."; exit $codigo }
-
-if ($SemEnviar) { Registrar 'Coleta concluída (sem envio ao GitHub).'; exit 0 }
-
-git add dados 2>&1 | Out-Null
-git diff --cached --quiet
-if ($LASTEXITCODE -eq 0) { Registrar 'Sem alterações a enviar.'; exit 0 }
-$data = '{0:dd/MM/yyyy}' -f (Get-Date)
-git commit -q -m "Coleta de $data" 2>&1 | Out-Null
-$tent = 0
-do {
-  $tent++
-  $o = git push -q 2>&1
-  if ($LASTEXITCODE -eq 0) { Registrar 'Dados enviados ao GitHub; o painel online será republicado em alguns minutos.'; exit 0 }
-  Registrar "Falha ao enviar (tentativa $tent): $o"
-  git pull --rebase -q 2>&1 | Out-Null
-  Start-Sleep -Seconds 20
-} while ($tent -lt 3)
-Registrar 'Não foi possível enviar ao GitHub. Os dados ficaram salvos localmente e serão enviados na próxima execução.'
-exit 1
+$ok = $true
+if (-not $SoTextos) {
+  Registrar 'Etapa 1: lendo os processos no site da Câmara...'
+  $codigo = Executar @('-SemTextos')
+  if ($codigo -ne 0) { Registrar "A coleta terminou com erro (código $codigo). Nada foi enviado."; exit $codigo }
+  $ok = (Enviar 'Coleta') -and $ok
+}
+if (-not $SemTextos) {
+  Registrar 'Etapa 2: extraindo os textos integrais pendentes...'
+  $codigo = Executar @('-SoTextos')
+  if ($codigo -ne 0) { Registrar "A extração de textos terminou com erro (código $codigo)." ; exit $codigo }
+  $ok = (Enviar 'Textos') -and $ok
+}
+if ($ok) { exit 0 } else { exit 1 }
