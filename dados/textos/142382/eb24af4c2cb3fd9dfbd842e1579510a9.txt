@@ -1,0 +1,96 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+Este Projeto de Lei Complementar nasce de uma constatação simples: o Município de Porto Alegre cobra do contribuinte inadimplente juros que podem ser até seis vezes superiores
+aos que a União cobra de seus próprios devedores, com base em um dispositivo que o próprio Supremo Tribunal Federal (STF) acaba de declarar inconstitucional para todos os municípios do
+País.
+Em 25 de fevereiro de 2026, o Plenário do Supremo Tribunal Federal, por unanimidade, fixou a seguinte tese de repercussão geral no julgamento do 
+RE 1.346.152
+(
+Tema 1.217
+), de
+relatoria da Ministra Cármen Lúcia:
+(...) os municípios não podem adotar índices de correção monetária e taxas de juros de mora incidentes sobre seus créditos fiscais em percentuais que superem a taxa Selic, praticada pela União
+para os mesmos fins.
+O fundamento constitucional é preciso: a regulamentação da taxa Selic é matéria de competência concorrente entre União, Estados e Distrito Federal (art. 24, inc. I, da Constituição
+Federal), cujo sistema de mercado da dívida pública não admite índices privilegiados para créditos tributários municipais em regime paralelo e distinto daquele praticado pela União. A
+Constituição, diferentemente do que ocorre com os Estados e o Distrito Federal, não atribui aos municípios competência legislativa concorrente sobre a matéria, sendo inviável invocá-la como
+interesse local (art. 30, inc. I, da CF). O STF foi explícito: o argumento de autonomia municipal não prospera nesse campo.
+O 
+§ 3º do art. 69-A da Lei Complementar nº 7, de 7 de dezembro de 1973
+, ao impor o piso de 1% ao mês (12% ao ano) para os juros de mora, contraria frontalmente essa tese
+vinculante. O dispositivo é inconstitucional. Mantê-lo em vigor não é uma opção: cada cobrança realizada com base nele, em percentual superior à Selic vigente, é passível de impugnação
+judicial com efeito vinculante, gerando passivo crescente para o erário municipal. A pergunta não é se o referido § 3º deverá ser revogado, mas quando e de que modo isso ocorrerá, por decisão
+proativa desta Casa ou por força do Poder Judiciário.
+O mesmo raciocínio se aplica ao 
+§ 2º
+do art. 69-A da Lei Complementar nº 7, de 1973, que “trava” em 1% fixo o percentual do mês de pagamento, independentemente do nível da
+Selic. Nos períodos em que a Selic se situa abaixo desse patamar, como ocorreu de forma sustentada entre 2020 e 2022, quando a taxa chegou à mínima histórica de 2% ao ano, o pagador de
+impostos, que regulariza sua dívida no próprio mês do vencimento, paga juros até seis vezes maiores do que pagaria à União. A alteração proposta elimina essa distorção: o percentual fixo de
+1% somente se aplica quando a Selic efetivamente superar esse nível.
+O STF, no próprio acórdão do Tema 1.217, qualificou como “injustificável” a prática que ocorria no Município de São Paulo, situação que também persiste em Porto Alegre, conforme
+demonstra o trecho da decisão abaixo destacado:
+Injustificável, portanto, a adoção, pelo Município de São Paulo, de índice de correção diverso e superior ao da taxa Selic praticada pela União e pelo respectivo Estado, menos ainda quando
+acumulado a juros moratórios de 1% ao mês, ao arrepio não apenas da legislação federal como também da estadual aplicável, observadas as competências definidas no inc. I do art. 24 da
+Constituição da República.
+(...)
+Observado o decidido no Tema 1.062, quanto aos índices de correção monetária e às taxas de juros de mora aplicáveis a créditos fiscais, por se tratar de matéria financeira devidamente regulada
+pela União, nos termos da Emenda Constitucional nº 113/2021, os demais entes somente podem exercer validamente sua competência suplementar nos limites estabelecidos pela legislação
+federal.
+O ponto de partida legal também confirma a inconstitucionalidade: o art. 161, § 1º, do Código Tributário Nacional, fixa os juros de mora em 1% ao mês apenas como regra supletiva,
+aplicável na ausência de lei específica. A União afastou esse percentual ao adotar a Selic (Lei Federal nº 9.250, de 26 de dezembro de 1995, e Lei Federal nº 9.430, de 27 de dezembro de 1996).
+O Município de Porto Alegre fez o mesmo ao adotar a Selic no 
+caput
+do art. 69-A
+da Lei Complementar nº 7, de 1973
+; seu § 3º contraria não apenas a Constituição e a jurisprudência do STF,
+mas também a própria escolha legislativa já realizada pelo Município.
+Há, ainda, uma contradição que não pode ser ignorada: o mesmo Município que exige do cidadão inadimplente juros de 1% ao mês, mesmo quando a Selic está em 0,17%, não paga
+essa taxa a seus próprios fornecedores e credores nos períodos de juros baixos, demonstrando que cobra aquilo que não suporta pagar. Essa assimetria é incompatível com qualquer noção de
+boa-fé na relação entre o Poder Público e o pagador de impostos.
+A aprovação deste Projeto de Lei Complementar é um ato de respeito ao empreendedor e ao cidadão porto-alegrense – e também de responsabilidade institucional. Adequar a Lei
+Complementar nº 7, de 1973, à Constituição e à jurisprudência vinculante do STF é dever desta Casa. Significa dizer que Porto Alegre não espera ser condenada para fazer o certo: age com
+transparência, respeita o bolso de quem trabalha e produz nesta Cidade, e trata o contribuinte com a mesma Selic que o governo federal pratica.
+Sala das Sessões, 14 de maio de 2026.
+PROJETO DE LEI COMPLEMENTAR Nº 019/26
+Altera o § 2º e revoga o § 3º do art. 69-A, todos da Lei Complementar nº 7, de 7 de dezembro de 1973, que institui e disciplina os tributos de
+competência do Município, estabelecendo que o 
+percentual de juros de mora relativo ao mês em que o pagamento estiver sendo efetuado será
+de 1% (um por cento) quando a taxa Selic superar esse patamar e, nos demais casos, aplica-se integralmente a taxa Selic vigente, e revogando
+o mínimo de 1% (um por cento) para juros de mora.
+Art. 1º 
+Fica alterado o § 2º do art. 69-A da Lei Complementar nº 7, de 7 de dezembro de 1973, conforme segue:
+“Art. 69-A
+...........................................................................................................................................................................................................................................................................................................................................................................................................................................
+..........................................................................................................................................................................................................................................................................................................................................................................
+§ 2º O percentual de juros de mora relativo ao mês em que o pagamento estiver sendo efetuado será de 1% (um por cento) quando a taxa Selic prevista no 
+caput
+superar esse
+patamar e, nos demais casos, aplica-se integralmente a taxa Selic vigente.” (NR)
+Art. 2º
+Esta Lei Complementar entra em vigor na data de sua publicação.
+Art. 3º
+Fica revogado o § 3º do art. 69-A da Lei Complementar nº 7, de 7 de dezembro de 1973.
+Documento assinado eletronicamente por 
+Ramiro Stallbaum Rosario
+, 
+Vereador
+, em 08/06/2026, às 16:52, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida
+Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+Documento assinado eletronicamente por 
+Tiago Jose Albrecht
+, 
+Vereador
+, em 08/06/2026, às 17:46, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória
+nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código verificador 
+1093159
+e o código CRC 
+143477AD
+.
+Referência:
+Processo nº 197.00066/2026-41
+SEI nº 1093159
+Projeto de Lei 1093159 SEI 197.00066/2026-41 / pg. 1
+Projeto de Lei 1093159 SEI 197.00066/2026-41 / pg. 2

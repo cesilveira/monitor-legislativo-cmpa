@@ -1,0 +1,50 @@
+Prefeitura Municipal de Porto Alegre
+COMPANHIA DE PROCESSAMENTO DE DADOS
+DO MUNICÍPIO DE PORTO ALEGRE - PROCEMPA
+ORÇAMENTO DE INVESTIMENTOS
+2027
+Art. 165, § 5º, inc.II da CF e Art. 118, inc. I da LOM
+Secretaria Municipal de Planejamento e Gestão - SMPG
+Adendo VI, à portaria SOF nº15 de 26/06/78
+Lei nº 4320/64 - Anexo 6
+Em R$ 1,00
+Órgão: 10000 - COMPANHIA DE PROCESSAMENTO DE DADOS DO MUNICÍPIO DE PORTO ALEGRE
+Unidade Orçamentária: 10000 - COMPANHIA DE PROCESSAMENTO DE DADOS DO MUNICÍPIO DE PORTO ALEGRE
+Classificação 
+Institucional e Funcional
+04.0000.0000 ADMINISTRAÇÃO 11.080.000 11.080.000 
+04.0122.0186 MAIS GESTÃO, MAIS RESULTADO 11.080.000 11.080.000 
+04.0122.0186.1842 500.000 500.000 
+- 
+44.90.00.00 INVESTIMENTOS 500.000 500.000 
+04.0122.0186.1845 Conectividade livre em locais periféricos ou de grande circulação da cidade. 10.580.000 10.580.000 
+Disponibilização de infraestrutura adequada para suportar crescimento dos novos sistemas e tecnologias implementadas.
+44.90.00.00 INVESTIMENTOS 10.580.000 10.580.000 
+04.0126.0186.1769 Soluções inovadoras na gestão pública com novos modelos de IA 45.400.000 45.400.000 
+44.90.00.00 INVESTIMENTOS 45.400.000 45.400.000 
+TOTAL 55.980.000 - 55.980.000 
+Soluções e Ferramentas de Segurança e Antivírus para Datacenter; VDI; Switches SAN + Software de Gerenciamento; Site DR - 
+Datacenter Redundante (equipamentos) e No-breaks; e Servidores com GPU (IA), Multiuso e Tape Library
+Inovação aberta com o OpenLab - Programa de Inovação Aberta da Procempa
+3º Ciclo do OpenLab com Startups
+Backbone; Switches LAN e Distribuição; Rádio Enlace; MBS/MCBS para Radiocomunicação; POP Protect; 
+Starlink; Gateway de Servidores Telefonia; Baterias Centrais Telefônica, Câmeras e Rádios Wifi.
+PROGRAMA DE TRABALHO
+Especificação
+Operações 
+Especiais
+Projetos Atividades Total
+3
+Em R$ 1,00
+Órgão: 10000 - COMPANHIA DE PROCESSAMENTO DE DADOS DO MUNICÍPIO DE PORTO ALEGRE
+Unidade Orçamentária: 10000 - COMPANHIA DE PROCESSAMENTO DE DADOS DO MUNICÍPIO DE PORTO ALEGRE
+Classificação Modalidade Natureza Categoria
+Econômica de Aplicação da Despesa Econômica
+4.0.00.00 Despesas de Capital
+55.980.000 
+4.4.00.00 Investimentos 55.980.000 
+4.4.90.00 Aplicações Diretas 55.980.000 
+TOTAL 55.980.000 
+NATUREZA DA DESPESA
+Especificação
+4

@@ -1,0 +1,82 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+Porto Alegre vive uma grave crise no transporte coletivo, com apenas 12% da população satisfeita com o
+serviço, conforme dados do IBGE (2022). Os problemas mais frequentes – superlotação (68% das reclamações), atrasos
+(57%) e falta de acessibilidade (42%) – afetam principalmente os trabalhadores de baixa renda, que representam 73% dos
+usuários (Dieese, 2023). Essa situação é agravada pela ausência de canais eficazes de participação social, tornando urgente
+a criação de mecanismos que permitam o diálogo direto entre o poder público e a população.
+O atual modelo de gestão do transporte não incorpora adequadamente as demandas dos usuários. Pesquisa do
+Observatório POA (2023) revela que 84% dos porto-alegrenses nunca foram consultados sobre mudanças em linhas ou
+tarifas. Esse déficit participativo explica, em parte, o fracasso de intervenções recentes, como o reajuste tarifário de 2023.
+Experiências em outras cidades, como Curitiba, onde consultas digitais reduziram em 35% as reclamações (URBS, 2022),
+demonstram que a participação direta melhora significativamente a eficácia das políticas públicas de mobilidade.
+Apesar de 92% da população ter acesso a celulares com internet (IBGE, 2022), as ferramentas existentes de
+participação são fragmentadas e pouco divulgadas. A integração ao aplicativo 156+POA, já utilizado por 58% dos cidadãos
+para solicitar serviços municipais (Prefeitura de Porto Alegre, 2023), garante alcance imediato, sem custos adicionais. Essa
+estratégia é particularmente relevante para incluir jovens de 18 a 29 anos, que representam 41% dos usuários de ônibus
+(IPEA, 2023) e são os maiores usuários de plataformas digitais.
+A ineficiência do transporte coletivo tem impactos econômicos significativos, custando R$ 2,3 bilhões por ano
+em perda de produtividade na Região Metropolitana (FEE, 2023). Trabalhadores gastam, em média, 19 dias por ano apenas
+em deslocamentos (Pesquisa OD/EPTC, 2022).
+Sistemas participativos como o proposto já reduziram em 25% o tempo de deslocamento em cidades de porte
+similar (ANTP, 2021), além de aumentar em 40% a confiança nas políticas públicas (IPEA, 2022). Este Projeto de Lei se
+alinha ao 
+Plano Diretor de Mobilidade (Lei nº 951, de 17 de agosto de 2022),
+que prevê “participação popular permanente”.
+Casos como o “Bonde Ideias”, em Lisboa, e o “Movimento Passe Livre”, em São Paulo, comprovam que consultas digitais
+aumentam a adesão a mudanças em 82% (URBS, 2022) e reduzem custos com reformas desnecessárias (FGV, 2021).
+Em Porto Alegre, a medida pode reverter o atual cenário em que 6 em cada 10 usuários consideram abandonar
+o transporte público (Observatório POA, 2023), representando um avanço crucial na democratização das políticas de
+mobilidade urbana.
+Sala das Sessões, 12 de janeiro de 2026.
+PROJETO DE LEI Nº 018/26
+Institui a Consulta Pública Digital Participativa do Transporte Coletivo de Porto
+Alegre.
+Projeto de Lei 1057293 SEI 254.00357/2025-72 / pg. 1
+Art. 1º 
+Fica instituída a Consulta Pública Digital Participativa do Transporte Coletivo de Porto Alegre, com os
+seguintes objetivos:
+I – coletar sugestões, críticas e demandas dos usuários sobre rotas, tarifas, horários, frota e qualidade do serviço;
+II – permitir avaliações em tempo real por linha, horário e terminal; e
+III – subsidiar a revisão de contratos e o planejamento estratégico do transporte coletivo.
+Art. 2º 
+A Consulta Pública de que trata esta Lei deverá:
+I – estar integrada ao aplicativo 156+POA, de modo a garantir amplo acesso à população;
+II – oferecer as seguintes funcionalidades:
+a) mapeamento colaborativo de problemas estruturais, como pontos de ônibus danificados ou falta de acessibilidade;
+b) sistema de votação para priorização de melhorias, como novas linhas e ajustes de horários; e
+c) consultas prévias obrigatórias sobre mudanças tarifárias e alterações de itinerários; e
+III – garantir o sigilo dos dados pessoais, com opção de cadastro anônimo para avaliações.
+Art. 3º
+Compete à Secretaria Municipal de Mobilidade Urbana (SMMU):
+I – divulgar relatórios semestrais com análises das demandas no Portal da Transparência;
+II – responder formalmente às solicitações com mais de 1.000 (um mil) apoios no prazo de 30 (trinta) dias; e
+III – realizar audiências públicas presenciais semestrais para prestação de contas.
+Art. 4º
+As despesas decorrentes desta Lei serão custeadas por:
+I – dotações orçamentárias da SMMU; e
+II – parcerias com instituições públicas e privadas para desenvolvimento e análise de dados.
+Art. 5º 
+O Executivo Municipal regulamentará esta Lei no prazo de 90 (noventa) dias, contados da data de sua
+publicação.
+Art. 6º
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Erick Dênil Machado Pimentel
+, 
+Vereador (a)
+, em 06/05/2026, às 18:58,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+1057293
+e o código CRC 
+BCE81D0D
+.
+Referência:
+Processo nº 254.00357/2025-72
+SEI nº 1057293
+Projeto de Lei 1057293 SEI 254.00357/2025-72 / pg. 2

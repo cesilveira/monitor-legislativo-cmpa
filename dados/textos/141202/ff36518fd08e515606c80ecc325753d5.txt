@@ -1,0 +1,107 @@
+Av. Loureiro da Silva, 255 
+- Bairro Centro Histórico, Porto Alegre/RS, CEP 90013-901
+Telefone: 
+- http://www.camarapoa.rs.gov.br/
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+O presente Projeto de Lei surge como resposta a uma necessidade urgente de transparência e eficiência no
+sistema de transporte coletivo de Porto Alegre, que atende diariamente 1,3 milhão de usuários (EPTC, 2023) e consome
+28% do orçamento municipal em subsídios (Prefeitura, 2024). A iniciativa se baseia em dados concretos e em
+experiências bem sucedidas de outras capitais, demonstrando que a divulgação regular de informações operacionais
+traz benefícios tanto para a gestão pública quanto para a população.
+Pesquisa realizada pelo IPLAN em 2023 revelou que 86% dos usuários não confiam nas informações oficiais
+sobre atrasos e avarias no sistema. Essa desconfiança poderia ser reduzida com a implementação de um portal de
+transparência como o proposto, seguindo o que determina a Lei Federal nº 12.527, de 18 de novembro de 2011 – Lei de
+Acesso à Informação. Experiências em outras cidades comprovam a eficácia desse modelo: em Curitiba, a implantação
+de sistema similar resultou em redução de 40% nas reclamações (URBS, 2022).
+Os problemas operacionais do sistema são evidentes. Dados do Observatório POA Urbana (2024) mostram
+que 47% das linhas sofrem com superlotação nos horários de pico. O próprio Relatório da EPTC de 2023 aponta que
+15% dos atrasos são causados por avarias mecânicas, mas atualmente não há divulgação das causas específicas desses
+problemas.
+A publicação regular dessas informações, como proposto no art 1º, permitiria ações mais direcionadas para
+melhorar o serviço, seguindo o exemplo de cidades como São Paulo e Belo Horizonte, que utilizam rankings
+comparativos para priorizar investimentos. O Projeto também fortalece o controle social. A experiência do Grande
+Recife Consórcio (2023) demonstrou que a possibilidade de denúncias com comprovação visual aumentou em 62% a
+resolução de problemas. Além disso, a disponibilização de dados em formato aberto, conforme o art 2º, pode estimular
+universidades e 
+startups 
+a desenvolverem soluções inovadoras, como ocorreu em Florianópolis com o aplicativo
+“BusAnalytics” (2023). É importante destacar que a falta de fiscalização adequada já custou aos cofres públicos R$ 12,7
+milhões por ano em multas não aplicadas (TCE-RS, 2022).
+O Projeto de Lei foi elaborado para ser viável e não onerar o poder público. O portal utilizará a
+infraestrutura existente da EPTC. As empresas concessionárias já possuem os dados solicitados, precisando apenas
+padronizar sua entrega. Os prazos estabelecidos (90 dias para implementação) seguem modelo já testado em Belém e
+são considerados realistas por especialistas.
+Esta proposta representa um avanço significativo na gestão do transporte público da capital, alinhando
+Porto Alegre às melhores práticas nacionais. Ao garantir transparência e acesso à informação, o Projeto fortalece o
+controle social, permite melhor gestão dos recursos públicos e, principalmente, dá aos usuários o direito de
+acompanhar a qualidade do serviço que utilizam diariamente.
+Sala das Sessões, 25 de abril de 2025.
+PROJETO DE LEI Nº 253/25
+Institui o Relatório Bimestral de Qualidade do
+Transporte Coletivo e o Portal da
+Transparência do Transporte Coletivo.
+Art. 1º
+Ficam instituídos o Relatório Bimestral de Qualidade do Transporte Coletivo e o Portal da
+Transparência do Transporte Coletivo no Município de Porto Alegre.
+Art. 2º
+O Relatório Bimestral de Qualidade do Transporte Coletivo conterá as seguintes informações:
+I – número de avarias mecânicas por linha, com causa e tempo médio de reparo;
+Projeto de Lei 0906675 SEI 254.00358/2025-17 / pg. 1
+II – índices de superlotação por horário, segmentados por terminais;
+III – percentual de pontualidade, com comparativo entre horários programados e realizados;
+IV – ranking das 10 (dez) linhas com maior número de irregularidades; e
+V – histórico comparativo bimestral e anual.
+Art. 3º
+O Relatório de que trata esta Lei será divulgado no Portal da Transparência do Transporte Coletivo,
+que deverá conter:
+I – visualização interativa, com mapas de calor, gráficos e filtros por bairro;
+II – formulário para denúncias com opção para 
+upload
+de fotos e vídeos;
+III – dados brutos em formatos abertos, como 
+Comma Separated Values 
+(CSV) e 
+JavaScript Object Notation
+(JSON); e
+IV – ferramentas de acessibilidade.
+Art. 4º
+O Relatório de que trata esta Lei será publicado até o 5º (quinto) dia útil do mês subsequente ao
+bimestre avaliado, em versão simplificada, para o público em geral, e em versão técnica, para os órgãos de controle.
+Parágrafo único.
+O Executivo Municipal determinará o órgão ou a entidade responsável por realizar e
+divulgar o Relatório.
+Art. 5º
+O Relatório de que trata esta Lei será produzido utilizando-se a coleta de dados de sistemas de
+monitoramento e rastreamento, denúncias realizadas por meio do Portal e auditorias técnicas semestrais
+independentes.
+Art. 6º
+As concessionárias de serviço público de transporte coletivo deverão fornecer os dados pertinentes
+ao relatório de que trata esta Lei à Empresa Pública de Transporte e Circulação (EPTC) quando solicitadas, em até 48h
+(quarenta e oito horas) e em formato digital padronizado.
+Art. 7º 
+O Executivo Municipal regulamentará esta Lei em 60 (sessenta) dias, com participação social.
+Art. 8º
+As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias
+próprias.
+Art. 9º
+Esta Lei entra em vigor em 90 (noventa) dias, contados da data da sua publicação.
+Documento assinado eletronicamente por 
+Erick Dênil Machado Pimentel
+, 
+Vereador (a)
+, em 09/06/2025, às
+11:03, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e
+nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+0906675
+e o código CRC 
+15929CA3
+.
+Referência:
+Processo nº 254.00358/2025-17
+SEI nº 0906675
+Projeto de Lei 0906675 SEI 254.00358/2025-17 / pg. 2

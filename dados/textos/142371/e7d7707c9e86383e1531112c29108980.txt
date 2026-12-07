@@ -1,0 +1,174 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+O presente Projeto de Lei tem por objetivo atualizar a redação do 
+caput
+e do inciso II do parágrafo único do
+art. 1º da Lei Municipal nº 13.468, de 11 de maio de 2023, a qual estabelece a obrigatoriedade de realização de triagem
+precoce de sintomas do Transtorno do Espectro Autista (TEA) em crianças nascidas em clínicas, maternidades e
+hospitais públicos ou conveniados ao Sistema Único de Saúde (SUS) no Município de Porto Alegre.
+A proposta consiste em três alterações: 1) retira a especificação sobre o local de nascimento da criança; 2)
+amplia a gama de instituições de saúde aptas a realizar a triagem; e 3) substitui o questionário 
+Modified Checklist for
+Autism in Toddlers
+(M-CHAT) pela sua versão atualizada 
+Modified Checklist for Autism in Toddlers, Revised
+(M-CHAT-
+R).
+A primeira alteração tem como objetivo deixar expresso que o acesso à triagem precoce para sinais do TEA
+é garantido a toda criança compreendida na faixa etária prevista, independentemente do local de nascimento. O texto
+da Lei nº 13.468/2023, ao mencionar a realização da triagem em crianças “nascidas em clínicas, maternidades e
+hospitais públicos ou conveniados ao Sistema Único de Saúde (SUS)”, pode induzir à interpretação restritiva de que
+apenas crianças nascidas nesses estabelecimentos teriam acesso ao procedimento. Não importa o local do nascimento.
+A criança pode ter nascido em qualquer situação – como hospital público, privado ou em casa. O M-CHAT não é
+realizado no dia do nascimento, e sim após 16 meses do nascimento. A presente Proposição, desta forma, busca conferir
+maior clareza e efetividade à norma, deixando expresso que toda criança compreendida na faixa etária prevista terá
+direito à realização da triagem precoce para sinais do TEA, independentemente do local de nascimento, desde que
+atendida pela rede pública municipal de saúde ou por instituições conveniadas ao SUS. Com isso, assegura-se maior
+alcance à política pública de rastreamento precoce, ampliando o acesso aos instrumentos de triagem e fortalecendo a
+identificação antecipada de crianças em risco para encaminhamento à avaliação especializada e ao acompanhamento
+multidisciplinar. Portanto, essa parte será suprimida com a nova proposta de redação da Lei.
+A segunda alteração é sobre o local onde é realizada a triagem. O texto original especificava: “clínicas,
+maternidades e hospitais públicos ou conveniados ao Sistema Único de Saúde (SUS) no Município de Porto Alegre”. O
+M-CHAT é um instrumento, que geralmente, é utilizado nas consultas com pediatras nas unidades de saúde, e não
+somente em hospitais. Então, a nova redação propõe deixar o texto mais amplo: “em toda a rede de saúde pública do
+município e nas instituições de saúde conveniadas ao Sistema Único de Saúde (SUS) do Município de Porto Alegre”.
+E a terceira alteração trata da substituição do questionário M-CHAT, previsto na legislação vigente, pelo
+questionário M-CHAT-R, instrumento revisado e cientificamente superior, bem como da mudança da faixa etária de
+aplicação, que passa a compreender crianças de 16 (dezesseis) a 30 (trinta) meses. O M-CHAT-R é instrumento
+atualmente reconhecido como mais moderno, preciso e recomendado pelas entidades de referência na área da saúde
+infantil.
+O questionário M-CHAT foi desenvolvido em 1999 pelas pesquisadoras Diana Robins, Deborah Fein e
+Marianne Barton, como extensão do instrumento CHAT, criado em 1992. Composto por 23 itens dicotômicos (sim/não),
+ele representou, à época, um avanço significativo na triagem populacional do TEA.
+No entanto, ao longo dos anos de aplicação clínica, estudos demonstraram limitações relevantes do
+instrumento original: alta taxa de falsos positivos, comprometendo a eficiência do encaminhamento para diagnóstico;
+ausência de estratificação de risco; e falta de mecanismo de confirmação das respostas parentais.
+Em 2009, as mesmas autoras publicaram a versão revisada, o M-CHAT-R, incorporando os aprendizados de
+uma década de pesquisa com o instrumento original. As principais inovações da versão revisada são:
+a) redução e refinamento dos itens: o número de questões foi reduzido de 23 para 20, com a exclusão de
+itens de baixo valor preditivo e o aprimoramento da formulação dos itens mantidos, resultando em maior especificidade
+diagnóstica;
+b) triagem em dois estágios: o M-CHAT-R pode ser complementado por uma Entrevista de Seguimento
+(Follow-Up – M-CHAT-R/F), aplicada pelo profissional de saúde nos casos de resultado positivo, o que reduz
+substancialmente a taxa de falsos positivos e melhora o valor preditivo positivo do instrumento;
+c) estratificação do risco: a versão revisada introduz níveis de risco (baixo, médio e alto), permitindo ao
+profissional de saúde diferenciar os casos que demandam encaminhamento imediato para diagnóstico daqueles que
+requerem reavaliação. Pontuações entre 8 e 20 pontos indicam alto risco e dispensam a entrevista de seguimento,
+possibilitando encaminhamento direto;
+d) ampliação da faixa etária: o M-CHAT-R é validado para aplicação em crianças de 16 a 30 meses – e
+clinicamente recomendado até os 36 meses –, permitindo a identificação do risco em idades ainda mais precoces do que
+o instrumento anterior; e
+e) maior acurácia: estudos de validação demonstram sensibilidade superior à versão original, com
+menor número de crianças com TEA não identificadas pelo instrumento.
+O M-CHAT-R representa uma evolução técnica em relação à versão anterior do instrumento. Enquanto a
+primeira possuía 23 perguntas, a versão revisada passou a contar com 20 questões, utilizando linguagem mais clara e
+Projeto de Lei 1091619 SEI 215.00085/2026-21 / pg. 1
+acessível aos pais e cuidadores, além de incorporar uma etapa estruturada de entrevista de seguimento (
+Follow-Up
+),
+destinada aos casos classificados inicialmente como risco moderado.
+O instrumento funciona em duas etapas. A primeira consiste em um questionário simples, de respostas
+“sim” ou “não”, preenchido pelos pais ou responsáveis pela criança, com duração aproximada de cinco minutos. A
+segunda etapa, denominada 
+Follow-Up
+, é aplicada quando o resultado inicial aponta sinais moderados de risco para
+TEA, permitindo aprofundar respostas consideradas inconclusivas ou preocupantes, reduzindo falsos positivos e
+qualificando o encaminhamento clínico.
+Importa destacar, contudo, que o M-CHAT-R não constitui instrumento diagnóstico de Transtorno do
+Espectro Autista, mas sim ferramenta de triagem e rastreamento, destinada a indicar a necessidade de avaliação
+especializada. Sua aplicação possibilita que crianças com sinais sugestivos de TEA sejam encaminhadas mais
+rapidamente para acompanhamento multiprofissional, favorecendo intervenções precoces, fator amplamente
+reconhecido pela literatura científica como determinante para o desenvolvimento infantil.
+Resultados alterados no questionário não implicam, por si só, diagnóstico de TEA, assim como resultados de
+baixo risco não afastam completamente a possibilidade de sua presença. Por essa razão, sua interpretação deve ocorrer
+sempre em conjunto com a avaliação clínica. O diagnóstico de TEA exige abordagem abrangente, incluindo avaliação
+clínica, observação comportamental, entrevista com a família, análise do desenvolvimento e, frequentemente, avaliação
+multiprofissional.
+Um aspecto de especial relevância para a adoção do M-CHAT-R na legislação municipal é a existência de
+versão validada para o português brasileiro. Em 2022, pesquisadores publicaram estudo de tradução e validação
+transcultural do M-CHAT-R/F para o Brasil, demonstrando sensibilidade de 88,2% para ponto de corte acima de 2
+pontos, com aprovação de especialistas em autismo infantil e compreensão adequada pelo público-alvo – pais e
+cuidadores de crianças pequenas.
+A versão brasileira do instrumento está disponível para download gratuito para fins clínicos, de pesquisa e
+educacionais, mediante autorização do site oficial 
+www.mchatscreen.com
+, o que facilita sua implementação imediata
+pela rede pública municipal de saúde, sem ônus adicional.
+A atualização legislativa proposta acompanha a evolução técnica e científica das políticas públicas voltadas
+à infância e ao neurodesenvolvimento. Atualmente, o M-CHAT-R é o instrumento recomendado pela Sociedade
+Brasileira de Pediatria para o rastreamento precoce do TEA, além de já ter sido incorporado à Caderneta da Criança do
+Ministério da Saúde, reforçando sua relevância e legitimidade no âmbito das políticas públicas de saúde.
+A Lei Municipal nº 13.468/2023, ao referenciar o M-CHAT na sua versão original, acabou por positivar um
+instrumento já superado no âmbito científico e clínico internacional. Embora o texto legal não traga prejuízo imediato à
+triagem das crianças – uma vez que qualquer instrumento de rastreamento é melhor do que a ausência de triagem –, a
+manutenção de referência à ferramenta desatualizada compromete a eficiência da política pública e pode gerar
+inconsistências na aplicação pelos serviços de saúde, que naturalmente tendem a adotar o instrumento mais atual
+disponível.
+A redação vigente da Lei nº 13.468/2023 estabelece a aplicação do questionário na faixa etária de 18
+(dezoito) a 36 (trinta e seis) meses. Contudo, o M-CHAT-R, em sua versão revisada e atualmente adotada como
+referência científica internacional, já se encontra validado para aplicação a partir dos 16 (dezesseis) meses. Nesse
+contexto, a mudança proposta neste Projeto de Lei – para crianças de 16 (dezesseis) a 30 (trinta) meses – alinha a
+legislação municipal ao atual estado da ciência quanto à triagem do TEA, permitindo que crianças em risco sejam
+identificadas ainda mais precocemente e encaminhadas para avaliação especializada e acompanhamento
+multidisciplinar.
+Diante do exposto, a aprovação deste Projeto de Lei representa um avanço técnico necessário e consequente
+para a política pública de saúde infantil do Município de Porto Alegre. A substituição do M-CHAT pelo M-CHAT-R
+assegura que a triagem do TEA na rede pública municipal seja realizada com o instrumento mais preciso, mais sensível
+e mais moderno disponível na literatura científica, validado para a população brasileira, mantendo o compromisso da
+Lei nº 13.468/2023 com a identificação precoce do Transtorno do Espectro Autista e a proteção integral das crianças do
+nosso Município.
+Assim sendo, solicita-se o apoio dos nobres pares para aprovação da presente Proposição.
+Sala das Sessões, 12 de maio de 2026.
+PROJETO DE LEI Nº 226/26
+Altera a ementa, o 
+caput
+do art. 1º e o inc. II do parágrafo único do art. 1º,
+todos da Lei 
+nº 13.468, de 11 de maio de 2023,
+que estabelece a
+obrigatoriedade de realização de triagem precoce de sintomas do Transtorno
+do Espectro Autista (TEA) para crianças de 0 (zero) a 36 (trinta e seis) meses
+nascidas em clínicas, maternidades e hospitais públicos ou conveniados ao
+Sistema Único de Saúde (SUS) no Município de Porto Alegre, atualizando
+instrumento de triagem utilizado.
+Art. 1º
+Fica alterada a ementa da Lei nº 13.468, de 11 de maio de 2023, conforme segue:
+“Estabelece a obrigatoriedade de realização de triagem precoce de sintomas do Transtorno do Espectro
+Autista (TEA) para crianças de 0 (zero) a 30 (trinta) meses em toda a rede de saúde pública e nas instituições de saúde
+conveniadas ao Sistema Único de Saúde (SUS) no Município de Porto Alegre.” (NR)
+Art. 2º
+No artigo 1º da Lei nº 13.468, de 2023, ficam alterados o 
+caput 
+e o inc. II do parágrafo único,
+Projeto de Lei 1091619 SEI 215.00085/2026-21 / pg. 2
+conforme segue:
+“Art. 1º Fica estabelecida a obrigatoriedade de realização de triagem precoce de sintomas do Transtorno do
+Espectro Autista (TEA) para crianças de 0 (zero) a 30 (trinta) meses em toda a rede de saúde pública e nas instituições
+de saúde conveniadas ao Sistema Único de Saúde (SUS) no Município de Porto Alegre.
+Parágrafo único. ........................................................................................................
+....................................................................................................................................
+II – do questionário 
+Modified Checklist for Autism in Toddlers, Revised
+(M-CHAT-R), em português, para
+crianças de 16 (dezesseis) a 30 (trinta) meses.” (NR)
+Art. 3º
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Tanise Amalia Pazzim
+, 
+Vereador (a)
+, em 04/06/2026, às 19:07,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+1091619
+e o código CRC 
+E887119E
+.
+Referência:
+Processo nº 215.00085/2026-21
+SEI nº 1091619
+Projeto de Lei 1091619 SEI 215.00085/2026-21 / pg. 3

@@ -1,0 +1,152 @@
+PROJETO DE LEI
+EXPOSIÇÃO DE MOTIVOS
+O presente Projeto de Lei tem por objetivo instituir a Política Municipal de Teleacolhimento e
+Teleatendimento na Atenção Primária à Saúde no Município de Porto Alegre, criando um canal remoto de orientação,
+triagem e encaminhamento de usuários do Sistema Único de Saúde (SUS), de forma a qualificar o acesso da população
+aos serviços de saúde e otimizar a utilização dos recursos públicos.
+A saúde pública enfrenta, atualmente, um dos seus maiores desafios: garantir que o cidadão acesse o
+serviço adequado, no momento adequado e no local adequado. Não raras vezes, a população busca diretamente os
+serviços de urgência e emergência para situações que poderiam ser resolvidas na Atenção Primária à Saúde, enquanto
+outros usuários deixam de procurar atendimento por dificuldades de deslocamento, falta de informação ou dúvidas
+quanto à rede disponível.
+Essa realidade tem reflexos diretos na superlotação das emergências e unidades de pronto atendimento,
+comprometendo a eficiência do sistema e aumentando o tempo de espera dos próprios usuários.
+Nesse contexto, o Projeto de Lei nº 438/25, de minha autoria, que institui a campanha de orientação em
+saúde denominada A Porta Certa da Saúde, atualmente em tramitação nesta Casa Legislativa, que busca justamente
+fortalecer a orientação dos cidadãos quanto ao acesso correto aos serviços da rede municipal de saúde. A ele soma-se
+agora esta inciativa que compartilha o mesmo princípio: auxiliar o usuário a encontrar a porta de entrada mais
+adequada para sua necessidade, promovendo uma utilização mais racional e eficiente da estrutura pública de saúde.
+É importante destacar que o sistema de classificação de risco adotado nos serviços de urgência e
+emergência, amplamente utilizado em todo o País, estabelece prioridades de atendimento conforme a gravidade dos
+casos. Pacientes classificados nas categorias vermelha e laranja demandam atendimento imediato ou muito urgente,
+enquanto aqueles enquadrados nas categorias amarela, verde e azul apresentam níveis progressivamente menores de
+urgência.
+Entretanto, observa-se com frequência que cidadãos com condições de baixa complexidade, classificados
+nas categorias verde ou azul, procuram diretamente as emergências hospitalares e unidades de pronto atendimento.
+Como consequência, acabam aguardando longos períodos para atendimento, uma vez que os casos de maior gravidade
+possuem prioridade clínica. Essa situação gera frustração aos usuários, aumenta a percepção de demora no
+atendimento e contribui para a sobrecarga dos serviços de urgência.
+A disponibilização de um serviço municipal de teleacolhimento e teleatendimento permitiria que muitos
+desses casos fossem adequadamente orientados antes mesmo do deslocamento do paciente, possibilitando o
+direcionamento para uma Unidade de Saúde, para um serviço especializado, para uma consulta agendada ou, quando
+cabível, para o autocuidado monitorado, sempre sob orientação profissional.
+Experiências exitosas já demonstraram a viabilidade desse modelo. O município de Florianópolis implantou
+o programa “Alô Saúde Floripa”, uma central de atendimento remoto que oferece orientação em saúde, triagem
+clínica, encaminhamento de usuários e teleconsultas, funcionando como importante instrumento de organização do
+acesso à rede pública. O serviço tornou-se referência nacional e internacional em inovação na gestão pública da saúde,
+contribuindo para a redução de deslocamentos desnecessários, para a diminuição da demanda presencial e para a
+ampliação do acesso da população às informações de saúde.
+O presente Projeto de Lei busca criar as bases para que Porto Alegre possa desenvolver política semelhante,
+respeitando as competências técnicas da Secretaria Municipal de Saúde e observando a legislação federal aplicável à
+telemedicina e à proteção de dados pessoais.
+Outro aspecto relevante diz respeito aos pacientes com doenças crônicas e aos usuários de medicamentos
+de uso contínuo. Em muitos casos, cidadãos clinicamente estáveis necessitam comparecer presencialmente às
+unidades de saúde apenas para a renovação de receitas ou para receber orientações de rotina, ocupando vagas
+assistenciais que poderiam ser destinadas a situações de maior necessidade clínica. A utilização de ferramentas de
+teleatendimento e teleconsulta poderá contribuir para racionalizar esse fluxo, sem prejuízo da segurança do paciente e
+observados os protocolos técnicos aplicáveis.
+A Proposta também está alinhada às diretrizes contemporâneas de humanização do atendimento em saúde,
+valorização do tempo do cidadão, ampliação da acessibilidade e utilização de ferramentas tecnológicas para qualificar
+a prestação dos serviços públicos.
+Não se trata de substituir o atendimento presencial, mas de oferecer uma alternativa complementar capaz
+de tornar o sistema mais eficiente, acolhedor e acessível, fortalecendo a Atenção Primária à Saúde como principal
+porta de entrada do SUS e promovendo o encaminhamento adequado dos usuários conforme suas necessidades.
+Diante da relevância social da matéria e do potencial impacto positivo na organização da rede municipal de
+saúde, submetemos o presente Projeto de Lei à apreciação dos nobres Vereadores, confiando em sua aprovação.
+Sala das Sessões, 16 de junho de 2026.
+Projeto de Lei 1109062 SEI 215.00101/2026-85 / pg. 1
+PROJETO DE LEI Nº 304/26
+Institui a Política Municipal de Teleacolhimento e Teleatendimento na
+Atenção Primária à Saúde.
+Art. 1º 
+Fica instituída a Política Municipal de Teleacolhimento e Teleatendimento na Atenção Primária à
+Saúde.
+§ 1º 
+Para os fins desta Lei, considera-se teleacolhimento o atendimento remoto inicial destinado à escuta
+qualificada, à orientação, à identificação preliminar da demanda e ao encaminhamento do usuário aos serviços
+adequados da rede municipal de saúde.
+§ 2º 
+Para os fins desta Lei, considera-se teleatendimento o atendimento remoto destinado ao
+acompanhamento, ao monitoramento ou à prestação de serviços de saúde compatíveis com a modalidade, observadas as
+competências legais e regulamentares dos profissionais envolvidos.
+Art. 2º
+São objetivos da Política instituída por esta Lei:
+I – oferecer orientação em saúde à população;
+II – realizar triagem inicial de sintomas;
+III – orientar os usuários quanto ao serviço de saúde mais adequado para cada situação;
+IV – promover ações de educação e autocuidado em saúde;
+V – reduzir a procura desnecessária por atendimento presencial nas unidades de saúde;
+VI – ampliar o acesso da população aos serviços da Atenção Primária à Saúde;
+VII – otimizar a utilização dos recursos da rede pública de saúde;
+VIII – ampliar o acesso aos serviços de saúde para pessoas idosas, pessoas com deficiência, pessoas com
+mobilidade reduzida e demais grupos em situação de vulnerabilidade;
+IX – ampliar o acesso ao acolhimento, à orientação e ao acompanhamento em saúde mental, observadas as
+diretrizes da Rede de Atenção Psicossocial (RAPS); e
+X – qualificar o fluxo assistencial da rede municipal de saúde, especialmente para pessoas idosas, pessoas
+com deficiência, pessoas com mobilidade reduzida, pessoas com transtornos mentais e moradores de regiões com
+dificuldade de acesso aos serviços de saúde.
+Art. 3º
+O atendimento de que trata esta Lei poderá ser realizado:
+I – por meio de telefone, videochamada, aplicativos de comunicação, plataformas digitais ou outros meios
+tecnológicos disponibilizados pelo Município; e
+II – por profissionais habilitados da área da saúde, observadas suas competências legais e regulamentares.
+Art. 4º
+A Secretaria Municipal de Saúde (SMS) poderá disponibilizar teleconsultas para avaliação clínica,
+acompanhamento de usuários e demais finalidades previstas na legislação federal aplicável.
+§ 1º 
+O teleatendimento e as teleconsultas terão caráter complementar ao atendimento presencial, o qual
+deverá ser assegurado sempre que houver indicação clínica, necessidade de exame físico ou solicitação do profissional
+responsável.
+§ 2º 
+O teleacolhimento poderá observar protocolos de classificação de risco e fluxos assistenciais definidos
+pela SMS.
+§ 3º
+Sempre que tecnicamente possível e observada a disponibilidade da rede municipal de saúde, o serviço
+poderá realizar o agendamento de consultas, exames, procedimentos e demais serviços de saúde.
+Art. 5º
+O Executivo Municipal poderá utilizar ferramentas de teleatendimento para acompanhamento e
+monitoramento de usuários com doenças crônicas, observados os protocolos definidos pela SMS.
+Art. 6º 
+Poderá ser disponibilizado serviço de avaliação remota para renovação de prescrições de
+medicamentos de uso contínuo para usuários cadastrados e acompanhados pela rede municipal de saúde, observados os
+protocolos clínicos definidos pela SMS.
+Projeto de Lei 1109062 SEI 215.00101/2026-85 / pg. 2
+Parágrafo único. 
+A renovação de prescrições de medicamentos sujeitos a controle especial dependerá de
+avaliação profissional e do cumprimento da legislação federal vigente.
+Art. 7º 
+A Política instituída por esta Lei deverá observar os princípios da proteção de dados pessoais, do
+sigilo profissional, da segurança da informação e da acessibilidade.
+Parágrafo único.
+O Executivo Municipal buscará garantir recursos de acessibilidade digital compatíveis
+com as necessidades das pessoas com deficiência, observada a disponibilidade técnica dos sistemas utilizados.
+Art. 8º 
+A Política instituída por esta Lei poderá ser integrada aos sistemas municipais de regulação,
+agendamento, prontuário eletrônico e demais ferramentas tecnológicas utilizadas pela SMS.
+Art. 9º 
+A SMS poderá monitorar indicadores relacionados à execução da Política instituída por esta Lei,
+incluindo número de atendimentos, tempo de resposta, resolutividade e satisfação dos usuários.
+Art. 10.
+A execução das atividades previstas nesta Lei observará as disposições da Lei Federal nº 14.510,
+de 27 de dezembro de 2022, e demais normas federais, éticas e profissionais aplicáveis.
+Art. 11. 
+Esta Lei entra em vigor na data de sua publicação.
+Documento assinado eletronicamente por 
+Tanise Amalia Pazzim
+, 
+Vereador (a)
+, em 14/07/2026, às 12:29,
+conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas
+Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
+A autenticidade deste documento pode ser conferida no site 
+https://sei.camarapoa.rs.gov.br
+, informando o código
+verificador 
+1109062
+e o código CRC 
+65E68CF6
+.
+Referência:
+Processo nº 215.00101/2026-85
+SEI nº 1109062
+Projeto de Lei 1109062 SEI 215.00101/2026-85 / pg. 3
