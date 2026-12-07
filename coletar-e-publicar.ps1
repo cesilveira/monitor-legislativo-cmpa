@@ -4,7 +4,8 @@
 # Uso: powershell -ExecutionPolicy Bypass -File coletar-e-publicar.ps1
 #
 # Sem opções, roda em duas etapas, publicando ao fim de cada uma:
-#   1) leitura dos processos (~20 min)  -> painel atualizado
+#   1) leitura dos processos da Câmara Municipal (~20 min) e das proposições federais
+#      (Câmara dos Deputados e Senado, ~3 min)  -> painel atualizado
 #   2) extração dos textos integrais pendentes (pode demorar) -> painel atualizado de novo
 param([switch]$SemEnviar, [switch]$SemTextos, [switch]$SoTextos)
 
@@ -36,9 +37,9 @@ function Enviar([string]$rotulo) {
   return $false
 }
 
-function Executar([string[]]$opcoes) {
+function Executar([string[]]$opcoes, [string]$script = 'coletor.ps1') {
   # a saída do coletor vai para a tela/registro (Out-Host), para não se misturar ao código de retorno
-  & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'coletor\coletor.ps1') @opcoes | Out-Host
+  & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot "coletor\$script") @opcoes | Out-Host
   return [int]$LASTEXITCODE
 }
 
@@ -52,6 +53,10 @@ if (-not $SoTextos) {
   Registrar 'Etapa 1: lendo os processos no site da Câmara...'
   $codigo = Executar @('-SemTextos')
   if ($codigo -ne 0) { Registrar "A coleta terminou com erro (código $codigo). Nada foi enviado."; exit $codigo }
+  # proposições federais (APIs da Câmara dos Deputados e do Senado); uma falha aqui não impede a publicação municipal
+  Registrar 'Etapa 1b: lendo as proposições da Câmara dos Deputados e do Senado...'
+  $codigoFed = Executar @() 'coletor-federal.ps1'
+  if ($codigoFed -ne 0) { Registrar "A coleta federal terminou com erro (código $codigoFed); os dados federais anteriores foram mantidos." }
   $ok = (Enviar 'Coleta') -and $ok
 }
 if (-not $SemTextos) {

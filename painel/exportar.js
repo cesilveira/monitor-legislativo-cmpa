@@ -134,7 +134,7 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
       ['xl/worksheets/sheet1.xml', s1.xml], ['xl/worksheets/_rels/sheet1.xml.rels', s1.rels],
       ['xl/worksheets/sheet2.xml', s2.xml], ['xl/worksheets/_rels/sheet2.xml.rels', s2.rels],
     ];
-    baixar(await zip(arquivos), `Monitor-Legislativo-${h.iso}.xlsx`, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+    baixar(await zip(arquivos), `Monitor-Legislativo-${ctx.casaArq || "CMPA"}-${h.iso}.xlsx`, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
   }
 
   // ---------------------------------------------------------------- WORD
@@ -149,7 +149,7 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
     const COR = { alta: 'B42318', media: 'A15C07', baixa: '475467', nenhuma: '9AA5B1' };
 
     corpo += par(run('Relatório de Acompanhamento Legislativo'), { estilo: 'Title' });
-    corpo += par(run('Câmara Municipal de Porto Alegre — ' + filtros.titulo, { cor: '274B78', sz: 26 }), { depois: 120 });
+    corpo += par(run((ctx.casaNome || 'Câmara Municipal de Porto Alegre') + ' — ' + filtros.titulo, { cor: '274B78', sz: 26 }), { depois: 120 });
     corpo += par(run(`Gerado em ${h.br}. Dados da coleta de ${fmtData(ctx.ultimaColeta)} ${String(ctx.ultimaColeta || '').slice(11, 16)}.`, { i: true, cor: '52606D', sz: 18 }));
     corpo += par(run('Critérios: ' + filtros.partes.join(' · '), { i: true, cor: '52606D', sz: 18 }), { depois: 200 });
 
@@ -183,7 +183,7 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
       nSec++;
       corpo += par(run(`${nSec}. ${tituloSec} (${lista.length})`), { estilo: 'Heading1' });
       lista.forEach((p) => {
-        corpo += par(hl(p.materia || 'Processo', p.url, { b: true, sz: 24 }) + run(`   Proc. ${p.proc}${p.sei ? ' · SEI ' + p.sei : ''}`, { cor: '52606D', sz: 18 }) + (p.ativo ? '' : run('   (fora de tramitação)', { i: true, cor: '9AA5B1', sz: 18 })),
+        corpo += par(hl(p.materia || 'Processo', p.url, { b: true, sz: 24 }) + (p.casa ? '' : run(`   Proc. ${p.proc}${p.sei ? ' · SEI ' + p.sei : ''}`, { cor: '52606D', sz: 18 })) + (p.ativo ? '' : run('   (fora de tramitação)', { i: true, cor: '9AA5B1', sz: 18 })),
           { estilo: 'Heading2', keep: true, borda: COR[nivel] });
         corpo += par(run('Objeto: ', { b: true }) + run(p.ementaFmt || p.ementa), { depois: 40 });
         if (p.cat === 'aprovado' || p.cat === 'arquivado') {
@@ -234,7 +234,7 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`],
       ['word/document.xml', docXml], ['word/styles.xml', estilos], ['word/_rels/document.xml.rels', docRels],
     ];
-    baixar(await zip(arquivos), `Relatorio-Legislativo-${h.iso}.docx`, 'application/vnd.openxmlformats-officedocument.wordprocessingml.document');
+    baixar(await zip(arquivos), `Relatorio-Legislativo-${ctx.casaArq || "CMPA"}-${h.iso}.docx`, 'application/vnd.openxmlformats-officedocument.wordprocessingml.document');
   }
 
   window.Exportar = { excel, word };

@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Monitor Legislativo – Câmara Municipal de Porto Alegre</title>
+<title>Monitor Legislativo – Municipal e Federal</title>
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <header class="topo">
   <div class="topo-in">
     <div>
-      <h1>Monitor Legislativo <span>· Câmara Municipal de Porto Alegre</span></h1>
-      <p class="sub">Projetos em tramitação, alterações recentes e matérias de interesse da Procuradoria-Geral do Município</p>
+      <h1>Monitor Legislativo <span>· Municipal e Federal</span></h1>
+      <p class="sub" id="subtitulo">Projetos em tramitação, alterações recentes e matérias de interesse da Procuradoria-Geral do Município de Porto Alegre</p>
     </div>
     <div class="topo-dir">
       <div id="infoColeta" class="info-coleta">Carregando…</div>
@@ -19,6 +19,13 @@
       <button class="btn-link" id="btnAjuda" type="button">Como funciona</button>
     </div>
   </div>
+  <nav class="casas" aria-label="Casa legislativa">
+    <div class="casas-in">
+      <a href="?casa=cmpa" data-casa="cmpa">Projetos da Câmara Municipal <span class="n-casa" id="nCasa-cmpa"></span></a>
+      <a href="?casa=cd" data-casa="cd">Câmara dos Deputados <span class="n-casa" id="nCasa-cd"></span></a>
+      <a href="?casa=sf" data-casa="sf">Senado Federal <span class="n-casa" id="nCasa-sf"></span></a>
+    </div>
+  </nav>
 </header>
 
 <main class="conteudo">
@@ -59,7 +66,7 @@
           <option value="">Todas</option>
           <option value="novo_processo">Novos projetos</option>
           <option value="doc">Qualquer novo documento</option>
-          <option value="doc_previo">Parecer prévio (Procuradoria da Câmara)</option>
+          <option value="doc_previo" id="optPrevio">Parecer prévio (Procuradoria da Câmara)</option>
           <option value="doc_comissao">Pareceres de comissão</option>
           <option value="doc_emenda">Emendas / substitutivos</option>
           <option value="doc_veto">Vetos</option>
@@ -114,7 +121,7 @@
 </main>
 
 <footer class="rodape">
-  Dados extraídos de <a href="https://www.camarapoa.rs.gov.br/processos" target="_blank" rel="noopener">camarapoa.rs.gov.br/processos</a>.
+  <span id="fonteDados">Dados extraídos de <a href="https://www.camarapoa.rs.gov.br/processos" target="_blank" rel="noopener">camarapoa.rs.gov.br/processos</a>.</span>
   A classificação de relevância é automática (por palavras-chave na ementa e nos títulos dos documentos) e deve ser conferida.
 </footer>
 
@@ -130,7 +137,8 @@
   <form method="dialog">
     <h2>Como funciona</h2>
     <ol>
-      <li><b>Coleta diária.</b> Todos os dias o coletor lê, no site da Câmara, todos os processos <i>em tramitação</i>, com seus documentos, tramitações e votações.</li>
+      <li><b>Três casas legislativas.</b> Use as abas no alto da página para alternar entre os <b>projetos da Câmara Municipal</b> de Porto Alegre, a <b>Câmara dos Deputados</b> e o <b>Senado Federal</b>. Filtros, busca, exportações e a estrela ☆ funcionam da mesma forma nas três.</li>
+      <li><b>Coleta diária.</b> Na Câmara Municipal, o coletor lê no site todos os processos <i>em tramitação</i>, com seus documentos, tramitações e votações. Na Câmara dos Deputados e no Senado, lê pelos serviços oficiais de dados abertos as proposições da <b>lista de acompanhamento</b> (PEC 28/2023, PEC 17/2024, PEC 82/2007, PL 1893/2026, PL 6099/2026, PL 3544/2025, PL 2318/2026…) e as encontradas pelas <b>buscas por palavra-chave</b> (procuradores, advocacia pública, honorários, sucumbência, teto remuneratório…) que tenham relação com a PGM. A lista, as buscas e as regras federais ficam em <code>config\federal.json</code> e podem ser editadas.</li>
       <li><b>Detecção de alterações.</b> A cada coleta, o sistema compara com a anterior e registra: novos projetos, novos documentos (pareceres de comissão, parecer prévio da Procuradoria da Câmara, emendas, vetos etc.), novas tramitações, mudança de situação, votações e processos que saíram de tramitação.</li>
       <li><b>Relevância para a PGM.</b> Ementa e títulos dos documentos são comparados com regras que identificam relação <b>direta</b> (PGM, procuradores, LC 701/2012, Leis 11.979/2015, 13.474/2023, 9.877/2005, honorários, FURPGM…) ou <b>indireta</b> (dívida ativa, execução fiscal, precatórios, desapropriação, regularização fundiária, transação, matéria tributária…). As regras ficam em <code>config\regras-pgm.json</code> e podem ser editadas.</li>
       <li><b>Texto integral.</b> O texto dos documentos (projeto, emendas, substitutivos, vetos, redação final; pareceres não) é lido automaticamente. Matérias sobre <b>honorários advocatícios</b> encontradas no texto são marcadas como relação direta, com o trecho exibido. Marque "buscar também no texto integral" para pesquisar dentro dos documentos. PDFs digitalizados (imagem) não podem ser lidos.</li>
@@ -145,6 +153,7 @@
 </dialog>
 
 <script src="dados.js"></script>
+<script src="dados-federal.js"></script>
 <script src="exportar.js"></script>
 <script src="app.js"></script>
 </body>

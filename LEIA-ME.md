@@ -1,8 +1,9 @@
-# Monitor Legislativo – Câmara Municipal de Porto Alegre
+# Monitor Legislativo – Municipal e Federal
 
-Acompanha diariamente os processos **em tramitação** no site da Câmara
-(<https://www.camarapoa.rs.gov.br/processos>), registra o que mudou e destaca as matérias
-de interesse da **Procuradoria-Geral do Município (PGM)**.
+Acompanha diariamente os processos **em tramitação** na Câmara Municipal de Porto Alegre
+(<https://www.camarapoa.rs.gov.br/processos>) e as proposições federais de interesse (Câmara dos
+Deputados e Senado Federal), registra o que mudou e destaca as matérias de interesse da
+**Procuradoria-Geral do Município (PGM)**.
 
 ## Acesso online
 
@@ -33,7 +34,8 @@ A lista de projetos "Acompanhando" fica guardada no navegador de cada pessoa
 
 ## O painel
 
-- **Abas**: *Alterações no período* · *Relevantes à PGM* · *Todos em tramitação*.
+- **Casas**: *Projetos da Câmara Municipal* · *Câmara dos Deputados* · *Senado Federal* (abas no alto).
+- **Abas**: *Alterações no período* · *Relevantes à PGM* · *Todos em tramitação* · *Aprovados* · *Arquivados* · *★ Acompanhando*.
 - **Busca**: aceita palavras soltas (todas precisam aparecer), "frase exata" entre aspas, número
   do processo, autor ou título de documento; ignora acentos e maiúsculas.
 - **Filtros**: período, tipo de alteração (novo documento, parecer prévio da Procuradoria da Câmara,
@@ -46,6 +48,24 @@ A lista de projetos "Acompanhando" fica guardada no navegador de cada pessoa
   cópia de segurança ou usar em outro computador/navegador.
 - **Texto integral**: marque "buscar também no texto integral" para pesquisar dentro dos documentos.
 - Os quadros numéricos do topo são clicáveis e aplicam o filtro correspondente.
+
+## Monitoramento federal (Câmara dos Deputados e Senado Federal)
+
+No alto do painel há três abas: **Projetos da Câmara Municipal**, **Câmara dos Deputados** e
+**Senado Federal**. As federais são coletadas por `coletor\coletor-federal.ps1` (na mesma tarefa
+diária, logo após a coleta municipal, ~3 min), pelos serviços oficiais de dados abertos
+(`dadosabertos.camara.leg.br` e `legis.senado.leg.br/dadosabertos`). Entram no painel:
+
+- as proposições da **lista de acompanhamento** de `config\federal.json` (sempre, mesmo encerradas);
+- as encontradas pelas **buscas por palavra-chave** do mesmo arquivo (procurador, advocacia pública,
+  honorários, sucumbência, teto remuneratório…) que estejam em tramitação e cuja ementa ou indexação
+  atenda às regras federais (relação direta: procuradores municipais, advocacia pública, honorários;
+  indireta: teto/verbas indenizatórias, carreiras da AGU/PGEs, sindicalização de servidores, dívida
+  ativa, precatórios, transação).
+
+Para acompanhar outra proposição federal, acrescente uma linha em `"acompanhar"` no
+`config\federal.json` (ex.: `{ "casa": "cd", "sigla": "PL", "numero": 1234, "ano": 2026, "nota": "…" }`;
+`cd` = Câmara dos Deputados, `sf` = Senado). Dados ficam em `dados\estado-federal.json`.
 
 ## O que é detectado a cada coleta
 

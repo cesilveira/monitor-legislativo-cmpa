@@ -1,9 +1,51 @@
 /* Monitor Legislativo – painel (funciona abrindo index.html direto, sem servidor) */
 (function () {
   'use strict';
-  const D = window.DADOS;
   const $ = (s) => document.querySelector(s);
   const arr = (x) => (Array.isArray(x) ? x : []);
+
+  // ------------------------------------------------------------------ casa legislativa (Câmara Municipal, Câmara dos Deputados, Senado)
+  const CASAS = {
+    cmpa: { nome: 'Câmara Municipal de Porto Alegre', arq: 'CMPA', site: 'no site da Câmara Municipal',
+      sub: 'Projetos em tramitação, alterações recentes e matérias de interesse da Procuradoria-Geral do Município de Porto Alegre',
+      fonte: 'Dados extraídos de <a href="https://www.camarapoa.rs.gov.br/processos" target="_blank" rel="noopener">camarapoa.rs.gov.br/processos</a>.' },
+    cd: { nome: 'Câmara dos Deputados', arq: 'Camara-dos-Deputados', site: 'no site da Câmara dos Deputados',
+      sub: 'Proposições federais de interesse da PGM (procuradores municipais, advocacia pública, honorários…) – lista de acompanhamento e buscas por palavra-chave',
+      fonte: 'Dados obtidos do serviço de <a href="https://dadosabertos.camara.leg.br" target="_blank" rel="noopener">Dados Abertos da Câmara dos Deputados</a>.' },
+    sf: { nome: 'Senado Federal', arq: 'Senado', site: 'no site do Senado Federal',
+      sub: 'Proposições federais de interesse da PGM (procuradores municipais, advocacia pública, honorários…) – lista de acompanhamento e buscas por palavra-chave',
+      fonte: 'Dados obtidos do serviço de <a href="https://legis.senado.leg.br/dadosabertos" target="_blank" rel="noopener">Dados Abertos do Senado Federal</a>.' },
+  };
+  const qsCasa = new URLSearchParams(location.search).get('casa');
+  let CASA = qsCasa || (function () { try { return localStorage.getItem('monitorLegCasa'); } catch (e) { return null; } })() || 'cmpa';
+  if (!CASAS[CASA]) CASA = 'cmpa';
+  try { localStorage.setItem('monitorLegCasa', CASA); } catch (e) { /* ignorado */ }
+  const FED = CASA !== 'cmpa';
+  const C = CASAS[CASA];
+  const DF = window.DADOS_FEDERAL;
+  const daCasa = (p) => (p.casa || 'cmpa') === CASA;
+  const D = !FED ? window.DADOS : (DF && Object.assign({}, DF, {
+    processos: arr(DF.processos).filter(daCasa),
+    eventos: arr(DF.eventos).filter((e) => String(e.id).startsWith(CASA + '-')),
+  }));
+  document.querySelectorAll('.casas a').forEach((a) => {
+    a.classList.toggle('ativa', a.dataset.casa === CASA);
+    a.addEventListener('click', () => { try { localStorage.setItem('monitorLegCasa', a.dataset.casa); } catch (e) { /* ignorado */ } });
+  });
+  (function contarCasas() {
+    const emTr = (p) => p.ativo && (!p.cat || p.cat === 'tramitacao' || p.aguardando);
+    const n = { cmpa: window.DADOS ? arr(window.DADOS.processos).filter(emTr).length : 0 };
+    ['cd', 'sf'].forEach((k) => { n[k] = DF ? arr(DF.processos).filter((p) => p.casa === k && emTr(p)).length : 0; });
+    Object.keys(n).forEach((k) => { const el = document.getElementById('nCasa-' + k); if (el) el.textContent = n[k] ? `(${n[k].toLocaleString('pt-BR')})` : ''; });
+  })();
+  document.title = `Monitor Legislativo – ${C.nome}`;
+  $('#subtitulo').textContent = C.sub;
+  $('#fonteDados').innerHTML = C.fonte;
+  if (FED) {
+    document.querySelector('.integral-chk').hidden = true;
+    $('#optPrevio').remove();
+    $('#fBusca').placeholder = 'Buscar por palavra, número, autor, órgão ou documento (use "aspas" para frase exata)';
+  }
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   const fmtData = (iso) => (iso && iso.length >= 10 ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}/${iso.slice(0, 4)}` : '');
@@ -12,7 +54,7 @@
   const SIGLAS = new Set('PGM IPTU ISSQN ISS ITBI BNDES SUS PPP CDA RPV LGBT LGBTQIA ONG ONGS CEP CNPJ CPF DMAE DMLU EPTC FASC PREVIMPA PROCEMPA CARRIS UFRGS PUCRS RS POA CMPA ECA CTB CF LC LOM PL PLL PLE PLCE PLCL PR PELO PDL SMF SMS SMED SMAMUS SMDS SMOI SMP SMTC SMSURB SMSEG SMDET CRAS CREAS CAPS UBS UPA EMEI EMEF EJA TEA TDAH HIV AIDS COVID MEI OAB STF STJ TJRS TCE MP CEEE CORSAN TRENSURB FURPGM CCHA TAC REURB ZEIS IPCA UFM URM CCJ CEFOR CUTHAB CECE COSMAM CEDECONDH'.split(' '));
 
   if (!D) {
-    $('#lista').innerHTML = '<div class="vazio">Ainda não há dados. Execute <b>Atualizar-agora.bat</b> na pasta do sistema e recarregue esta página.</div>';
+    $('#lista').innerHTML = `<div class="vazio">Ainda não há dados${FED ? ' federais' : ''}. Execute <b>Atualizar-agora.bat</b> na pasta do sistema e recarregue esta página.</div>`;
     $('#infoColeta').textContent = 'Sem dados';
     return;
   }
@@ -31,7 +73,8 @@
   eventos.forEach((e) => { const p = porId.get(String(e.id)); if (p) p.eventos.push(e); });
   procs.forEach((p) => {
     p.eventos.sort((a, b) => (b.data || '').localeCompare(a.data || ''));
-    p.busca = norm([p.materia, p.proc, p.tipo, p.sei, p.ementa, p.autores, p.situacao, p.localizacao, p.natureza,
+    p.busca = norm([p.materia, p.proc, p.tipo, p.sei, p.ementa, p.autores, p.situacao, p.localizacao, p.natureza, p.indexacao,
+      p.tram.map((t) => t.desc || '').join(' '),
       p.temas.join(' '), p.relev.motivos.map((m) => m.motivo).join(' '), p.docs.map((d) => d.t + ' ' + d.tipo).join(' '),
       p.eventos.map((e) => e.desc).join(' '), p.desfecho, p.lei ? p.lei.t : ''].join(' | '));
     p.numOrd = ordNumero(p.proc);
@@ -75,7 +118,9 @@
 
   // opções dinâmicas
   const tipos = [...new Set(procs.map((p) => p.tipo).filter(Boolean))].sort();
-  const NOMES_TIPO = { PLL: 'PLL – Projeto de Lei do Legislativo', PLCL: 'PLCL – Lei Complementar do Legislativo', PLE: 'PLE – Projeto de Lei do Executivo', PLCE: 'PLCE – Lei Complementar do Executivo', PR: 'PR – Projeto de Resolução', PELO: 'PELO – Emenda à Lei Orgânica', PDL: 'PDL – Decreto Legislativo' };
+  const NOMES_TIPO = FED
+    ? { PEC: 'PEC – Proposta de Emenda à Constituição', PL: 'PL – Projeto de Lei', PLP: 'PLP – Projeto de Lei Complementar', PLS: 'PLS – Projeto de Lei do Senado', PDL: 'PDL – Projeto de Decreto Legislativo', MPV: 'MPV – Medida Provisória', PLV: 'PLV – Projeto de Lei de Conversão', PLN: 'PLN – Projeto de Lei do Congresso Nacional' }
+    : { PLL: 'PLL – Projeto de Lei do Legislativo', PLCL: 'PLCL – Lei Complementar do Legislativo', PLE: 'PLE – Projeto de Lei do Executivo', PLCE: 'PLCE – Lei Complementar do Executivo', PR: 'PR – Projeto de Resolução', PELO: 'PELO – Emenda à Lei Orgânica', PDL: 'PDL – Decreto Legislativo' };
   tipos.forEach((t) => F.tipo.insertAdjacentHTML('beforeend', `<option value="${esc(t)}">${esc(NOMES_TIPO[t] || t)}</option>`));
   const temas = [...new Set(procs.flatMap((p) => p.temas))].sort();
   temas.forEach((t) => F.tema.insertAdjacentHTML('beforeend', `<option value="${esc(t)}">${esc(t)}</option>`));
@@ -123,13 +168,16 @@
       <table class="st-tab"><tbody>
         <tr><th>Última coleta publicada</th><td>${fmtData(uc)} ${esc(uc.slice(11, 16))}</td></tr>
         <tr><th>Próxima coleta</th><td>${esc(s.proximaTxt)} <span class="ini">(segunda a sexta; feriados não são considerados)</span></td></tr>
-        <tr><th>Textos integrais</th><td>${tot ? `<div class="st-barra"><span style="width:${pct}%"></span></div>
+        ${FED ? '' : `<tr><th>Textos integrais</th><td>${tot ? `<div class="st-barra"><span style="width:${pct}%"></span></div>
           ${(st0.textosOk || 0).toLocaleString('pt-BR')} lidos · ${(st0.textosVazios || 0).toLocaleString('pt-BR')} digitalizados (sem texto legível) · <b>${(st0.textosPendentes || 0).toLocaleString('pt-BR')} pendentes</b>
-          ${st0.textosPendentes ? '<br><span class="ini">Os pendentes são lidos nas próximas coletas. Enquanto isso, a busca no texto integral e a detecção de honorários não alcançam esses documentos.</span>' : ''}` : 'sem informação (será exibido após a próxima coleta)'}</td></tr>
+          ${st0.textosPendentes ? '<br><span class="ini">Os pendentes são lidos nas próximas coletas. Enquanto isso, a busca no texto integral e a detecção de honorários não alcançam esses documentos.</span>' : ''}` : 'sem informação (será exibido após a próxima coleta)'}</td></tr>`}
       </tbody></table>`;
     const ex = arr(D.execucoes);
     if (ex.length) {
-      h += `<h3>Últimas execuções</h3><table class="tram"><thead><tr><th>Início</th><th>Tipo</th><th>Processos lidos</th><th>Falhas de leitura</th><th>Textos extraídos</th><th>Falhas de texto</th></tr></thead><tbody>${ex.slice(0, 10).map((x) =>
+      if (FED) h += `<h3>Últimas execuções</h3><table class="tram"><thead><tr><th>Início</th><th>Proposições lidas</th><th>Falhas de leitura</th><th>Novidades</th></tr></thead><tbody>${ex.slice(0, 10).map((x) =>
+        `<tr><td>${fmtData(x.inicio)} ${esc(String(x.inicio || '').slice(11, 16))}</td><td>${esc(x.processos)}</td><td class="${+x.falhasLeitura ? 'st-ruim' : ''}">${esc(x.falhasLeitura)}</td><td>${esc(x.novidades)}</td></tr>`).join('')}</tbody></table>
+        <p class="ini">Detalhes no computador do sistema: pasta <code>dados\\logs</code> (arquivos coleta-federal-…).</p>`;
+      else h += `<h3>Últimas execuções</h3><table class="tram"><thead><tr><th>Início</th><th>Tipo</th><th>Processos lidos</th><th>Falhas de leitura</th><th>Textos extraídos</th><th>Falhas de texto</th></tr></thead><tbody>${ex.slice(0, 10).map((x) =>
         `<tr><td>${fmtData(x.inicio)} ${esc(String(x.inicio || '').slice(11, 16))}</td><td>${x.tipo === 'textos' ? 'Só textos' : 'Coleta' + (x.semTextos ? ' (sem textos)' : '')}</td><td>${x.tipo === 'textos' ? '—' : esc(x.processos)}</td>
         <td class="${x.falhasLeitura ? 'st-ruim' : ''}">${x.tipo === 'textos' ? '—' : esc(x.falhasLeitura)}</td><td>${esc(x.textosExtraidos)}</td><td class="${x.falhasTextos ? 'st-ruim' : ''}">${esc(x.falhasTextos)}</td></tr>`).join('')}</tbody></table>
         <p class="ini">Coletas que falham antes do fim não aparecem aqui; o atraso é indicado pela data da última coleta. Detalhes no computador do sistema: pasta <code>dados\\logs</code>.</p>`;
@@ -180,6 +228,7 @@
   try { seguidos = new Set(JSON.parse(localStorage.getItem(CHAVE_SEG) || '[]').map(String)); } catch (e) { /* ignorado */ }
   const salvarSeguidos = () => { try { localStorage.setItem(CHAVE_SEG, JSON.stringify([...seguidos])); } catch (e) { /* ignorado */ } };
   const segue = (p) => seguidos.has(String(p.id));
+  const nSeg = () => procs.filter(segue).length;  // só os desta casa legislativa
 
   // ------------------------------------------------------------------ texto integral (carregado sob demanda)
   let TEXTOS = null; let carregandoTextos = false;
@@ -300,8 +349,9 @@
     let h = `<article class="card r-${r}${sg ? ' seguido' : ''}">
       <div class="card-topo">
         <button type="button" class="estrela${sg ? ' on' : ''}" data-seguir="${esc(p.id)}" title="${sg ? 'Deixar de acompanhar' : 'Acompanhar este projeto'}" aria-pressed="${sg}">${sg ? '★' : '☆'}</button>
-        <a class="mat" href="${esc(p.url)}" target="_blank" rel="noopener" title="Abrir o processo no site da Câmara">${esc(p.materia || 'Processo')}</a>
-        <span class="proc">PROC. ${esc(p.proc)}${p.sei ? ' · SEI ' + esc(p.sei) : ''}</span>
+        <a class="mat" href="${esc(p.url)}" target="_blank" rel="noopener" title="Abrir ${FED ? 'a proposição' : 'o processo'} ${C.site}">${esc(p.materia || 'Processo')}</a>
+        ${FED ? `<span class="proc">${esc(p.natureza || '')}</span>${p.acompanhada ? '<span class="selo lista" title="Proposição da lista de acompanhamento federal (config\\federal.json)">Lista de acompanhamento</span>' : ''}`
+        : `<span class="proc">PROC. ${esc(p.proc)}${p.sei ? ' · SEI ' + esc(p.sei) : ''}</span>`}
         ${r !== 'nenhuma' ? `<span class="selo ${r}">${ROTULO_RELEV[r]}</span>` : ''}
         ${ehNovo ? '<span class="selo novo">Novo</span>' : ''}
         ${seloDesfecho(p)}
@@ -313,15 +363,17 @@
         : esc(p.desfecho || '')}</div>` : ''}
       <div class="meta">
         <span><b>Autoria:</b> ${realcar(p.autores, tt)}</span>
-        <span><b>Natureza:</b> ${esc(p.natureza || '')}</span>
-        <span><b>Localização:</b> ${esc(p.localizacao || '')}</span>
+        ${FED ? '' : `<span><b>Natureza:</b> ${esc(p.natureza || '')}</span>`}
+        <span><b>${FED ? 'Órgão atual' : 'Localização'}:</b> ${esc(p.localizacao || '')}</span>
         <span><b>Últ. tramitação:</b> ${fmtData(p.ultTram)}</span>
-        <span><b>Abertura:</b> ${fmtData(p.abertura)}</span>
-      </div>`;
+        <span><b>${FED ? 'Apresentação' : 'Abertura'}:</b> ${fmtData(p.abertura)}</span>
+      </div>${FED && p.indexacao ? `<div class="meta"><span><b>Indexação:</b> ${realcar(p.indexacao, tt)}</span></div>` : ''}`;
     if (p.temas.length) h += `<div class="temas">${p.temas.map((t) => `<button type="button" class="tema" data-tema="${esc(t)}" title="Filtrar por este tema">${esc(t)}</button>`).join('')}</div>`;
     if (r !== 'nenhuma') {
       const cls = r === 'alta' ? '' : r === 'media' ? ' m' : ' b';
-      h += `<div class="bloco pgm${cls}"><h4>Por que pode interessar à PGM</h4><ul>${p.relev.motivos.map((m) => m.fonte === 'texto'
+      h += `<div class="bloco pgm${cls}"><h4>Por que pode interessar à PGM</h4><ul>${p.relev.motivos.map((m) => m.fonte === 'lista'
+        ? `<li>${esc(m.motivo)} <span class="termo">— ${esc(m.termo)}</span></li>`
+        : m.fonte === 'texto'
         ? `<li>${esc(m.motivo)} <span class="termo">— encontrado no texto de <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.doc)}</a>:</span><blockquote class="trecho">${destacarTermo(m.trecho, m.termo)}</blockquote></li>`
         : `<li>${esc(m.motivo)} <span class="termo">— termo encontrado: “${esc(m.termo)}”</span></li>`).join('')}</ul></div>`;
     }
@@ -333,7 +385,9 @@
     }
     h += `<details><summary>Documentos (${p.docs.length})</summary><ul class="docs">${p.docs.map((d) =>
       `<li><span class="tp">${esc(d.tipo)}</span><a href="${esc(d.u)}" target="_blank" rel="noopener">${realcar(d.t, tt)}</a>${docsNovos.has(d.u) ? '<span class="nv">NOVO</span>' : ''}${d.txt === 'vazio' ? '<span class="semtxt" title="Documento digitalizado (imagem): o texto não pôde ser lido automaticamente">sem texto legível</span>' : ''}</li>`).join('') || '<li>Nenhum documento publicado.</li>'}</ul></details>`;
-    h += `<details><summary>Tramitação (${p.tram.length})</summary><table class="tram"><thead><tr><th>Setor</th><th>Chegada</th><th>Saída</th><th>Situação</th></tr></thead><tbody>${p.tram.map((t) =>
+    if (FED) h += `<details><summary>Tramitação (${p.tram.length})</summary><table class="tram"><thead><tr><th>Data</th><th>Órgão</th><th>Andamento</th></tr></thead><tbody>${p.tram.map((t) =>
+      `<tr><td>${fmtData(t.data)}</td><td>${esc(t.orgao)}</td><td>${realcar(t.desc, tt)}</td></tr>`).join('')}</tbody></table></details>`;
+    else h += `<details><summary>Tramitação (${p.tram.length})</summary><table class="tram"><thead><tr><th>Setor</th><th>Chegada</th><th>Saída</th><th>Situação</th></tr></thead><tbody>${p.tram.map((t) =>
       `<tr><td>${esc(t.setor)}</td><td>${fmtData(t.chegada)}</td><td>${fmtData(t.saida)}</td><td>${esc(t.situacao)}</td></tr>`).join('')}</tbody></table></details>`;
     if (p.vot.length) h += `<details><summary>Votações (${p.vot.length})</summary><table class="tram"><thead><tr><th>Data</th><th>Título</th><th>Sim</th><th>Não</th><th>Abst.</th><th>Resultado</th></tr></thead><tbody>${p.vot.map((v) =>
       `<tr><td>${fmtData(v.data)}</td><td>${esc(v.titulo)}</td><td>${esc(v.sim)}</td><td>${esc(v.nao)}</td><td>${esc(v.abst)}</td><td>${esc(v.resultado)}</td></tr>`).join('')}</tbody></table></details>`;
@@ -349,7 +403,7 @@
     const tt = termos();
     const lista = $('#lista');
     if (!res.length) {
-      lista.innerHTML = st.aba === 'seguidos' && !seguidos.size
+      lista.innerHTML = st.aba === 'seguidos' && !nSeg()
         ? '<div class="vazio">Você ainda não marcou nenhum projeto.<br>Clique na estrela <b>☆</b> ao lado do número de qualquer projeto para acompanhá-lo aqui.</div>'
         : `<div class="vazio">Nenhum projeto encontrado com os filtros atuais.${st.aba === 'alteracoes' ? '<br>Experimente ampliar o período de alterações.' : ''}</div>`;
     } else {
@@ -358,7 +412,7 @@
     $('#btnMais').hidden = res.length <= st.limite;
     $('#btnMais').textContent = `Mostrar mais (${res.length - st.limite} restantes)`;
     $('#contagem').textContent = `${res.length} projeto${res.length === 1 ? '' : 's'}`;
-    $('#nSeguidos').textContent = seguidos.size ? `(${seguidos.size})` : '';
+    $('#nSeguidos').textContent = nSeg() ? `(${nSeg()})` : '';
     $('#nAprovados').textContent = `(${nAprov})`;
     $('#nArquivados').textContent = `(${nArq})`;
     const encAba = st.aba === 'aprovados' || st.aba === 'arquivados';
@@ -381,7 +435,7 @@
     const per = F.periodo.options[F.periodo.selectedIndex].text.toLowerCase();
     const segAlt = procs.filter((p) => segue(p) && p.eventos.some(noP)).length;
     $('#kpis').innerHTML = [
-      ['seguidos', seguidos.size ? `${segAlt}<small> / ${seguidos.size}</small>` : '0', seguidos.size ? `acompanhados com alterações (${per})` : 'projetos acompanhados (clique ☆ nos projetos)', 'k-seg'],
+      ['seguidos', nSeg() ? `${segAlt}<small> / ${nSeg()}</small>` : '0', nSeg() ? `acompanhados com alterações (${per})` : 'projetos acompanhados (clique ☆ nos projetos)', 'k-seg'],
       ['todos', ativos.length, 'projetos em tramitação', ''],
       ['alterados', alterados, `com alterações (${per})`, ''],
       ['novos', novos, `novos projetos (${per})`, ''],
@@ -475,7 +529,7 @@
   async function exportar(tipo) {
     if (!ultimoResultado.length) { toast('Nada a exportar com os filtros atuais.'); return; }
     const info = descricaoFiltros();
-    const ctx = { processos: ultimoResultado, filtros: info, ultimaColeta: D.ultimaColeta, rotuloRelev: ROTULO_RELEV, classeEvento, fmtData, segue };
+    const ctx = { processos: ultimoResultado, filtros: info, ultimaColeta: D.ultimaColeta, rotuloRelev: ROTULO_RELEV, classeEvento, fmtData, segue, casaNome: C.nome, casaArq: C.arq };
     const btn = tipo === 'xlsx' ? $('#btnExcel') : $('#btnWord'); btn.disabled = true;
     try {
       if (tipo === 'xlsx') await window.Exportar.excel(ctx); else await window.Exportar.word(ctx);

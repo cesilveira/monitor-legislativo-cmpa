@@ -1,0 +1,30 @@
+{
+  "_instrucoes": "Monitoramento federal (Câmara dos Deputados e Senado Federal). 'acompanhar' = proposições sempre monitoradas, mesmo que as buscas não as encontrem (casa: cd = Câmara dos Deputados, sf = Senado Federal). 'buscas' = termos pesquisados nas palavras-chave/indexação das proposições; os resultados só entram no painel se a ementa ou a indexação atenderem às 'regras' (relação direta ou indireta com a PGM). As regras usam expressões regulares sobre o texto em MAIÚSCULAS e SEM ACENTOS. Edite à vontade: o coletor relê este arquivo a cada execução.",
+  "acompanhar": [
+    { "casa": "sf", "sigla": "PEC", "numero": 28,   "ano": 2023, "nota": "Inclui os procuradores municipais na advocacia pública (art. 132 da CF)" },
+    { "casa": "cd", "sigla": "PEC", "numero": 17,   "ano": 2024, "nota": "Autonomia da advocacia pública" },
+    { "casa": "cd", "sigla": "PEC", "numero": 82,   "ano": 2007, "nota": "Autonomia da advocacia pública" },
+    { "casa": "cd", "sigla": "PL",  "numero": 1893, "ano": 2026, "nota": "Negociação coletiva e representação sindical dos servidores" },
+    { "casa": "sf", "sigla": "PL",  "numero": 6099, "ano": 2026, "nota": "Verbas indenizatórias fora do teto (§ 11 do art. 37 da CF)" },
+    { "casa": "cd", "sigla": "PL",  "numero": 3544, "ano": 2025, "nota": "Honorários de sucumbência da União como recurso público" },
+    { "casa": "cd", "sigla": "PL",  "numero": 2318, "ano": 2026, "nota": "Honorários de sucumbência (apensado ao PL 3544/2025)" }
+  ],
+  "tipos_cd": ["PEC", "PLP", "PL", "PDL", "MPV", "PLV"],
+  "tipos_sf": ["PEC", "PLP", "PL", "PLS", "PDL", "MPV", "PLV", "PLN"],
+  "buscas_cd": ["procurador", "procuradores", "procuradoria", "advocacia publica", "advogado publico", "honorarios", "sucumbencia", "teto remuneratorio", "verbas indenizatorias"],
+  "buscas_sf": ["procurador", "advocacia pública", "honorários", "sucumbência", "teto remuneratório", "verba indenizatória"],
+  "busca_desde": "2019-02-01",
+  "limiar_media": 4,
+  "regras": [
+    { "nivel": "direta", "peso": 20, "padrao": "PROCURADOR(ES|A|AS)? (DO |DOS )?MUNICIPI|PROCURADOR(ES|A|AS)? MUNICIPA(L|IS)|PROCURADORIAS?([- ]GERA(L|IS))? (DO |DOS )?MUNICIPI|PROCURADORIAS? MUNICIPA(L|IS)", "motivo": "Trata de procuradores/procuradorias municipais" },
+    { "nivel": "direta", "peso": 15, "padrao": "ADVOCACIA PUBLICA|ADVOGADOS? PUBLICOS?|ART(IGO)?\\.? 132 DA CONSTITUICAO", "motivo": "Trata da advocacia pública" },
+    { "nivel": "direta", "peso": 25, "padrao": "HONORARIOS.{0,60}(ADVOCAT|SUCUMB|ADVOGAD|PROCURADOR)|(ADVOCAT|SUCUMB|ADVOGAD|PROCURADOR).{0,60}HONORARIOS|VERBAS? HONORARIA|\\b13\\.?327\\b", "motivo": "Trata de honorários advocatícios/sucumbenciais" },
+    { "nivel": "indireta", "peso": 5, "padrao": "TETO REMUNERATORIO|LIMITES? REMUNERATORIOS?|INCISO XI DO (CAPUT DO )?ART(IGO)?\\.? 37|§ ?11 DO ART(IGO)?\\.? 37|PARCELAS? (DE CARATER )?INDENIZATORI|VERBAS? INDENIZATORI", "motivo": "Teto remuneratório / verbas indenizatórias (afeta a remuneração dos procuradores)" },
+    { "nivel": "indireta", "peso": 5, "padrao": "ADVOCACIA[- ]GERAL DA UNIAO|PROCURADORIAS?[- ]GERA(L|IS) DOS? (ESTADOS?|DISTRITO FEDERAL|FAZENDA)|PROCURADOR(ES)? D(O|OS) ESTADOS?|PROCURADOR(ES)? DA FAZENDA|PROCURADOR(ES)? FEDERA(L|IS)", "motivo": "Carreiras da advocacia pública da União/Estados (paradigma para os procuradores municipais)" },
+    { "nivel": "indireta", "peso": 5, "padrao": "(NEGOCIACAO COLETIVA|SINDICA|GREVE).{0,100}SERVIDOR|SERVIDOR.{0,100}(NEGOCIACAO COLETIVA|SINDICA|GREVE)", "motivo": "Negociação coletiva / sindicalização de servidores públicos" },
+    { "nivel": "indireta", "peso": 4, "padrao": "DIVIDA ATIVA|EXECUC(AO|OES) FISCA(L|IS)|LEI (N )?6\\.?830", "motivo": "Dívida ativa / execução fiscal (atribuição da PGM)" },
+    { "nivel": "indireta", "peso": 4, "padrao": "PRECATORIO|REQUISIC(AO|OES) DE PEQUENO VALOR", "motivo": "Precatórios / RPV (atribuição da PGM)" },
+    { "nivel": "indireta", "peso": 4, "padrao": "TRANSACAO TRIBUTARIA|CAMARAS? DE (PREVENCAO|CONCILIACAO|MEDIACAO)|AUTOCOMPOSICAO.{0,60}(ADMINISTRACAO|FAZENDA|PUBLIC)", "motivo": "Transação / autocomposição envolvendo a Fazenda Pública" },
+    { "nivel": "indireta", "peso": 3, "padrao": "ESTATUTO DA (ADVOCACIA|OAB)|LEI (N )?8\\.?906|PRERROGATIVAS?.{0,40}ADVOGAD", "motivo": "Estatuto da Advocacia / prerrogativas do advogado" }
+  ]
+}
