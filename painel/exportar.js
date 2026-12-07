@@ -86,8 +86,8 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
 
   async function excel(ctx) {
     const { processos, classeEvento, fmtData } = ctx;
-    const cab1 = ['Matéria', 'Processo', 'Espécie', 'Ementa (objeto)', 'Autoria', 'Situação', 'Resultado / desfecho', 'Norma (lei/resolução)', 'Localização atual', 'Abertura', 'Últ. tramitação', 'Relevância PGM', 'Motivos da relevância', 'Temas', 'Natureza', 'Alterações no período', 'Novos documentos no período', 'Endereço do processo', 'Acompanhado'];
-    const lar1 = [14, 11, 8, 70, 26, 20, 30, 22, 24, 11, 12, 22, 60, 22, 24, 60, 50, 42, 12];
+    const cab1 = ['Matéria', 'Processo', 'Espécie', 'Ementa (objeto)', 'Autoria', 'Situação', 'Resultado / desfecho', 'Norma (lei/resolução)', 'Localização atual', 'Abertura', 'Últ. tramitação', 'Relevância PGM', 'Motivos da relevância', 'Documentos de interesse da PGM', 'Temas', 'Natureza', 'Alterações no período', 'Novos documentos no período', 'Endereço do processo', 'Acompanhado'];
+    const lar1 = [14, 11, 8, 70, 26, 20, 30, 22, 24, 11, 12, 22, 60, 60, 22, 24, 60, 50, 42, 12];
     const l1 = processos.map((p) => {
       const evs = p.evPeriodo || [];
       const docs = evs.filter((e) => e.tipo === 'novo_documento');
@@ -96,6 +96,7 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
         p.cat === 'aprovado' || p.cat === 'arquivado' ? (p.desfecho || '') : 'Em tramitação',
         p.lei ? { v: p.lei.t, link: p.lei.u } : '', p.localizacao,
         fmtData(p.abertura), fmtData(p.ultTram), NIVEL[p.relev.nivel] || '', p.relev.motivos.map(motivoTxt).join('\n'),
+        p.docs.filter((d) => d.pgm).map((d) => `${d.tipo ? d.tipo + ' – ' : ''}${d.t} [PGM ${d.pgm.n === 'alta' ? 'direta' : 'indireta'}: ${d.pgm.m.map((m) => m.motivo).join('; ')}]`).join('\n'),
         p.temas.join(', '), p.natureza || '',
         evs.map((e) => `${fmtData(e.data)} – ${classeEvento(e)[1]}: ${e.desc}`).join('\n'),
         docs.map((e) => e.desc).join('\n'), { v: p.url, link: p.url }, ctx.segue && ctx.segue(p) ? 'Sim' : '',
@@ -119,7 +120,7 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
       ['docProps/core.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>Monitor Legislativo – ${x(ctx.filtros.titulo)}</dc:title><dc:creator>Monitor Legislativo</dc:creator></cp:coreProperties>`],
       ['xl/workbook.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Projetos" sheetId="1" r:id="rId1"/><sheet name="Alterações" sheetId="2" r:id="rId2"/></sheets><definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">Projetos!$A$1:$S$${l1.length + 1}</definedName><definedName name="_xlnm._FilterDatabase" localSheetId="1" hidden="1">'Alterações'!$A$1:$G$${l2.length + 1}</definedName></definedNames></workbook>`],
+<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Projetos" sheetId="1" r:id="rId1"/><sheet name="Alterações" sheetId="2" r:id="rId2"/></sheets><definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">Projetos!$A$1:$T$${l1.length + 1}</definedName><definedName name="_xlnm._FilterDatabase" localSheetId="1" hidden="1">'Alterações'!$A$1:$G$${l2.length + 1}</definedName></definedNames></workbook>`],
       ['xl/_rels/workbook.xml.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet2.xml"/><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
       ['xl/styles.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -199,6 +200,15 @@ ${links.length ? `<hyperlinks>${links.map((l, i) => `<hyperlink ref="${l.ref}" r
             corpo += par(run(`${m.motivo} – no texto de `, { sz: 19 }) + hl(m.doc || 'documento', m.url, { sz: 19 }) + run(':', { sz: 19 }), { ind: 360, depois: 0 });
             corpo += par(run(m.trecho || '', { i: true, sz: 18, cor: '52606D' }), { ind: 720, depois: 40 });
           });
+        }
+        const docsPgm = p.docs.filter((d) => d.pgm);
+        if (docsPgm.length) {
+          corpo += par(run(`Documentos de interesse da PGM (${docsPgm.length}):`, { b: true, sz: 19, cor: COR.alta }), { depois: 0, keep: true });
+          docsPgm.slice(0, 20).forEach((d) => {
+            corpo += par(run('• ' + (d.tipo ? d.tipo + ' – ' : ''), { sz: 19 }) + hl(d.t, d.u, { sz: 19 })
+              + run(` (PGM ${d.pgm.n === 'alta' ? 'direta' : 'indireta'}: ${d.pgm.m.map((m) => m.motivo).join('; ')})`, { sz: 18, cor: COR[d.pgm.n] }), { ind: 360, depois: 20 });
+          });
+          if (docsPgm.length > 20) corpo += par(run(`… e mais ${docsPgm.length - 20} documentos.`, { i: true, sz: 18, cor: '52606D' }), { ind: 360, depois: 40 });
         }
         const evs = p.evPeriodo || [];
         if (evs.length) {

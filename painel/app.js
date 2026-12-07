@@ -268,6 +268,7 @@
       if (st.aba !== 'alteracoes' && F.alteracao.value && !p.evPeriodo.length) continue;
       if (st.aba === 'pgm' && ordRelev[p.relev.nivel] < 2 && relMin < 1) continue;
       if (relMin && ordRelev[p.relev.nivel] < relMin) continue;
+      if (F.relev.value === 'docs' && !p.docs.some((d) => d.pgm)) continue;
       if (F.tipo.value && p.tipo !== F.tipo.value) continue;
       if (F.tema.value && !p.temas.includes(F.tema.value)) continue;
       if (tt.length) { const ti = textoDe(p); if (!tt.every((t) => p.busca.includes(t) || (ti && ti.includes(t)))) continue; }
@@ -324,10 +325,12 @@
     return ({ nova_tramitacao: ['t-tram', 'Tramitação'], mudanca_situacao: ['t-sit', 'Situação'], novo_processo: ['t-novo', 'Novo projeto'],
       nova_votacao: ['t-vot', 'Votação'], saiu_tramitacao: ['t-saiu', 'Saiu de tramitação'] })[e.tipo] || ['t-doc', e.tipo];
   }
-  function htmlEvento(e, tt) {
+  // selo de relação do documento com a PGM (d.pgm = { n: 'alta'|'media', m: [{motivo, termo, fonte, trecho}] })
+  const seloDocPgm = (pg) => (pg ? `<span class="selo-doc ${pg.n}" title="${esc(pg.m.map((m) => m.motivo).join(' · '))}">PGM · ${pg.n === 'alta' ? 'direta' : 'indireta'}</span>` : '');
+  function htmlEvento(e, tt, pgmDoc) {
     const [c, r] = classeEvento(e);
     const desc = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${realcar(e.desc, tt)}</a>` : realcar(e.desc, tt);
-    return `<li class="ev"><span class="d">${fmtData(e.data)}</span><span class="t ${c}">${esc(r)}</span><span>${desc}${e.inicial ? ' <span class="ini" title="Registrado na carga inicial a partir do histórico de tramitação do site">(histórico)</span>' : ''}</span></li>`;
+    return `<li class="ev"><span class="d">${fmtData(e.data)}</span><span class="t ${c}">${esc(r)}</span><span>${desc}${e.url && pgmDoc ? ' ' + seloDocPgm(pgmDoc.get(e.url)) : ''}${e.inicial ? ' <span class="ini" title="Registrado na carga inicial a partir do histórico de tramitação do site">(histórico)</span>' : ''}</span></li>`;
   }
 
   function seloDesfecho(p) {
@@ -345,6 +348,8 @@
     const ehNovo = p.eventos.some((e) => e.tipo === 'novo_processo' && corte()(e));
     const evs = p.evPeriodo.length ? p.evPeriodo : [];
     const docsNovos = new Set(p.eventos.filter((e) => e.tipo === 'novo_documento' && corte()(e)).map((e) => e.url));
+    const docsPgm = p.docs.filter((d) => d.pgm);
+    const pgmDoc = new Map(docsPgm.map((d) => [d.u, d.pgm]));
     const sg = segue(p);
     let h = `<article class="card r-${r}${sg ? ' seguido' : ''}">
       <div class="card-topo">
@@ -381,10 +386,18 @@
     if (ti) h += `<div class="bloco integral"><h4>Encontrado no texto integral dos documentos</h4><blockquote class="trecho">${realcar(ti, tt)}</blockquote></div>`;
     if (evs.length) {
       const mostrar = evs.slice(0, 8);
-      h += `<div class="bloco alt"><h4>Alterações no período (${evs.length})</h4><ul style="list-style:none;padding:0">${mostrar.map((e) => htmlEvento(e, tt)).join('')}</ul>${evs.length > 8 ? `<div class="ini">… e mais ${evs.length - 8}</div>` : ''}</div>`;
+      h += `<div class="bloco alt"><h4>Alterações no período (${evs.length})</h4><ul style="list-style:none;padding:0">${mostrar.map((e) => htmlEvento(e, tt, pgmDoc)).join('')}</ul>${evs.length > 8 ? `<div class="ini">… e mais ${evs.length - 8}</div>` : ''}</div>`;
     }
-    h += `<details><summary>Documentos (${p.docs.length})</summary><ul class="docs">${p.docs.map((d) =>
-      `<li><span class="tp">${esc(d.tipo)}</span><a href="${esc(d.u)}" target="_blank" rel="noopener">${realcar(d.t, tt)}</a>${docsNovos.has(d.u) ? '<span class="nv">NOVO</span>' : ''}${d.txt === 'vazio' ? '<span class="semtxt" title="Documento digitalizado (imagem): o texto não pôde ser lido automaticamente">sem texto legível</span>' : ''}</li>`).join('') || '<li>Nenhum documento publicado.</li>'}</ul></details>`;
+    if (docsPgm.length) {
+      const MAX = 6; const altos = docsPgm.filter((d) => d.pgm.n === 'alta').length;
+      const motivosDoc = (d) => d.pgm.m.map((m) => m.fonte === 'texto'
+        ? `<div class="dm">${esc(m.motivo)} <span class="termo">— no texto:</span><blockquote class="trecho">${destacarTermo(m.trecho, m.termo)}</blockquote></div>`
+        : `<div class="dm">${esc(m.motivo)} <span class="termo">— no título: “${esc(m.termo)}”</span></div>`).join('');
+      h += `<div class="bloco docpgm${altos ? '' : ' m'}"><h4>Documentos de interesse da PGM (${docsPgm.length})</h4><ul class="docs">${docsPgm.slice(0, MAX).map((d) =>
+        `<li><span class="tp">${esc(d.tipo)}</span><a href="${esc(d.u)}" target="_blank" rel="noopener">${realcar(d.t, tt)}</a>${seloDocPgm(d.pgm)}${docsNovos.has(d.u) ? '<span class="nv">NOVO</span>' : ''}${motivosDoc(d)}</li>`).join('')}</ul>${docsPgm.length > MAX ? `<div class="ini">… e mais ${docsPgm.length - MAX}, destacados na lista de documentos abaixo.</div>` : ''}</div>`;
+    }
+    h += `<details><summary>Documentos (${p.docs.length}${docsPgm.length ? ` · <span class="sum-pgm">${docsPgm.length} de interesse da PGM</span>` : ''})</summary><ul class="docs">${p.docs.map((d) =>
+      `<li${d.pgm ? ` class="doc-pgm ${d.pgm.n}"` : ''}><span class="tp">${esc(d.tipo)}</span><a href="${esc(d.u)}" target="_blank" rel="noopener">${realcar(d.t, tt)}</a>${seloDocPgm(d.pgm)}${docsNovos.has(d.u) ? '<span class="nv">NOVO</span>' : ''}${d.txt === 'vazio' ? '<span class="semtxt" title="Documento digitalizado (imagem): o texto não pôde ser lido automaticamente">sem texto legível</span>' : ''}</li>`).join('') || '<li>Nenhum documento publicado.</li>'}</ul></details>`;
     if (FED) h += `<details><summary>Tramitação (${p.tram.length})</summary><table class="tram"><thead><tr><th>Data</th><th>Órgão</th><th>Andamento</th></tr></thead><tbody>${p.tram.map((t) =>
       `<tr><td>${fmtData(t.data)}</td><td>${esc(t.orgao)}</td><td>${realcar(t.desc, tt)}</td></tr>`).join('')}</tbody></table></details>`;
     else h += `<details><summary>Tramitação (${p.tram.length})</summary><table class="tram"><thead><tr><th>Setor</th><th>Chegada</th><th>Saída</th><th>Situação</th></tr></thead><tbody>${p.tram.map((t) =>

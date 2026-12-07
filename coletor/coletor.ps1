@@ -134,10 +134,24 @@ function Natureza([string]$ementa) {
 
 # ---------------------------------------------------------------- regras de relevância
 $Cfg = $Json.DeserializeObject([IO.File]::ReadAllText($ArqRegras, $Utf8))
+# Converte um padrão escrito para a ementa (palavras separadas por um espaço) em padrão para o texto
+# integral, onde as palavras podem estar separadas por quebras de linha ou vários espaços.
+function PadraoParaTexto([string]$padrao) {
+  $sb = New-Object Text.StringBuilder; $colchete = $false; $esc = $false
+  foreach ($c in $padrao.ToCharArray()) {
+    if ($esc) { [void]$sb.Append($c); $esc = $false; continue }
+    if ($c -eq '\') { [void]$sb.Append($c); $esc = $true; continue }
+    if ($c -eq '[') { $colchete = $true } elseif ($c -eq ']') { $colchete = $false }
+    if ($c -eq ' ') { [void]$sb.Append($(if ($colchete) { '\s' } else { '\s+' })) } else { [void]$sb.Append($c) }
+  }
+  return $sb.ToString()
+}
 $RegrasCompiladas = @()
 foreach ($r in $Cfg['regras']) {
   $rt = $null
   if ($r.ContainsKey('padrao_texto') -and $r['padrao_texto']) { $rt = [regex]::new($r['padrao_texto'], 'IgnoreCase, Singleline') }
+  # regras de relação direta também são procuradas no texto integral dos documentos
+  elseif ($r['nivel'] -eq 'direta') { $rt = [regex]::new((PadraoParaTexto $r['padrao']), 'IgnoreCase') }
   $RegrasCompiladas += @{ re = [regex]::new($r['padrao'], 'IgnoreCase'); reTexto = $rt; nivel = $r['nivel']; peso = [int]$r['peso']; motivo = $r['motivo'] }
 }
 $TemasCompilados = @()
@@ -269,28 +283,43 @@ function Classificar($p) {
   $titulos = @($p['docs'] | ForEach-Object { $_['t'] }) -join ' | '
   $texto = Normalizar ("$($p['ementa']) | $titulos")
   $score = 0; $direta = $false; $motivos = @()
-  # textos integrais disponíveis (carregados só se alguma regra usar)
-  $textos = $null
+  # textos integrais disponíveis
+  $textos = @()
+  foreach ($d in $p['docs']) {
+    if (-not (DocComTexto $d)) { continue }
+    $a = ArqTexto $p $d
+    if (-not (Test-Path $a)) { $d['txt'] = ''; continue }
+    $o = [IO.File]::ReadAllText($a, $Utf8)
+    if ($o.Length -lt 40) { $d['txt'] = 'vazio'; continue }
+    $d['txt'] = 'ok'
+    $textos += ,@($d, $o, (NormalizarMesmoTamanho $o))
+  }
+  # relação de cada documento com a PGM: título (todas as regras) e texto integral (regras com padrão para texto)
+  $porDoc = @{}
+  foreach ($d in $p['docs']) {
+    $tn = Normalizar $d['t']; $ms = @()
+    foreach ($r in $RegrasCompiladas) { $m = $r.re.Match($tn); if ($m.Success) { $ms += @{ nivel = $r.nivel; motivo = $r.motivo; termo = $m.Value.Trim(); fonte = 'titulo' } } }
+    $porDoc[[string]$d['u']] = $ms
+  }
+  foreach ($tx in $textos) {
+    $u = [string]$tx[0]['u']; $ms = @($porDoc[$u])
+    foreach ($r in $RegrasCompiladas) {
+      if (-not $r.reTexto -or @($ms | Where-Object { $_.motivo -eq $r.motivo }).Count) { continue }
+      $mt = $r.reTexto.Match($tx[2])
+      if ($mt.Success) {
+        $ms += @{ nivel = $r.nivel; motivo = $r.motivo; termo = ($tx[1].Substring($mt.Index, $mt.Length) -replace '\s+', ' ').Trim(); fonte = 'texto'; trecho = (Trecho2 $tx[1] $mt.Index $mt.Length) }
+      }
+    }
+    $porDoc[$u] = $ms
+  }
   foreach ($r in $RegrasCompiladas) {
     $m = $r.re.Match($texto)
     $achou = $null
     if ($m.Success) { $achou = @{ motivo = $r.motivo; termo = $m.Value.Trim(); nivel = $r.nivel; fonte = 'ementa' } }
     elseif ($r.reTexto) {
-      if ($null -eq $textos) {
-        $textos = @()
-        foreach ($d in $p['docs']) {
-          if (-not (DocComTexto $d)) { continue }
-          $a = ArqTexto $p $d
-          if (Test-Path $a) { $o = [IO.File]::ReadAllText($a, $Utf8); if ($o.Length) { $textos += ,@($d, $o, (NormalizarMesmoTamanho $o)) } }
-        }
-      }
       foreach ($tx in $textos) {
-        $mt = $r.reTexto.Match($tx[2])
-        if ($mt.Success) {
-          $achou = @{ motivo = $r.motivo; termo = ($tx[1].Substring($mt.Index, $mt.Length) -replace '\s+', ' ').Trim(); nivel = $r.nivel
-                      fonte = 'texto'; doc = $tx[0]['t']; url = $tx[0]['u']; trecho = (Trecho2 $tx[1] $mt.Index $mt.Length) }
-          break
-        }
+        $mk = @($porDoc[[string]$tx[0]['u']] | Where-Object { $_.motivo -eq $r.motivo -and $_.fonte -eq 'texto' }) | Select-Object -First 1
+        if ($mk) { $achou = @{ motivo = $r.motivo; termo = $mk.termo; nivel = $r.nivel; fonte = 'texto'; doc = $tx[0]['t']; url = $tx[0]['u']; trecho = $mk.trecho }; break }
       }
     }
     if ($achou) {
@@ -300,10 +329,11 @@ function Classificar($p) {
     }
   }
   foreach ($d in $p['docs']) {
-    if (DocComTexto $d) {
-      $a = ArqTexto $p $d
-      $d['txt'] = if (-not (Test-Path $a)) { '' } elseif ((Get-Item $a).Length -lt 40) { 'vazio' } else { 'ok' }
-    }
+    $ms = @($porDoc[[string]$d['u']])
+    if ($ms.Count) {
+      $d['pgm'] = @{ n = $(if (@($ms | Where-Object { $_.nivel -eq 'direta' }).Count) { 'alta' } else { 'media' })
+                     m = @($ms | ForEach-Object { $x = @{ motivo = $_.motivo; termo = $_.termo; fonte = $_.fonte }; if ($_.trecho) { $x['trecho'] = $_.trecho }; $x }) }
+    } elseif ($d.ContainsKey('pgm')) { [void]$d.Remove('pgm') }
   }
   $nivel = if ($direta) { 'alta' } elseif ($score -ge $LimiarMedia) { 'media' } elseif ($score -gt 0) { 'baixa' } else { 'nenhuma' }
   $p['relev'] = @{ nivel = $nivel; score = $score; motivos = $motivos }

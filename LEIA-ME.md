@@ -59,8 +59,9 @@ diária, logo após a coleta municipal, ~3 min), pelos serviços oficiais de dad
 - as proposições da **lista de acompanhamento** de `config\federal.json` (sempre, mesmo encerradas);
 - as encontradas pelas **buscas por palavra-chave** do mesmo arquivo (procurador, advocacia pública,
   honorários, sucumbência, teto remuneratório…) que estejam em tramitação e cuja ementa ou indexação
-  atenda às regras federais (relação direta: procuradores municipais, advocacia pública, honorários;
-  indireta: teto/verbas indenizatórias, carreiras da AGU/PGEs, sindicalização de servidores, dívida
+  atenda às regras federais (relação direta: procuradores municipais, advocacia pública – inclusive
+  AGU, PGEs e PGFN –, honorários;
+  indireta: teto/verbas indenizatórias, sindicalização de servidores, dívida
   ativa, precatórios, transação).
 
 Para acompanhar outra proposição federal, acrescente uma linha em `"acompanhar"` no

@@ -98,6 +98,15 @@ function Classificar($p) {
       $motivos += @{ motivo = $r.motivo; termo = $m.Value.Trim(); nivel = $r.nivel; fonte = 'ementa' }
     }
   }
+  # relação de cada documento com a PGM, pelo título/descrição (sem a ementa, que o Senado repete nas descrições)
+  $en = Normalizar $p['ementa']
+  foreach ($d in @($p['docs'])) {
+    $tn = Normalizar $d['t']; if ($en.Length -gt 30) { $tn = $tn.Replace($en, ' ').Replace($en.TrimEnd('.'), ' ') }
+    $ms = @()
+    foreach ($r in $Regras) { $m = $r.re.Match($tn); if ($m.Success) { $ms += @{ motivo = $r.motivo; termo = $m.Value.Trim(); fonte = 'titulo'; nivel = $r.nivel } } }
+    if ($ms.Count) { $d['pgm'] = @{ n = $(if (@($ms | Where-Object { $_.nivel -eq 'direta' }).Count) { 'alta' } else { 'media' }); m = @($ms | ForEach-Object { @{ motivo = $_.motivo; termo = $_.termo; fonte = $_.fonte } }) } }
+    elseif ($d.ContainsKey('pgm')) { [void]$d.Remove('pgm') }
+  }
   $chave = "$($p['casa'])|$($p['tipo'])|$($p['numero'])|$($p['ano'])".ToUpper()
   $p['acompanhada'] = $Acompanhar.ContainsKey($chave)
   if ($p['acompanhada']) {
@@ -211,6 +220,7 @@ function CompletarCD($p) {
   $p.Remove('inteiroTeor')
   $ultimo = $p['tram'] | Select-Object -First 1
   if ($ultimo -and $ultimo['data'] -gt $p['ultTram']) { $p['ultTram'] = $ultimo['data'] }
+  Classificar $p
   DesfechoCD $p $tr
 }
 
