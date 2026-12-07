@@ -58,6 +58,6 @@ if (-not $SemTextos) {
   Registrar 'Etapa 2: extraindo os textos integrais pendentes...'
   $codigo = Executar @('-SoTextos')
   if ($codigo -ne 0) { Registrar "A extração de textos terminou com erro (código $codigo)." ; exit $codigo }
-  $ok = (Enviar 'Textos') -and $ok
+  $ok = (Enviar 'Extração de textos') -and $ok
 }
 if ($ok) { exit 0 } else { exit 1 }
