@@ -68,6 +68,10 @@ Para acompanhar outra proposição federal, acrescente uma linha em `"acompanhar
 `config\federal.json` (ex.: `{ "casa": "cd", "sigla": "PL", "numero": 1234, "ano": 2026, "nota": "…" }`;
 `cd` = Câmara dos Deputados, `sf` = Senado). Dados ficam em `dados\estado-federal.json`.
 
+O texto integral (PDF) de todos os documentos das proposições em tramitação ou da lista é extraído
+uma única vez (`dados\textos-federal\`). As regras de relação direta são procuradas nele, e os
+documentos encontrados aparecem destacados em cada projeto ("Documentos de interesse da PGM").
+
 ## O que é detectado a cada coleta
 
 Novos projetos, novos documentos (identificados pelo endereço do arquivo e classificados como

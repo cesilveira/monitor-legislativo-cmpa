@@ -7,8 +7,12 @@
   Uso:
     powershell -ExecutionPolicy Bypass -File coletor-federal.ps1                  # coleta completa
     powershell -ExecutionPolicy Bypass -File coletor-federal.ps1 -SoReclassificar # só reaplica as regras (sem internet)
+    powershell -ExecutionPolicy Bypass -File coletor-federal.ps1 -SemTextos       # coleta sem extrair textos integrais
+
+  Texto integral: o texto dos documentos (PDF) das proposições em tramitação ou da lista de acompanhamento
+  é extraído uma única vez e guardado em dados\textos-federal\. As regras de relação direta são procuradas nele.
 #>
-param([switch]$SoReclassificar, [int]$PausaMs = 100)
+param([switch]$SoReclassificar, [switch]$SemTextos, [int]$PausaMs = 100)
 
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
@@ -21,9 +25,12 @@ $DirLogs   = Join-Path $DirDados 'logs'
 $ArqEstado = Join-Path $DirDados 'estado-federal.json'
 $ArqCfg    = Join-Path $Raiz 'config\federal.json'
 $ArqJs     = Join-Path $Raiz 'painel\dados-federal.js'
+$ArqJsTxt  = Join-Path $Raiz 'painel\textos-federal.js'
+$DirTextos = Join-Path $DirDados 'textos-federal'
 $ApiCD     = 'https://dadosabertos.camara.leg.br/api/v2'
 $ApiSF     = 'https://legis.senado.leg.br/dadosabertos'
-foreach ($d in @($DirDados, $DirLogs)) { if (-not (Test-Path $d)) { New-Item -ItemType Directory -Path $d | Out-Null } }
+. (Join-Path $PSScriptRoot 'texto-comum.ps1')
+foreach ($d in @($DirDados, $DirLogs, $DirTextos)) { if (-not (Test-Path $d)) { New-Item -ItemType Directory -Path $d | Out-Null } }
 
 try { $AgoraDt = [TimeZoneInfo]::ConvertTimeBySystemTimeZoneId([DateTime]::UtcNow, 'E. South America Standard Time') }
 catch { $AgoraDt = [DateTime]::UtcNow.AddHours(-3) }
@@ -83,7 +90,16 @@ function Esc([string]$s) { return [uri]::EscapeDataString($s) }
 # ---------------------------------------------------------------- configuração e regras
 $Cfg = $Json.DeserializeObject([IO.File]::ReadAllText($ArqCfg, $Utf8))
 $Regras = @()
-foreach ($r in $Cfg['regras']) { $Regras += @{ re = [regex]::new($r['padrao'], 'IgnoreCase'); nivel = $r['nivel']; peso = [int]$r['peso']; motivo = $r['motivo'] } }
+foreach ($r in $Cfg['regras']) {
+  # regras de relação direta também são procuradas no texto integral dos documentos
+  $rt = if ($r['nivel'] -eq 'direta') { [regex]::new((PadraoParaTexto $r['padrao']), 'IgnoreCase') } else { $null }
+  $Regras += @{ re = [regex]::new($r['padrao'], 'IgnoreCase'); reTexto = $rt; nivel = $r['nivel']; peso = [int]$r['peso']; motivo = $r['motivo'] }
+}
+$Md5 = [Security.Cryptography.MD5]::Create()
+function ArqTexto($p, $d) {
+  $h = -join ($Md5.ComputeHash([Text.Encoding]::UTF8.GetBytes([string]$d['u'])) | ForEach-Object { $_.ToString('x2') })
+  return Join-Path (Join-Path $DirTextos ([string]$p['id'])) "$h.txt"
+}
 $LimiarMedia = [int]$Cfg['limiar_media']
 $Acompanhar = @{}
 foreach ($a in $Cfg['acompanhar']) { $Acompanhar["$($a['casa'])|$($a['sigla'])|$($a['numero'])|$($a['ano'])".ToUpper()] = $a }
@@ -98,14 +114,42 @@ function Classificar($p) {
       $motivos += @{ motivo = $r.motivo; termo = $m.Value.Trim(); nivel = $r.nivel; fonte = 'ementa' }
     }
   }
-  # relação de cada documento com a PGM, pelo título/descrição (sem a ementa, que o Senado repete nas descrições)
+  # relação de cada documento com a PGM: título/descrição (sem a ementa, que o Senado repete nas descrições)
+  # e texto integral (regras de relação direta)
   $en = Normalizar $p['ementa']
+  $textoDireto = @{}   # motivo -> primeira ocorrência no texto de algum documento
   foreach ($d in @($p['docs'])) {
     $tn = Normalizar $d['t']; if ($en.Length -gt 30) { $tn = $tn.Replace($en, ' ').Replace($en.TrimEnd('.'), ' ') }
     $ms = @()
     foreach ($r in $Regras) { $m = $r.re.Match($tn); if ($m.Success) { $ms += @{ motivo = $r.motivo; termo = $m.Value.Trim(); fonte = 'titulo'; nivel = $r.nivel } } }
-    if ($ms.Count) { $d['pgm'] = @{ n = $(if (@($ms | Where-Object { $_.nivel -eq 'direta' }).Count) { 'alta' } else { 'media' }); m = @($ms | ForEach-Object { @{ motivo = $_.motivo; termo = $_.termo; fonte = $_.fonte } }) } }
-    elseif ($d.ContainsKey('pgm')) { [void]$d.Remove('pgm') }
+    $a = ArqTexto $p $d
+    if (Test-Path $a) {
+      $o = [IO.File]::ReadAllText($a, $Utf8)
+      if ($o.Length -lt 40) { $d['txt'] = 'vazio' }
+      else {
+        $d['txt'] = 'ok'; $nt = NormalizarMesmoTamanho $o
+        foreach ($r in $Regras) {
+          if (-not $r.reTexto -or @($ms | Where-Object { $_.motivo -eq $r.motivo }).Count) { continue }
+          $mt = $r.reTexto.Match($nt)
+          if ($mt.Success) {
+            $x = @{ motivo = $r.motivo; termo = ($o.Substring($mt.Index, $mt.Length) -replace '\s+', ' ').Trim(); fonte = 'texto'; nivel = $r.nivel; trecho = (Trecho2 $o $mt.Index $mt.Length) }
+            $ms += $x
+            if (-not $textoDireto.ContainsKey($r.motivo)) { $textoDireto[$r.motivo] = @{ x = $x; d = $d; r = $r } }
+          }
+        }
+      }
+    } elseif ($d.ContainsKey('txt')) { [void]$d.Remove('txt') }
+    if ($ms.Count) {
+      $d['pgm'] = @{ n = $(if (@($ms | Where-Object { $_.nivel -eq 'direta' }).Count) { 'alta' } else { 'media' })
+                     m = @($ms | ForEach-Object { $y = @{ motivo = $_.motivo; termo = $_.termo; fonte = $_.fonte }; if ($_.trecho) { $y['trecho'] = $_.trecho }; $y }) }
+    } elseif ($d.ContainsKey('pgm')) { [void]$d.Remove('pgm') }
+  }
+  # regras diretas encontradas só no texto integral também contam para a proposição
+  foreach ($k in $textoDireto.Keys) {
+    if (@($motivos | Where-Object { $_.motivo -eq $k }).Count) { continue }
+    $t = $textoDireto[$k]
+    $score += $t.r.peso; $direta = $true
+    $motivos += @{ motivo = $k; termo = $t.x.termo; nivel = 'direta'; fonte = 'texto'; doc = "$($t.d['tipo']): $($t.d['t'])"; url = $t.d['u']; trecho = $t.x.trecho }
   }
   $chave = "$($p['casa'])|$($p['tipo'])|$($p['numero'])|$($p['ano'])".ToUpper()
   $p['acompanhada'] = $Acompanhar.ContainsKey($chave)
@@ -312,6 +356,64 @@ function Comparar($novo, $antigo) {
   if ($antigo['ativo'] -and -not $novo['ativo']) { NovoEvento $novo 'saiu_tramitacao' "Encerrada a tramitação: $($novo['situacao'])" $Hoje $null }
 }
 
+# ---------------------------------------------------------------- texto integral dos documentos
+$script:ResTextos = @{ tentados = 0; ok = 0; vazios = 0; falhas = 0 }
+function ComTexto($p) { return $p['ativo'] -or $p['acompanhada'] -or $p['aguardando'] }
+function ObterTextos([array]$listaProcs) {
+  $pend = New-Object Collections.ArrayList
+  foreach ($p in $listaProcs) {
+    if (-not (ComTexto $p)) { continue }
+    foreach ($d in $p['docs']) { if ($d['u'] -and -not (Test-Path (ArqTexto $p $d))) { [void]$pend.Add(@($p, $d)) } }
+  }
+  if ($pend.Count -eq 0) { Log 'Textos federais: nenhum documento novo.'; return }
+  Log "Textos federais a extrair: $($pend.Count) documentos."
+  $tarefa = {
+    param($url, $arq, $lib, $pausa)
+    . $lib
+    Start-Sleep -Milliseconds $pausa
+    try {
+      [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+      $wc = New-Object Net.WebClient
+      $wc.Headers['User-Agent'] = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) MonitorLegislativo/1.0'
+      $bytes = $wc.DownloadData($url); $wc.Dispose()
+      $txt = ''
+      if ($bytes.Length -le 25MB) { try { $txt = TextoDeDocumento $bytes $url } catch { $txt = '' } }
+      $txt = ($txt -replace "[ \t]+", ' ' -replace "(\r?\n\s*)+", "`n").Trim()
+      $dir = Split-Path $arq -Parent; if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
+      [IO.File]::WriteAllText($arq, $txt, (New-Object Text.UTF8Encoding($false)))
+      if ($txt.Length -lt 40) { 'vazio' } else { 'ok' }
+    } catch { "falha: $url : $($_.Exception.Message)" }
+  }
+  $threads = [Math]::Max(2, [Math]::Min(6, [Environment]::ProcessorCount))
+  $pool = [RunspaceFactory]::CreateRunspacePool(1, $threads); $pool.Open()
+  $lib = Join-Path $PSScriptRoot 'pdf-texto.ps1'
+  $jobs = New-Object Collections.ArrayList
+  foreach ($par in $pend) {
+    $arq = ArqTexto $par[0] $par[1]
+    $ps = [PowerShell]::Create(); $ps.RunspacePool = $pool
+    [void]$ps.AddScript($tarefa).AddArgument([string]$par[1]['u']).AddArgument($arq).AddArgument($lib).AddArgument($PausaMs * $threads)
+    [void]$jobs.Add(@{ ps = $ps; h = $ps.BeginInvoke(); arq = $arq; url = [string]$par[1]['u'] })
+  }
+  $n = 0; $ok = 0; $vazios = 0; $falhas = 0; $t0 = Get-Date
+  foreach ($j in $jobs) {
+    if (-not $j.h.AsyncWaitHandle.WaitOne(600000)) {
+      $j.ps.Stop(); $j.ps.Dispose(); $n++; $falhas++
+      $dir = Split-Path $j.arq -Parent; if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
+      [IO.File]::WriteAllText($j.arq, '', $Utf8); Log "  tempo esgotado: $($j.url)"; continue
+    }
+    $r = @($j.ps.EndInvoke($j.h)); $j.ps.Dispose(); $n++
+    $res = if ($r.Count) { [string]$r[-1] } else { 'falha: sem resposta' }
+    if ($res -eq 'ok') { $ok++ } elseif ($res -eq 'vazio') { $vazios++ } else { $falhas++; if ($falhas -le 20) { Log "  $res" } }
+    if ($n % 100 -eq 0) {
+      $min = ((Get-Date) - $t0).TotalMinutes; $rest = ($pend.Count - $n) * $min / $n
+      Log ("  ... {0} de {1} textos ({2:N0} min restantes)" -f $n, $pend.Count, $rest)
+    }
+  }
+  $pool.Close(); $pool.Dispose()
+  Log "Textos federais: $ok extraídos, $vazios sem texto (digitalizados/vazios), $falhas falhas (serão tentados de novo) – $threads threads."
+  $script:ResTextos = @{ tentados = $pend.Count; ok = $ok; vazios = $vazios; falhas = $falhas }
+}
+
 # ---------------------------------------------------------------- execução
 $inicio = Get-Date
 $estado = $null
@@ -395,6 +497,10 @@ if ($SoReclassificar) {
     exit 2
   }
   Log ("Coleta federal: {0} proposições ({1} na Câmara, {2} no Senado), {3} falhas" -f $procs.Count, @($procs.Values | Where-Object { $_['casa'] -eq 'cd' }).Count, @($procs.Values | Where-Object { $_['casa'] -eq 'sf' }).Count, $falhas)
+  if (-not $SemTextos) {
+    ObterTextos @($procs.Values)
+    foreach ($p in $procs.Values) { Classificar $p }   # reaplica as regras com os textos novos
+  }
 }
 
 # ---------------------------------------------------------------- saída
@@ -403,6 +509,7 @@ $eventosFinais = @($eventos | Where-Object { $_['data'] -ge $corteEv -and $procs
 $execucoes = @(); if ($estado -and $estado['execucoes']) { $execucoes = @($estado['execucoes']) }
 if (-not $SoReclassificar) {
   $execucoes = @(@{ inicio = $inicio.ToString('yyyy-MM-dd HH:mm'); fim = (Get-Date).ToString('yyyy-MM-dd HH:mm'); tipo = 'federal'; processos = $procs.Count; falhasLeitura = $falhas
+                    textosExtraidos = $script:ResTextos.ok; falhasTextos = $script:ResTextos.falhas; semTextos = [bool]$SemTextos
                     novidades = @($eventosFinais | Where-Object { $_['coleta'] -eq $Hoje -and -not $_['inicial'] }).Count }) + $execucoes | Select-Object -First 20
 }
 $saida = [ordered]@{
@@ -410,7 +517,10 @@ $saida = [ordered]@{
   ultimaColeta = if ($SoReclassificar -and $estado) { $estado['ultimaColeta'] } else { $Agora }
   reclassificadoEm = $Agora
   inicioMonitoramento = if ($estado -and $estado['inicioMonitoramento']) { $estado['inicioMonitoramento'] } else { $Hoje }
-  status = @{ horario = '09:00' }
+  status = $(
+    $txOk = 0; $txVazio = 0; $txPend = 0
+    foreach ($p in $procs.Values) { if (-not (ComTexto $p)) { continue }; foreach ($d in $p['docs']) { if ($d['txt'] -eq 'ok') { $txOk++ } elseif ($d['txt'] -eq 'vazio') { $txVazio++ } else { $txPend++ } } }
+    @{ horario = '09:00'; textosOk = $txOk; textosVazios = $txVazio; textosPendentes = $txPend })
   execucoes = @($execucoes)
   processos = @($procs.Values | Sort-Object { $_['ultTram'] } -Descending)
   eventos = $eventosFinais
@@ -434,5 +544,17 @@ function Plano($o) {
 $jsonTxt = $Json.Serialize((Plano $saida).psobject.BaseObject)
 if (-not $SoReclassificar) { [IO.File]::WriteAllText($ArqEstado, $jsonTxt, $Utf8) }
 [IO.File]::WriteAllText($ArqJs, "window.DADOS_FEDERAL = $jsonTxt;", $Utf8)
-Log ("Painel federal gerado: {0} proposições, {1} eventos." -f $saida.processos.Count, $eventosFinais.Count)
+# índice do texto integral para a busca no painel (minúsculas, sem acentos), carregado sob demanda
+$idx = New-Object 'System.Collections.Generic.Dictionary[string,object]'
+foreach ($p in $procs.Values) {
+  if (-not (ComTexto $p)) { continue }
+  $partes = New-Object Collections.Generic.List[string]
+  foreach ($d in $p['docs']) {
+    $a = ArqTexto $p $d
+    if (Test-Path $a) { $o = [IO.File]::ReadAllText($a, $Utf8); if ($o.Length) { $partes.Add(((NormalizarMesmoTamanho $o).ToLowerInvariant() -replace '\s+', ' ')) } }
+  }
+  if ($partes.Count) { $idx[[string]$p['id']] = ($partes -join ' | ') }
+}
+[IO.File]::WriteAllText($ArqJsTxt, "window.TEXTOS = $($Json.Serialize($idx));", $Utf8)
+Log ("Painel federal gerado: {0} proposições, {1} eventos, {2} com texto integral." -f $saida.processos.Count, $eventosFinais.Count, $idx.Count)
 exit 0

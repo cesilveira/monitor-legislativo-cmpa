@@ -42,7 +42,6 @@
   $('#subtitulo').textContent = C.sub;
   $('#fonteDados').innerHTML = C.fonte;
   if (FED) {
-    document.querySelector('.integral-chk').hidden = true;
     $('#optPrevio').remove();
     $('#fBusca').placeholder = 'Buscar por palavra, número, autor, órgão ou documento (use "aspas" para frase exata)';
   }
@@ -168,7 +167,7 @@
       <table class="st-tab"><tbody>
         <tr><th>Última coleta publicada</th><td>${fmtData(uc)} ${esc(uc.slice(11, 16))}</td></tr>
         <tr><th>Próxima coleta</th><td>${esc(s.proximaTxt)} <span class="ini">(segunda a sexta; feriados não são considerados)</span></td></tr>
-        ${FED ? '' : `<tr><th>Textos integrais</th><td>${tot ? `<div class="st-barra"><span style="width:${pct}%"></span></div>
+        ${FED && !('textosOk' in st0) ? '' : `<tr><th>Textos integrais</th><td>${tot ? `<div class="st-barra"><span style="width:${pct}%"></span></div>
           ${(st0.textosOk || 0).toLocaleString('pt-BR')} lidos · ${(st0.textosVazios || 0).toLocaleString('pt-BR')} digitalizados (sem texto legível) · <b>${(st0.textosPendentes || 0).toLocaleString('pt-BR')} pendentes</b>
           ${st0.textosPendentes ? '<br><span class="ini">Os pendentes são lidos nas próximas coletas. Enquanto isso, a busca no texto integral e a detecção de honorários não alcançam esses documentos.</span>' : ''}` : 'sem informação (será exibido após a próxima coleta)'}</td></tr>`}
       </tbody></table>`;
@@ -235,7 +234,7 @@
   function carregarTextos() {
     if (TEXTOS || carregandoTextos) return;
     carregandoTextos = true; $('#statusTexto').textContent = 'carregando textos…';
-    const s = document.createElement('script'); s.src = 'textos.js';
+    const s = document.createElement('script'); s.src = FED ? 'textos-federal.js' : 'textos.js';
     s.onload = () => { TEXTOS = window.TEXTOS || {}; carregandoTextos = false; $('#statusTexto').textContent = `${Object.keys(TEXTOS).length} projetos com texto`; render(); };
     s.onerror = () => { carregandoTextos = false; $('#statusTexto').textContent = 'textos ainda não disponíveis'; F.integral.checked = false; };
     document.head.appendChild(s);
