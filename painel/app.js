@@ -80,15 +80,74 @@
   const temas = [...new Set(procs.flatMap((p) => p.temas))].sort();
   temas.forEach((t) => F.tema.insertAdjacentHTML('beforeend', `<option value="${esc(t)}">${esc(t)}</option>`));
 
+  // ------------------------------------------------------------------ situação da atualização
+  // A coleta roda nos dias úteis às 09:00 (horário de Brasília). Feriados não são considerados.
+  const HORA_COLETA = (D.status && D.status.horario) || '09:00';
+  function agoraBrasilia() {
+    const f = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+    const p = Object.fromEntries(f.formatToParts(new Date()).map((x) => [x.type, x.value]));
+    return { data: `${p.year}-${p.month}-${p.day}`, hm: `${p.hour}:${p.minute}` };
+  }
+  const diaUtil = (iso) => { const d = new Date(iso + 'T12:00:00Z').getUTCDay(); return d >= 1 && d <= 5; };
+  const somaDias = (iso, n) => { const d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  const utilAnterior = (iso) => { let d = somaDias(iso, -1); while (!diaUtil(d)) d = somaDias(d, -1); return d; };
+  const utilSeguinte = (iso) => { let d = somaDias(iso, 1); while (!diaUtil(d)) d = somaDias(d, 1); return d; };
+  const NOME_DIA = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
+  const nomeDia = (iso) => NOME_DIA[new Date(iso + 'T12:00:00Z').getUTCDay()];
+
+  function situacaoAtualizacao() {
+    const a = agoraBrasilia();
+    const ult = (D.ultimaColeta || '').slice(0, 10);
+    const hojeUtil = diaUtil(a.data);
+    const jaPassouHora = a.hm >= HORA_COLETA;
+    const esperada = hojeUtil && jaPassouHora ? a.data : utilAnterior(a.data);
+    const proxima = hojeUtil && !jaPassouHora ? a.data : utilSeguinte(a.data);
+    const proximaTxt = proxima === a.data ? `hoje às ${HORA_COLETA}` : `${nomeDia(proxima)}, ${fmtData(proxima)}, às ${HORA_COLETA}`;
+    if (ult && ult >= esperada) return { nivel: 'ok', rotulo: 'Atualizado', texto: `A coleta prevista para ${esperada === a.data ? 'hoje' : nomeDia(esperada) + ' (' + fmtData(esperada) + ')'} foi feita.`, proximaTxt };
+    // dias úteis sem coleta, de depois da última até a esperada
+    let perdidos = 0; if (ult) { let d = ult; while (d < esperada) { d = somaDias(d, 1); if (diaUtil(d)) perdidos++; } } else perdidos = 99;
+    const minutos = (h) => +h.slice(0, 2) * 60 + +h.slice(3, 5);
+    if (perdidos === 1 && esperada === a.data && minutos(a.hm) - minutos(HORA_COLETA) < 120) {
+      return { nivel: 'aguard', rotulo: 'Coleta de hoje pendente', texto: `A coleta de hoje (${HORA_COLETA}) ainda não foi publicada. Ela leva cerca de 20 a 40 minutos; se o computador estava desligado no horário, começa alguns minutos depois de ligado.`, proximaTxt };
+    }
+    return { nivel: 'atraso', rotulo: perdidos >= 99 ? 'Sem coleta' : `Atrasado · ${perdidos} dia${perdidos > 1 ? 's' : ''} út${perdidos > 1 ? 'eis' : 'il'}`,
+      texto: `${perdidos >= 99 ? 'Nenhuma coleta registrada.' : `Faltam ${perdidos} coleta${perdidos > 1 ? 's' : ''} de dia útil desde ${fmtData(ult)}.`} Verifique se o computador onde o sistema está instalado está ligado e com internet, ou execute <code>Atualizar-agora.bat</code> nele.`, proximaTxt };
+  }
+
+  function htmlStatus() {
+    const s = situacaoAtualizacao(); const st0 = D.status || {};
+    const uc = D.ultimaColeta || '';
+    const tot = (st0.textosOk || 0) + (st0.textosVazios || 0) + (st0.textosPendentes || 0);
+    const pct = tot ? Math.round(100 * ((st0.textosOk || 0) + (st0.textosVazios || 0)) / tot) : 100;
+    let h = `<div class="st-linha st-${s.nivel}"><span class="st-bola"></span><div><b>${esc(s.rotulo)}</b><br>${s.texto}</div></div>
+      <table class="st-tab"><tbody>
+        <tr><th>Última coleta publicada</th><td>${fmtData(uc)} ${esc(uc.slice(11, 16))}</td></tr>
+        <tr><th>Próxima coleta</th><td>${esc(s.proximaTxt)} <span class="ini">(segunda a sexta; feriados não são considerados)</span></td></tr>
+        <tr><th>Textos integrais</th><td>${tot ? `<div class="st-barra"><span style="width:${pct}%"></span></div>
+          ${(st0.textosOk || 0).toLocaleString('pt-BR')} lidos · ${(st0.textosVazios || 0).toLocaleString('pt-BR')} digitalizados (sem texto legível) · <b>${(st0.textosPendentes || 0).toLocaleString('pt-BR')} pendentes</b>
+          ${st0.textosPendentes ? '<br><span class="ini">Os pendentes são lidos nas próximas coletas. Enquanto isso, a busca no texto integral e a detecção de honorários não alcançam esses documentos.</span>' : ''}` : 'sem informação (será exibido após a próxima coleta)'}</td></tr>
+      </tbody></table>`;
+    const ex = arr(D.execucoes);
+    if (ex.length) {
+      h += `<h3>Últimas execuções</h3><table class="tram"><thead><tr><th>Início</th><th>Tipo</th><th>Processos lidos</th><th>Falhas de leitura</th><th>Textos extraídos</th><th>Falhas de texto</th></tr></thead><tbody>${ex.slice(0, 10).map((x) =>
+        `<tr><td>${fmtData(x.inicio)} ${esc(String(x.inicio || '').slice(11, 16))}</td><td>${x.tipo === 'textos' ? 'Só textos' : 'Coleta' + (x.semTextos ? ' (sem textos)' : '')}</td><td>${x.tipo === 'textos' ? '—' : esc(x.processos)}</td>
+        <td class="${x.falhasLeitura ? 'st-ruim' : ''}">${x.tipo === 'textos' ? '—' : esc(x.falhasLeitura)}</td><td>${esc(x.textosExtraidos)}</td><td class="${x.falhasTextos ? 'st-ruim' : ''}">${esc(x.falhasTextos)}</td></tr>`).join('')}</tbody></table>
+        <p class="ini">Coletas que falham antes do fim não aparecem aqui; o atraso é indicado pela data da última coleta. Detalhes no computador do sistema: pasta <code>dados\\logs</code>.</p>`;
+    }
+    return h;
+  }
+
   // cabeçalho
   (function () {
     const uc = D.ultimaColeta || '';
-    const hojeIso = new Date().toISOString().slice(0, 10);
-    const dias = uc ? Math.floor((Date.parse(hojeIso) - Date.parse(uc.slice(0, 10))) / 864e5) : 99;
     let h = `Última coleta: <b>${fmtData(uc)} ${esc(uc.slice(11, 16))}</b>`;
     if (D.inicioMonitoramento) h += `<br>Monitorando desde ${fmtData(D.inicioMonitoramento)}`;
-    if (dias >= 2) h += `<br><span class="alerta">Dados com ${dias} dias – execute a atualização</span>`;
     $('#infoColeta').innerHTML = h;
+    const s = situacaoAtualizacao(); const b = $('#btnStatus');
+    const pend = (D.status && D.status.textosPendentes) || 0;
+    b.className = `pill-status st-${s.nivel}`;
+    b.innerHTML = `<span class="st-bola"></span>${esc(s.rotulo)}${pend ? ` · ${pend.toLocaleString('pt-BR')} textos pendentes` : ''}`;
+    b.addEventListener('click', () => { $('#statusCorpo').innerHTML = htmlStatus(); $('#dlgStatus').showModal(); });
   })();
 
   // ------------------------------------------------------------------ filtros

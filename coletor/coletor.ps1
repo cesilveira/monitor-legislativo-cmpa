@@ -262,6 +262,7 @@ function ObterTextos([array]$listaProcs) {
   }
   $pool.Close(); $pool.Dispose()
   Log "Textos: $ok extraídos, $vazios sem texto (digitalizados/vazios), $falhas falhas (serão tentados de novo) – $threads threads."
+  $script:ResTextos = @{ tentados = $pend.Count; ok = $ok; vazios = $vazios; falhas = $falhas }
 }
 
 function Classificar($p) {
@@ -656,8 +657,40 @@ $corteEv = (Get-Date).AddDays(-365).ToString('yyyy-MM-dd')
 $eventosFinais = @($eventos | Where-Object { $_['data'] -ge $corteEv } | Sort-Object { $_['data'] } -Descending)
 $novosHoje = @($eventosFinais | Where-Object { $_['coleta'] -eq $Hoje -and -not $_['inicial'] })
 
+# ---------------------------------------------------------------- situação da atualização (quadro do painel)
+$txOk = 0; $txVazio = 0; $txPend = 0
+foreach ($p in $procs.Values) {
+  if (-not $p['ativo']) { continue }
+  if ($p['cat'] -eq 'arquivado' -or ($p['cat'] -eq 'aprovado' -and -not $p['aguardando'])) { continue }
+  foreach ($d in $p['docs']) {
+    if (-not (DocComTexto $d)) { continue }
+    if ($d['txt'] -eq 'ok') { $txOk++ } elseif ($d['txt'] -eq 'vazio') { $txVazio++ } else { $txPend++ }
+  }
+}
+$execucoes = New-Object Collections.ArrayList
+if ($estado -and $estado['execucoes']) { foreach ($x in $estado['execucoes']) { [void]$execucoes.Add($x) } }
+if (-not $SoReclassificar) {
+  $rt = if ($script:ResTextos) { $script:ResTextos } else { @{ tentados = 0; ok = 0; vazios = 0; falhas = 0 } }
+  [void]$execucoes.Insert(0, [ordered]@{
+    inicio = $inicio.ToString('yyyy-MM-dd HH:mm'); fim = (Get-Date).ToString('yyyy-MM-dd HH:mm')
+    tipo = if ($SoTextos) { 'textos' } else { 'coleta' }
+    processos = if ($coletaReal) { $alvo.Count } else { 0 }
+    falhasLeitura = if ($coletaReal) { $falhas } else { 0 }
+    textosExtraidos = $rt.ok; textosVazios = $rt.vazios; falhasTextos = $rt.falhas
+    semTextos = [bool]$SemTextos
+  })
+  while ($execucoes.Count -gt 20) { $execucoes.RemoveAt($execucoes.Count - 1) }
+}
+$status = [ordered]@{
+  geradoEm = $Agora
+  textosOk = $txOk; textosVazios = $txVazio; textosPendentes = $txPend
+  horario = '09:00'; dias = 'segunda a sexta'
+}
+
 $saida = [ordered]@{
   versao        = 1
+  status        = $status
+  execucoes     = @($execucoes)
   ultimaColeta  = if (-not $coletaReal -and $estado) { $estado['ultimaColeta'] } else { $Agora }
   reclassificadoEm = $Agora
   inicioMonitoramento = if ($estado -and $estado['inicioMonitoramento']) { $estado['inicioMonitoramento'] } else { $Hoje }

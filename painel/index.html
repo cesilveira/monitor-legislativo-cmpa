@@ -15,6 +15,7 @@
     </div>
     <div class="topo-dir">
       <div id="infoColeta" class="info-coleta">Carregando…</div>
+      <button type="button" id="btnStatus" class="pill-status" title="Ver a situação da atualização">…</button>
       <button class="btn-link" id="btnAjuda" type="button">Como funciona</button>
     </div>
   </div>
@@ -117,6 +118,14 @@
   A classificação de relevância é automática (por palavras-chave na ementa e nos títulos dos documentos) e deve ser conferida.
 </footer>
 
+<dialog id="dlgStatus">
+  <form method="dialog">
+    <h2>Situação da atualização</h2>
+    <div id="statusCorpo"></div>
+    <div class="dlg-acoes"><button class="btn">Fechar</button></div>
+  </form>
+</dialog>
+
 <dialog id="dlgAjuda">
   <form method="dialog">
     <h2>Como funciona</h2>
@@ -128,7 +137,7 @@
       <li><b>Aprovados e arquivados.</b> A aba "Aprovados" reúne os projetos aprovados em plenário, com o número da lei (ou resolução) e o link para o texto publicado, ou a indicação "aguardando sanção/promulgação". A aba "Arquivados" reúne os encerrados sem virar norma (arquivados, rejeitados, retirados, vetados totalmente). Abrangem os processos protocolados desde 2024.</li>
       <li><b>Acompanhar projetos.</b> Clique na estrela ☆ ao lado do número de um projeto para acompanhá-lo na aba "Acompanhando". A lista fica guardada neste navegador; use "Salvar lista" para fazer uma cópia de segurança ou levar a outro computador.</li>
       <li><b>Links.</b> Clique no número do projeto para abrir a página do processo na Câmara, ou no nome do documento para abrir o PDF.</li>
-      <li><b>Atualização.</b> A coleta roda automaticamente de segunda a sexta, às 09:00 (horário de Brasília), no computador onde o sistema está instalado, e o painel online é republicado em seguida. Para forçar uma atualização, use <code>Atualizar-agora.bat</code> nesse computador. A data da última coleta aparece no alto da página.</li>
+      <li><b>Atualização.</b> A coleta roda automaticamente de segunda a sexta, às 09:00 (horário de Brasília), no computador onde o sistema está instalado, e o painel online é republicado em seguida. Para forçar uma atualização, use <code>Atualizar-agora.bat</code> nesse computador. O indicador colorido no alto da página mostra a situação: <b>verde</b> = atualizado; <b>amarelo</b> = coleta do dia ainda não publicada; <b>vermelho</b> = dias úteis sem coleta. Clique nele para ver detalhes, os textos integrais pendentes e as últimas execuções.</li>
     </ol>
     <p class="obs">Na primeira coleta (linha de base) não há histórico anterior; por isso, as "alterações" exibidas nesse dia são as tramitações dos últimos 30 dias registradas no próprio site. A partir da segunda coleta, novos documentos passam a ser detectados individualmente.</p>
     <div class="dlg-acoes"><button class="btn">Fechar</button></div>
