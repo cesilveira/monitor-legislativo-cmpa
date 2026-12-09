@@ -1,7 +1,8 @@
 ﻿# Grava o número da publicação no painel (usado só pelo GitHub Actions, antes de publicar).
 # Cada publicação usa endereços novos (arquivo.js?v=N), e versao.txt permite à página perceber que está desatualizada.
-param([Parameter(Mandatory)][int]$Versao, [string]$Pasta = (Join-Path (Split-Path -Parent $PSScriptRoot) 'painel'))
+param([Parameter(Mandatory)][int]$Versao, [string]$Pasta)
 $ErrorActionPreference = 'Stop'
+if (-not $Pasta) { $Pasta = Join-Path (Split-Path -Parent $PSScriptRoot) 'painel' }
 $utf8 = New-Object Text.UTF8Encoding($false)
 $f = Join-Path $Pasta 'index.html'
 $t = [IO.File]::ReadAllText($f, $utf8)
