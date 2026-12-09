@@ -1,0 +1,194 @@
+CÂMARA DOS DEPUTADOS | ANEXO IV - GABINETE 912 | CEP 70160-900 – BRASIÍLIA/DF
+TEL: 3215-5912 | dep.felixmendoncajunior@camara.leg.br
+CÂMARA DOS DEPUTADOS
+Gabinete do Deputado Federal Félix Mendonça Junior
+PROJETO DE LEI Nº ____, DE 2026
+Altera a Lei nº 14.790, de 29 de março de
+2023, para vedar o cadastro e a realização de
+apostas de quota fixa por pessoa física inscrita
+em dívida ativa ou cadastro de inadimplência
+do Poder Público, bem como por pessoa física
+em situação de inadimplemento perante
+credores privados, e dá outras providências.
+O CONGRESSO NACIONAL decreta:
+Art. 1º Esta Lei altera a Lei nº 14.790, de 29 de março de 2023, para vedar o
+cadastro e a realização de apostas de quota fixa por pessoa física devedora do
+Poder Público, com fundamento no mesmo princípio de proteção do interesse
+público e dos recursos estatais que hoje ampara o impedimento de beneficiários de
+programas sociais de transferência de renda; e por pessoa física em situação de
+inadimplemento perante credores privados, com fundamento na prevenção ao
+superendividamento de que trata a Lei nº 14.181, de 1º de julho de 2021.
+Art. 2º A Lei nº 14.790, de 29 de março de 2023, passa a vigorar acrescida
+dos seguintes arts. 29-A e 29-B:
+"Art. 29-A. Fica vedado o cadastro, a manutenção de conta ativa e a
+realização de apostas de quota fixa por pessoa física cujo Cadastro de Pessoa
+Física (CPF) conste, no momento da consulta, de:
+I – dívida ativa da União, de natureza tributária ou não tributária, inscrita nos
+termos da Lei nº 6.830, de 22 de setembro de 1980;
+*CD263558684100*
+PL AP PP M
+A D F M J
+P PCD
+CÂMARA DOS DEPUTADOS | ANEXO IV - GABINETE 912 | CEP 70160-900 – BRASIÍLIA/DF
+TEL: 3215-5912 | dep.felixmendoncajunior@camara.leg.br
+II – Cadastro Informativo de Créditos não Quitados do Setor Público Federal
+(Cadin), de que trata a Lei nº 10.522, de 19 de julho de 2002;
+III – dívida ativa tributária ou não tributária de Estado, do Distrito Federal ou
+de Município, inscrita em cadastro equivalente ao Cadin, mediante adesão ao
+convênio de que trata o § 1º.
+§ 1º A vedação de que trata este artigo funda-se no mesmo princípio de
+proteção do interesse público e de preservação dos recursos e créditos do Estado
+que ampara a restrição de acesso a apostas de quota fixa por beneficiários de
+programas sociais de transferência de renda, sendo a verificação realizada pelos
+agentes operadores mediante consulta ao Sistema de Gestão de Apostas (Sigap),
+no módulo de impedidos, cabendo à Secretaria de Prêmios e Apostas do Ministério
+da Fazenda (SPA/MF) promover a integração das bases de dados referidas nos
+incisos I a III do caput mediante convênio com a Procuradoria-Geral da Fazenda
+Nacional e, quando for o caso, com os Estados, o Distrito Federal e os Municípios.
+§ 2º A consulta de que trata o § 1º será realizada no momento do cadastro do
+usuário e, no mínimo, a cada 15 (quinze) dias em relação aos usuários já
+cadastrados, na forma do regulamento.
+§ 3º Identificada a restrição, o agente operador negará o cadastro ou
+encerrará a conta já existente no prazo de até 3 (três) dias úteis, comunicando
+previamente o usuário e devolvendo-lhe eventuais valores depositados, na forma do
+regulamento.
+§ 4º Regularizada a situação, por quitação, parcelamento ou qualquer outra
+forma de extinção ou suspensão da exigibilidade do débito, o desbloqueio do CPF
+será automático a partir de nova consulta às bases de dados referidas, dispensado
+requerimento do interessado, observado o prazo máximo de atualização a ser fixado
+em regulamento."
+"Art. 29-B. Fica vedado o cadastro, a manutenção de conta ativa e a
+realização de apostas de quota fixa por pessoa física cujo Cadastro de Pessoa
+Física (CPF) conste, no momento da consulta:
+PL AP PP M
+A D F M J
+P PCD
+CÂMARA DOS DEPUTADOS | ANEXO IV - GABINETE 912 | CEP 70160-900 – BRASIÍLIA/DF
+TEL: 3215-5912 | dep.felixmendoncajunior@camara.leg.br
+I – de protesto de título registrado na Central Nacional de Serviços Eletrônicos
+dos Tabeliães de Notas e de Protesto de Títulos (CENPROT Nacional), ou base que
+venha a sucedê-la;
+II – de operação de crédito inadimplente há mais de 90 (noventa) dias,
+registrada no Sistema de Informações de Crédito do Banco Central (SCR);
+II – de anotação em cadastro de proteção ao crédito de âmbito nacional,
+decorrente de inadimplemento de obrigação financeira perante credor privado.
+§ 1º A vedação de que trata este artigo funda-se na política nacional de
+prevenção e tratamento do superendividamento, de que tratam os arts. 4º, 54-A a
+54-G da Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do
+Consumidor), na redação dada pela Lei nº 14.181, de 1º de julho de 2021, sendo a
+verificação realizada pelos agentes operadores mediante consulta ao Sigap, no
+módulo de impedidos, cabendo à SPA/MF promover a integração das bases de
+dados referidas nos incisos I a III do caput mediante convênio com o Banco Central
+do Brasil, com as entidades representativas dos tabelionatos de protesto e com as
+entidades de proteção ao crédito.
+§ 2º Aplicam-se à vedação de que trata este artigo, no que couber, os prazos
+e procedimentos de consulta, bloqueio e devolução de valores previstos nos §§ 2º e
+3º do art. 29-A.
+§ 3º Cessada a restrição, mediante quitação da obrigação, cancelamento do
+protesto ou baixa da anotação, o desbloqueio do CPF será automático a partir de
+nova consulta às bases de dados referidas, dispensado requerimento do
+interessado, observado o prazo máximo de atualização a ser fixado em
+regulamento."
+Art. 3º O tratamento de dados pessoais de que tratam os arts. 29-A e 29-B da
+Lei nº 14.790, de 2023, observará a Lei nº 13.709, de 14 de agosto de 2018 (Lei
+Geral de Proteção de Dados Pessoais), sendo vedada sua utilização para finalidade
+diversa da verificação de impedimento para apostas, devendo o Sigap fornecer
+resposta objetiva de "impedido" ou "não impedido", sem indicar ao agente operador
+qual dos dois dispositivos motivou o impedimento nem o detalhamento da dívida ou
+P AP PP M
+A D F M J
+P PCD
+CÂMARA DOS DEPUTADOS | ANEXO IV - GABINETE 912 | CEP 70160-900 – BRASIÍLIA/DF
+TEL: 3215-5912 | dep.felixmendoncajunior@camara.leg.br
+débito.
+Art. 4º Compete ao Poder Executivo regulamentar os arts. 29-A e 29-B da Lei
+nº 14.790, de 2023, no prazo de 90 (noventa) dias contados da publicação desta Lei.
+Art. 5º As empresas operadoras de apostas de quota fixa terão o prazo de
+120 (cento e vinte) dias, contado da regulamentação de que trata o art. 4º desta Lei,
+para adaptar seus sistemas às consultas de que tratam os arts. 29-A e 29-B da Lei
+nº 14.790, de 2023.
+Art. 6º Esta Lei entra em vigor na data de sua publicação.
+Justificativa
+O ordenamento jurídico brasileiro já reconhece, na prática regulatória, que o
+CPF pode ser utilizado como chave de bloqueio automático de acesso a plataformas
+de apostas de quota fixa. Desde outubro de 2025, em cumprimento a decisão
+cautelar do Supremo Tribunal Federal e por força da Instrução Normativa SPA/MF nº
+22/2025, o Ministério da Fazenda, por meio da Secretaria de Prêmios e Apostas
+(SPA) e com apoio tecnológico do Serpro, opera o Sistema de Gestão de Apostas
+(Sigap) e o seu Módulo de Impedidos, que impede o cadastro e encerra contas de
+beneficiários do Bolsa Família e do BPC identificados por CPF, com consultas
+obrigatórias das operadoras no cadastro e, no mínimo, a cada 15 dias.
+O presente projeto propõe estender essa mesma infraestrutura de consulta
+por CPF a duas outras situações, cada uma com fundamento jurídico próprio,
+tratadas separadamente nos arts. 29-A e 29-B ora propostos.
+Devedores do Poder Público (art. 29-A). Quem recebe recursos de programas
+sociais já não pode apostar, em nome da proteção do interesse público sobre a
+destinação desses recursos. Pelo mesmo princípio, propõe-se impedir o acesso a
+apostas por quem deve ao próprio poder público — seja por dívida ativa tributária ou
+não tributária da União, seja por inscrição no Cadin, seja por dívida ativa equivalente
+de Estados, do Distrito Federal ou de Municípios que aderirem ao convênio. Não se
+trata de novo instrumento coercitivo para cobrança de dívida, e sim da mesma lógica
+já adotada pelo legislador e pelo Poder Executivo: se o Estado já restringe a quem
+deve ao erário o acesso a linhas de crédito oficial, a benefícios, a incentivos fiscais e
+DCC
+PL AP PP M
+A D F M J
+P PCD
+CÂMARA DOS DEPUTADOS | ANEXO IV - GABINETE 912 | CEP 70160-900 – BRASIÍLIA/DF
+TEL: 3215-5912 | dep.felixmendoncajunior@camara.leg.br
+à participação em licitações (como já faz o Cadin, nos termos da Lei nº 10.522, de
+2002), é coerente estender a mesma restrição ao acesso a apostas, atividade não
+essencial e potencialmente agravadora do próprio inadimplemento.
+Devedores privados (art. 29-B). Já para quem está inadimplente perante
+credores privados — com título protestado, operação de crédito vencida há mais de
+90 dias no SCR do Banco Central, ou negativação em cadastro de proteção ao
+crédito —, o fundamento não é a proteção do erário, mas a política nacional de
+prevenção e tratamento do superendividamento, incorporada ao Código de Defesa
+do Consumidor pela Lei nº 14.181, de 2021 (Estatuto do Superendividado). Essa lei
+já reconhece o dever do Estado de atuar preventivamente para evitar o agravamento
+do endividamento das famílias, inclusive por meio de práticas comerciais
+responsáveis; impedir que quem já está inadimplente perante terceiros continue
+comprometendo renda em apostas é medida alinhada a esse mesmo objetivo legal,
+e não uma inovação sem lastro no sistema jurídico vigente.
+Três fontes de dados foram escolhidas para o art. 29-B por já possuírem
+caráter nacional e centralizado, o que viabiliza a integração ao Sigap nos mesmos
+moldes hoje aplicados: (i) a Central Nacional de Protesto de Títulos (CENPROT
+Nacional); (ii) o Sistema de Informações de Crédito do Banco Central (SCR); e (iii)
+os cadastros nacionais de proteção ao crédito. Para o art. 29-A, as fontes já
+centralizadas são a dívida ativa da União e o Cadin, com possibilidade de adesão de
+Estados, Distrito Federal e Municípios mediante convênio.
+O projeto incorpora salvaguardas comuns aos dois dispositivos para mitigar
+questionamentos de proporcionalidade e de proteção de dados pessoais: (a) o
+bloqueio é temporário e vinculado à persistência da dívida ou débito, com
+desbloqueio automático assim que regularizada a situação, sem necessidade de
+requerimento; (b) a operadora recebe apenas a informação objetiva de impedimento
+— sem sequer saber se a origem é o art. 29-A ou o art. 29-B —, preservando o sigilo
+fiscal, o sigilo bancário e a LGPD; (c) fixa-se prazo mínimo de inadimplência (90
+dias) para a hipótese de operação de crédito privado, de modo a não capturar
+atrasos pontuais ou situações já em fase de renegociação; e (d) concede-se prazo
+de adaptação às operadoras e delega-se ao regulamento o detalhamento
+P AP PP M
+A D F M J
+P PCD
+CÂMARA DOS DEPUTADOS | ANEXO IV - GABINETE 912 | CEP 70160-900 – BRASIÍLIA/DF
+TEL: 3215-5912 | dep.felixmendoncajunior@camara.leg.br
+operacional, permitindo ajuste fino da medida pela própria SPA/MF, que já opera o
+sistema equivalente.
+Por fim, cabe registrar que a medida converge com o próprio espírito da Lei nº
+14.790, de 2023, que já veda a aposta a determinadas categorias de pessoas
+(agentes públicos do setor, atletas, árbitros, dirigentes e pessoas diagnosticadas
+com ludopatia) e que já contempla, na regulamentação infralegal, mecanismos de
+autoexclusão voluntária e de impedimento de beneficiários de programas sociais. O
+que se propõe é elevar ao status de lei — e tratar de forma isonômica e
+tecnicamente consistente — duas situações de restrição financeira objetivamente
+aferíveis, cada qual com o fundamento constitucional e legal que lhe é próprio.
+Pelas razões expostas, conto com o apoio dos nobres pares para a
+aprovação do presente projeto de lei.
+Sala das Sessões, em 05 de agosto de 2026.
+Deputado Federal
+FÉLIX MENDONÇA JÚNIOR
+PDT/BA
+DCC
+PL AP PP M
+A D F M J
+P PCD

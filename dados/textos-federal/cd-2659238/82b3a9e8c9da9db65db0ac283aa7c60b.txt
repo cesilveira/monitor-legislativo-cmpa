@@ -1,0 +1,362 @@
+PROJETO DE LEI Nº ________, DE 2026
+(Do Sr. Mauricio Neves)
+Altera a Lei nº 13.988, de 14 de abril de
+2020, e a Lei nº 10.522, de 19 de julho
+de 2002, para instituir modalidade de
+transação tributária vinculada à
+capacidade efetiva de pagamento, criar
+o Bônus de Conformidade Corrente
+para contribuintes adimplentes, instituir
+o Cadastro Nacional de Grandes
+Devedores Contumazes da Dívida
+Ativa e estabelecer regras céleres de
+cobrança e constrição patrimonial, e dá
+outras providências.
+O Congresso Nacional decreta:
+Art. 1º Esta Lei altera a Lei nº 13.988, de 14 de abril de 2020, e a Lei nº
+10.522, de 19 de julho de 2002, com o objetivo de viabilizar a recuperação
+econômico-financeira de pessoas jurídicas em crise comprovada, premiar a
+manutenção da regularidade fiscal corrente, preservar postos de trabalho,
+instituir o Cadastro Nacional de Grandes Devedores Contumazes da Dívida
+Ativa e assegurar a recuperação ágil de créditos públicos sem aumento de
+carga tributária.
+Art. 2º A Lei nº 13.988, de 14 de abril de 2020, passa a vigorar com as
+seguintes alterações:
+"Art. 1º ............................................................................................
+§ 2º Para fins de aplicação e regulamentação desta Lei, serão
+observados, entre outros, os princípios da isonomia, da capacidade
+contributiva, da transparência, da moralidade, da razoável duração dos
+processos e da eficiência e, resguardadas as informações protegidas
+por sigilo, o princípio da publicidade para, circunstancialmente
+articulados, prestem-se à consecução das seguintes condições e ou
+objetivos fundamentais do sistema de recuperação econômico-
+financeira de pessoas jurídicas: 
+I – preservação da empresa como unidade produtora de riquezas,
+geradora de empregos e fonte sustentável de arrecadação tributária;
+*CD267845518000*
+PL AP PP MESA
+A D M N
+P PCD
+II – estímulo à conformidade fiscal corrente, assegurando
+tratamento mais vantajoso ao contribuinte que mantém seus tributos
+vincendos em dia;
+III – vinculação das obrigações renegociadas à capacidade objetiva
+de geração de caixa e à manutenção de postos de trabalho; e
+IV – distinção rigorosa entre o contribuinte em dificuldade
+econômica transitória e o grande devedor contumaz, submetendo
+este último a regime célere e severo de cobrança." (NR)
+"Art. 11..........................................................................................
+...........................................................................................................
+§ 2º ...............................................................................................
+...........................................................................................................
+III – prazo máximo de quitação de até 120 (cento e vinte) meses,
+ressalvado o disposto no art. 11-A e observado, para as contribuições
+sociais previstas na alínea 'a' do inciso I e no inciso II do caput do art.
+195 da Constituição Federal, o limite constitucional de 60 (sessenta)
+meses;
+..........................................................................................................
+§ 14. A aferição do grau de recuperabilidade dos créditos tributários
+utilizará os dados escriturais já disponíveis nos sistemas digitais da
+Administração Tributária, dispensando auditorias setoriais complexas."
+(NR)
+"Art. 11-A. Às pessoas jurídicas de direito privado, inclusive
+aquelas em processo de recuperação judicial ou extrajudicial, que
+comprovarem estado de crise econômico-financeira, fica assegurada
+modalidade especial de transação tributária para continuidade
+operacional e preservação de empregos, observadas as seguintes
+condições:
+I – comprovação cumulativa de incapacidade transitória de
+quitação integral do passivo fiscal, atestada objetivamente por meio de
+cruzamento eletrônico das declarações fiscais e contábeis (EFD-
+Contribuições, ECF e eSocial) dos últimos 12 (doze) meses,
+demonstrando ao menos um dos seguintes indicadores:
+a) índice de liquidez corrente inferior a 1,0 (um inteiro);
+b) comprometimento da geração operacional de caixa (EBITDA)
+superior a 70% (setenta por cento) com o serviço da dívida financeira e
+tributária; ou
+PL AP PP MESA
+A D M N
+P PCD
+c) prejuízo operacional acumulado nos últimos dois exercícios
+fiscais, ainda que sem queda nominal de faturamento bruto;
+II – fixação das parcelas mensais em percentual fixo sobre a
+receita bruta mensal apurada na escrituração fiscal digital do mês
+anterior, escalonado de forma automática e objetiva em 3 (três) faixas
+gerais, sem necessidade de cálculo individualizado de margem setorial:
+a) 1% (um por cento) para empresas tributadas pelo Lucro
+Presumido ou optantes pelo Simples Nacional com débitos não
+abrangidos pelo regime único;
+b) 1,5% (um inteiro e cinco décimos por cento) para empresas
+comerciais e de serviços tributadas pelo Lucro Real; e
+c) 2,5% (dois inteiros e cinco décimos por cento) para empresas
+industriais e demais atividades tributadas pelo Lucro Real;
+III – prazo de amortização de até 144 (cento e quarenta e quatro)
+meses para os débitos não previdenciários e de até 60 (sessenta)
+meses para as contribuições previdenciárias referidas no § 11 do art.
+195 da Constituição Federal;
+IV – redução de até 70% (setenta por cento) sobre multas
+moratórias e de ofício, juros de mora e encargos legais, aplicável
+exclusivamente aos créditos classificados como irrecuperáveis ou de
+difícil recuperação pela Procuradoria-Geral da Fazenda Nacional,
+vedada qualquer redução sobre o valor principal do tributo;
+V – prazo de carência de até 90 (noventa) dias para o pagamento
+da primeira parcela, condicionado à antecipação de entrada mínima de
+2% (dois por cento) do valor consolidado sem reduções, parcelável em
+até 3 (três) vezes; e
+VI – compromisso de manutenção, durante os primeiros 18
+(dezoito) meses de vigência da transação, de percentual mínimo do
+quadro de empregos formais existentes na data da adesão, escalonado
+conforme o porte da empresa:
+a) 75% (setenta e cinco por cento) para empresas em recuperação
+judicial ou com queda de faturamento superior a 20% (vinte por cento);
+e
+b) 85% (oitenta e cinco por cento) para as demais empresas
+aderentes.
+§ 1º A manutenção integral dos descontos previstos no inciso IV do
+caput e a permanência na modalidade especial ficam estritamente
+condicionadas ao pagamento pontual e integral de todos os tributos
+P AP PP MA
+A D M N
+P PCD
+federais correntes com vencimento posterior à data da adesão, fazendo
+jus a empresa que mantiver 100% (cem por cento) de adimplência
+corrente por 12 (doze) meses consecutivos a um Bônus de
+Conformidade Corrente de 10% (dez por cento) de abatimento
+adicional sobre os juros e multas das parcelas vincendas no ano
+seguinte.
+§ 2º O contribuinte que, nos 24 (vinte e quatro) meses anteriores à
+publicação desta Lei, tenha mantido rigorosamente em dia seus
+tributos correntes e venha a enfrentar crise superveniente comprovada
+na forma do inciso I do caput terá prioridade na análise do
+requerimento e acréscimo de 5 (cinco) pontos percentuais sobre o
+limite de desconto previsto no inciso IV do caput, garantindo-se que o
+bom pagador nunca receba tratamento inferior ao do devedor
+pregresso.
+§ 3º Ao término do prazo máximo previsto no inciso III do caput,
+tendo o contribuinte cumprido integralmente o pagamento das parcelas
+mensais vinculadas à receita bruta e mantido em dia seus tributos
+correntes durante toda a vigência do acordo, eventual saldo
+remanescente composto exclusivamente por juros e encargos
+acumulados será remitido, extinguindo-se o crédito tributário.
+§ 4º Não se considera descumprimento da meta prevista no inciso
+VI do caput a redução do quadro decorrente de rescisão por justa
+causa, pedido de demissão, aposentadoria, encerramento de contrato
+sazonal ou reestruturação operacional comprovadamente
+indispensável para evitar a falência, desde que homologada no âmbito
+de plano de recuperação judicial ou acordo coletivo de trabalho.
+§ 5º O descumprimento injustificado da meta de emprego implicará
+apenas a redução proporcional do desconto sobre juros e multas no
+trimestre correspondente, não gerando a rescisão da transação
+enquanto mantidos em dia os tributos correntes e as parcelas do
+acordo.
+§ 6º É vedada a adesão à modalidade prevista neste artigo aos
+contribuintes inscritos no Cadastro Nacional de Grandes Devedores
+Contumazes da Dívida Ativa, aos que possuam débitos decorrentes de
+apropriação indébita tributária ou previdenciária, ou aos que tenham
+sofrido condenação definitiva por crime contra a ordem tributária."
+Art. 3º O art. 10-A da Lei nº 10.522, de 19 de julho de 2002, passa a
+vigorar com as seguintes alterações:
+DC
+PL AP PP MESA
+A D M N
+P PCD
+"Art. 10-A. .......................................................................................
+........................................................................................................
+§ 1º-D. Alternativamente ao escalonamento previsto nos incisos V e
+VI do caput deste artigo, o empresário ou a sociedade empresária em
+recuperação judicial poderá optar pelo pagamento de parcelas mensais
+calculadas segundo as faixas objetivas de receita bruta previstas no
+inciso II do caput do art. 11-A da Lei nº 13.988, de 14 de abril de 2020,
+respeitado o prazo máximo de 120 (cento e vinte) meses para débitos
+não previdenciários e de 60 (sessenta) meses para débitos
+previdenciários, desde que mantidos em dia os tributos correntes
+posteriores ao pedido de recuperação e observada a meta de
+preservação de empregos de 75% (setenta e cinco por cento).
+§ 1º-E. Enquanto mantida a regularidade dos pagamentos
+efetuados na forma do § 1º-D e dos tributos correntes, ficam suspensas
+medidas de constrição patrimonial, bloqueios de ativos financeiros e
+protestos extrajudiciais relativos aos débitos parcelados, garantindo-se a
+emissão imediata de Certidão Positiva com Efeitos de Negativa, nos
+termos do art. 206 da Lei nº 5.172, de 25 de outubro de 1966 (Código
+Tributário Nacional)." (NR)
+Art. 4º A Lei nº 10.522, de 19 de julho de 2002, passa a vigorar
+acrescida do seguinte art. 20-F:
+"Art. 20-F. Fica instituído, no âmbito da Procuradoria-Geral da
+Fazenda Nacional, o Cadastro Nacional de Grandes Devedores
+Contumazes da Dívida Ativa (CNGD), destinado à identificação pública,
+ao monitoramento patrimonial permanente e à cobrança prioritária e
+célere dos contribuintes que utilizam a inadimplência tributária de grande
+vulto como modelo de negócio ou instrumento de concorrência desleal.
+§ 1º Serão obrigatoriamente inscritos no CNGD os devedores que
+possuam débitos inscritos na Dívida Ativa da União, sem garantia
+integral ou causa suspensiva de exigibilidade, em valor consolidado igual
+ou superior a R$ 15.000.000,00 (quinze milhões de reais), desde que
+configurada ao menos uma das seguintes hipóteses:
+P AP PP MA
+A D M N
+P PCD
+I – inadimplência substancial e reiterada por período superior a 12
+(doze) meses consecutivos ou 18 (dezoito) meses alternados;
+II – esvaziamento patrimonial, ocultação de bens ou utilização de
+interpostas pessoas ou grupos econômicos de fato para frustrar a
+execução fiscal; ou
+III – apropriação indébita de tributos retidos de terceiros ou
+descontados de empregados.
+§ 2º A inscrição no CNGD será precedida de notificação eletrônica
+com prazo improrrogável de 15 (quinze) dias para pagamento integral,
+oferecimento de garantia líquida idônea ou comprovação de causa
+suspensiva, e acarretará, de imediato:
+I – a divulgação pública do nome empresarial, do número de
+inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ), dos
+administradores e do montante consolidado da dívida em portal
+eletrônico oficial de acesso irrestrito;
+II – o cancelamento sumário de regimes especiais de tributação,
+incentivos fiscais federais e benefícios creditícios outorgados pelo Poder
+Público;
+III – a proibição de contratar com a Administração Pública direta e
+indireta, participar de licitações ou obter autorizações e outorgas de
+serviços públicos;
+IV – o protesto extrajudicial imediato da Certidão de Dívida Ativa e
+a comunicação automática aos órgãos de proteção ao crédito e ao
+Banco Central do Brasil; e
+V – a vedação absoluta de adesão a programas especiais de
+transação tributária ou parcelamentos incentivados com redução de
+encargos.
+§ 3º Para assegurar a recuperação ágil dos créditos inscritos no
+CNGD, a Fazenda Nacional requererá ao juízo da execução fiscal, com
+tramitação prioritária:
+I – a averbação premonitória eletrônica da Certidão de Dívida Ativa
+nos registros de imóveis, departamentos de trânsito, juntas comerciais e
+centrais de registro de títulos e valores mobiliários, tornando presumida
+a fraude à execução em qualquer alienação posterior;
+II – a indisponibilidade cautelar imediata de ativos financeiros,
+aplicações mobiliárias e bens registráveis, por meio dos sistemas
+eletrônicos judiciais integrados, até o limite do crédito exequendo; e
+DC
+PL AP PP MESA
+A D M N
+P PCD
+III – a instauração de incidente de desconsideração da
+personalidade jurídica ou de reconhecimento de grupo econômico de
+fato no prazo máximo de 30 (trinta) dias contados da constatação de
+indícios de ocultação patrimonial ou confusão de ativos.
+§ 4º A exclusão do contribuinte do CNGD somente ocorrerá
+mediante a quitação integral do débito inscrito ou o oferecimento de
+garantia real ou fiança bancária que cubra a totalidade do valor
+atualizado da dívida."
+Art. 5º A implementação do disposto nesta Lei não implicará a criação
+de novos tributos, a majoração de alíquotas vigentes ou a revogação de
+regimes tributários diferenciados aplicáveis às microempresas e empresas de
+pequeno porte regulares.
+Art. 6º Para fins de atendimento ao disposto no art. 113 do Ato das
+Disposições Constitucionais Transitórias (ADCT) e no art. 14 da Lei
+Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal):
+I – os descontos previstos nesta Lei incidem exclusivamente sobre
+créditos já classificados contabilmente pela União como irrecuperáveis ou de
+difícil recuperação (ratings "C" e "D"), não configurando renúncia de receita
+líquida prevista na lei orçamentária anual; e
+II – eventual impacto financeiro residual decorrente do Bônus de
+Conformidade Corrente fica condicionado à prévia inclusão na lei orçamentária
+anual subsequente e será compensado pelo incremento da arrecadação
+espontânea dos tributos correntes e pela recuperação forçada de ativos
+decorrente da cobrança prioritária dos inscritos no Cadastro Nacional de
+Grandes Devedores Contumazes da Dívida Ativa (CNGD).
+Art. 7º Esta Lei entra em vigor na data de sua publicação.
+JUSTIFICAÇÃO
+O presente Projeto de Lei parte de uma premissa econômica
+incontestável e vital para o desenvolvimento do Brasil: empresa aberta gera
+emprego; empresa fechada não gera arrecadação.
+P AP PP MA
+A D M N
+P PCD
+No cenário econômico atual, a legislação tributária precisa operar com
+inteligência e justiça fiscal, separando definitivamente dois perfis
+completamente distintos de contribuintes: de um lado, o empreendedor honesto
+que atravessa uma crise conjuntural de liquidez e luta para manter sua
+empresa aberta e seus trabalhadores empregados; de outro, o grande devedor
+contumaz que utiliza a sonegação estruturada e o calote fiscal milionário para
+praticar concorrência desleal e enriquecer às custas do erário.
+A aprovação desta proposição reveste-se de caráter urgente e de
+elevado impacto econômico e social, mostrando-se especialmente
+oportuna diante do recentíssimo ajuste fiscal promovido no país. Em um
+contexto de necessária contenção de despesas públicas e busca rigorosa pelo
+equilíbrio das contas da União, o Estado brasileiro não pode cometer o erro de
+buscar receitas por meio da asfixia do setor produtivo ou da elevação da carga
+tributária. Pelo contrário, o momento exige inteligência arrecadatória: fortalecer
+a capacidade de sobrevivência das empresas que geram empregos e pagam
+seus tributos correntes, ao mesmo tempo em que se promove o resgate célere
+de bilhões de reais retidos por grandes devedores contumazes.
+Para construir essa resposta equilibrada e fiscalmente responsável,
+esta proposição aperfeiçoa diretamente a Lei nº 13.988, de 2020 (Lei da
+Transação Tributária) e a Lei nº 10.522, de 2002 (que disciplina o Cadin e a
+cobrança da Dívida Ativa da União), estruturando-se em seis pilares
+fundamentais:
+1. Estímulo à Conformidade e Combate ao Risco Moral: Ao
+contrário de programas tradicionais que premiavam quem deixava de pagar
+impostos, este projeto exige o pagamento rigorosamente em dia dos tributos
+correntes como condição de permanência no acordo e institui o Bônus de
+Conformidade Corrente, garantindo ainda condições superiores aos
+contribuintes com histórico de pontualidade que venham a enfrentar crises
+supervenientes.
+2. Critérios Objetivos Contra o Oportunismo: A elegibilidade
+utiliza indicadores contábeis precisos (liquidez corrente, comprometimento de
+EBITDA e prejuízo operacional) extraídos automaticamente da escrituração
+digital da Receita Federal, vedando o acesso a devedores contumazes e
+autores de apropriação indébita.
+DC
+PL AP PP MESA
+A D M N
+P PCD
+3. Simplicidade Operacional: O projeto estabelece três alíquotas
+fixas e objetivas sobre a receita bruta (1%, 1,5% e 2,5%), calculadas
+diretamente pelos sistemas eletrônicos já existentes, eliminando burocracia e
+litígios.
+4. Flexibilidade Real para Preservar a Empresa e o Emprego:
+Reconhecendo que empresas em crise precisam ajustar custos para
+sobreviver, a meta de manutenção de empregos é calibrada entre 75% e 85%,
+admitindo exceções para reestruturações homologadas em recuperação
+judicial ou acordo coletivo.
+5. Rigor e Celeridade Contra os Grandes Devedores
+Contumazes (CNGD): Por meio do novo art. 20-F da Lei nº 10.522, de 2002,
+cria-se o Cadastro Nacional de Grandes Devedores Contumazes da Dívida
+Ativa, atingindo devedores acima de R$ 15 milhões que praticam
+inadimplência reiterada, esvaziamento patrimonial ou apropriação indébita.
+Para esse grupo, a lei estabelece transparência pública irrestrita, cassação
+sumária de incentivos fiscais, bloqueio de contratação pública e medidas
+judiciais prioritárias de averbação premonitória, indisponibilidade cautelar de
+ativos e desconsideração célere da personalidade jurídica.
+6. Sustentabilidade Fiscal e Estimativa de Recuperação dos
+Grandes Devedores: Segundo os dados oficiais do relatório PGFN em
+Números, o estoque total da Dívida Ativa da União ultrapassa a marca de R$ 3
+trilhões, sendo que aproximadamente 60% a 62% desse montante — cerca
+de R$ 1,8 trilhão — está concentrado nos chamados grandes devedores
+(contribuintes com passivo superior a R$ 15 milhões), que representam menos
+de 1% do total de inscritos. No exercício de 2025, a PGFN alcançou o recorde
+histórico de R$ 66,1 bilhões recuperados da Dívida Ativa da União (dos quais
+R$ 52 bilhões estiveram diretamente associados ao combate a fraudes
+tributárias estruturadas e grandes devedores). Com a criação do Cadastro
+Nacional de Grandes Devedores Contumazes (CNGD) e a implementação
+de medidas ágeis de bloqueio cautelar, averbação premonitória automática e
+cassação de benefícios fiscais previstas neste Projeto de Lei, estima-se de
+forma conservadora um incremento adicional de 15% a 25% na taxa de
+recuperação forçada sobre esse estoque concentrado, o que representa um
+potencial de ingresso líquido aos cofres públicos entre R$ 10 bilhões e R$ 16,5
+P AP PP MA
+A D M N
+P PCD
+bilhões por ano (totalizando de R$ 50 bilhões a R$ 82,5 bilhões em cinco
+anos). Esse volume de recursos recuperados dos fraudadores e sonegadores
+estruturados não apenas compensa integralmente eventuais incentivos
+concedidos à reestruturação das empresas produtivas em crise, mas gera
+superávit fiscal efetivo para a União, sem qualquer aumento de impostos.
+Diante da urgência e da relevância estratégica da matéria para a
+estabilidade econômica e fiscal do Brasil, conto com o apoio dos nobres pares
+para a aprovação célere desta importante medida em defesa do
+empreendedorismo, do emprego e da justiça fiscal.
+Sala das Sessões, em ____ de ______________ de 2026.
+Deputado MAURICIO NEVES
+PP/SP
+DC
+PL AP PP MESA
+A D M N
+P PCD

@@ -1,0 +1,1339 @@
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Projeto de Lei 6.788 de 2017
+Dispõe sobre o cargo de Analista em Tecnologia da
+Informação da Carreira de Tecnologia da Informação, cria
+o Plano Especial de Cargos de Apoio da Advocacia-Geral
+da União, estrutura a Carreira de Suporte às Atividades
+Tributárias e Aduaneiras da Secretaria da Receita Federal
+do Brasil, e dá outras providências.
+Autor: PODER EXECUTIVO
+Relator: PAULO GUEDES
+RELATÓRIO
+O Projeto de Lei nº 6.788, de 2017, de autoria do Poder Executivo, propõe, em síntese:
+a) a reorganização dos cargos de Analista em Tecnologia da Informação na carreira de
+Tecnologia da Informação, no âmbito do Poder Executivo Federal, com definição das respectivas
+competências, da composição da remuneração da categoria e das regras de promoção e progressão
+funcional, além da instituição da GDATI (Gratificação de Desempenho de Atividade em Tecnologia da
+Informação);
+b) a estruturação do PEC-AGU (Plano Especial de Cargos de Apoio da Advocacia-Geral da
+União) – composto pelas Carreiras de Analista Técnico de Apoio à Atividade Jurídica e Técnico de
+Apoio à Atividade Jurídica, bem como pelos Cargos de nível superior, intermediário e auxiliar
+integrantes do Quadro de Pessoal da AGU –, com criação de cargos, definição da composição da
+remuneração dos seus integrantes e das regras de promoção e progressão funcional, além da
+instituição da GDAGU (Gratificação de Desempenho de Atividades Técnicas e Administrativas da
+AGU);
+c) a estruturação da Carreira de Suporte às Atividades Tributárias e Aduaneiras da Secretaria
+da Receita Federal do Brasil (SRFB) – constituída pelos cargos de Analista-Técnico da Receita Federal
+do Brasil e Técnico da Receita Federal do Brasil –, com definição das atribuições desses cargos e da
+composição da remuneração dos seus integrantes, além da instituição da GDRFB (Gratificação de
+Desempenho de Atividades de Suporte da Receita Federal do Brasil);
+d) a possibilidade de incorporação de gratificações de desempenho aos proventos de
+aposentadoria ou de pensão de servidores, aposentados e pensionistas que estejam sujeitos ao
+disposto nos arts. 3º, 6º ou 6º-A da Emenda Constitucional nº 41, de 2003, ou no art. 3º da Emenda
+Constitucional nº 47, de 2005, e que sejam integrantes do PEC-AGU ou da Carreira de Suporte Técnico
+e Administrativo às Atividades Tributárias e Aduaneiras da Secretaria da Receita Federal do Brasil.
+*CD267797148400*
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Na Comissão de Trabalho, de Administração e Serviço Público - CTASP, o projeto recebeu 56
+emendas e o primeiro substitutivo recebeu outras 12 emendas. Ao segundo substitutivo foi
+apresentada uma subemenda de Relator.
+Na Sessão Ordinária de 27 de setembro de 2017, a CTASP - opinou unanimemente pela
+aprovação do Projeto de Lei nº 6.788/17, das Emendas de nºs 2, 3, 4, 5, 7, 8, 13, 15, 18, 19, 21, 25,
+28, 29, 32, 34, 35, 36, 37, 38, 39, 41, 42, 47, 48, 49, 50, 52, 53 e 55, parcialmente das Emendas de nºs
+16, 17, 20, 22, 23, 24, 27, 30, 31, 44 e 54, todas apresentadas na Comissão ao Projeto de Lei; pela
+aprovação das Emendas de nºs 2, 5, 6 e 11 e parcialmente das Emendas de nºs 3, 7, 8, 9, 10 e 12,
+oferecidas ao primeiro Substitutivo apresentado na Comissão, com Substitutivo, e pela rejeição das
+Emendas de nºs 1, 26, 33, 40, 43, 45, 46, 51 e 56, apresentadas na Comissão ao Projeto de Lei, e das
+Emendas de nºs 1 e 4, oferecidas ao primeiro Substitutivo apresentado na Comissão, nos termos do
+Parecer do Relator, Deputado Assis Melo, que apresentou complementação de voto. A Deputada
+Gorete Pereira apresentou voto em separado. As emendas de nºs 6, 9, 10, 11, 12 e 14, apresentadas
+na Comissão ao Projeto de Lei, foram retiradas pelos autores.
+Nesta Comissão de Finanças e Tributação foram apresentadas 2 emendas.
+É o relatório.
+VOTO
+Cabe a esta Comissão apreciar a proposição quanto à sua compatibilidade ou adequação com
+o plano plurianual, a lei de diretrizes orçamentárias e o orçamento anual, nos termos do Regimento
+Interno da Câmara dos Deputados (art. 54) e de Norma Interna da Comissão de Finanças e
+Tributação, de 29 de maio de 1996, que "estabelece procedimentos para o exame de compatibilidade
+ou adequação orçamentária e financeira".
+O art. 1º, §1º, da Norma Interna define como compatível “a proposição que não conflite com
+as normas do plano plurianual, da lei de diretrizes orçamentárias, da lei orçamentária anual e das
+demais disposições legais em vigor” e como adequada “a proposição que se adapte, se ajuste ou
+esteja abrangida pelo plano plurianual, pela lei de diretrizes orçamentárias e pela lei orçamentária
+anual”.
+O projeto de lei busca em síntese: a) reorganizar o cargo de Analista em Tecnologia da
+Informação - ATI na Carreira de Tecnologia da Informação; b) reorganizar os cargos do Quadro de
+Pessoal da AGU no Plano Especial de Cargos de Apoio da AGU – PEC-AGU; c) criar cargos de Analista
+Técnico de Apoio à Atividade Jurídica e de Técnico de Apoio à Atividade Jurídica, no PEC-AGU,
+voltados ao apoio técnico e administrativo às atividades dos integrantes das carreiras jurídicas; d)
+estruturar a Carreira de Suporte às Atividades Tributárias e Aduaneiras da Secretaria da Receita
+Federal do Brasil; e) regulamentar a opção por nova forma de cálculo de incorporação das
+gratificações de desempenho aos proventos das aposentadorias e das pensões.
+O art. 61, § 1º, inciso II, da Constituição, estabelece ser de iniciativa privativa do Presidente
+da República as leis que disponham sobre criação de cargos, funções ou empregos públicos na
+C
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+administração direta e autárquica ou aumento de sua remuneração. Já o art. 63, inciso I, determina
+ser inadmissível o aumento da despesa prevista nos projetos de iniciativa exclusiva do Presidente da
+República.
+Assim, por implicar aumento de despesa em matéria de iniciativa privativa, ficam as emendas
+de nºs 1, 2, 3, 4, 5, 7, 8, 13, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 36,
+37, 38, 39, 40, 41, 42, 47, 49, 51, 52, 53, 54, 55 e 56 apresentadas ao PL, as emendas de nºs 1 a 10
+oferecidas ao primeiro substitutivo apresentado na CTASP, e emendas 1 e 2 apresentadas na CFT
+inquinadas de incompatibilidade sob a ótica orçamentária, por força do disposto no art. 142, inciso I,
+da LDO-2026 e do art. 63, inciso I, da Constituição.
+O substitutivo aprovado na CTASP incorpora diversas emendas apresentadas naquela
+Comissão, aumentando a despesa prevista no projeto de lei em desconformidade, contrariando
+também os dispositivos citados.
+No que se refere às emendas de nºs 34, 35, 43, 44, 45, 46, 48, 50 apresentadas ao PL e
+emendas de nºs 11 e 12 oferecidas ao primeiro substitutivo apresentado na CTASP, verifica-se que
+estas se relacionam a assuntos exclusivamente normativos e não geram despesas adicionais à União.
+As emendas de nºs 6, 9, 10, 11, 12 e 14, apresentadas na CTASP ao Projeto de Lei, foram
+retiradas pelos autores razão pela qual sua análise resta prejudicada.
+Em face do exposto, voto pela compatibilidade e adequação orçamentária e financeira do
+Projeto de Lei nº 6.788, de 2017, com as emendas de adequação nºs 1, 2 e 3, de 2026, pela
+incompatibilidade e inadequação orçamentária e financeiras do Substitutivo adotado pela Comissão
+de Trabalho, de Administração e Serviço Público - CTASP, das emendas de nºs 1 a 5, 7 e 8, 13, 15 a 33,
+36 a 42, 47, 49, 51 a 56 apresentadas na CTASP ao Projeto de Lei, das emendas de nºs 1 a 10
+oferecidas ao primeiro substitutivo, da subemenda modificativa ao segundo substitutivo
+apresentados na CTASP, das emendas nºs 1 e 2, apresentadas nesta Comissão e do substitutivo
+adotado pela CTASP; e pela não implicação em aumento ou diminuição da receita ou da despesa
+pública das emendas de nºs 34, 35, 43, 44, 45, 46, 48, 50 apresentadas na CTASP ao Projeto de Lei e
+emendas de nºs 11 e 12 oferecidas ao primeiro substitutivo apresentado na CTASP, e prejudicadas as
+emendas de nºs 6, 9, 10, 11, 12 e 14 ante a retirada destas pelos autores.
+Sala da Comissão, em de de 2026.
+Deputado PAULO GUEDES
+Relator
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Projeto de Lei 6.788 de 2017
+Dispõe sobre o cargo de Analista em Tecnologia da
+Informação da Carreira de Tecnologia da Informação, cria
+o Plano Especial de Cargos de Apoio da Advocacia-Geral
+da União, estrutura a Carreira de Suporte às Atividades
+Tributárias e Aduaneiras da Secretaria da Receita Federal
+do Brasil, e dá outras providências.
+Autor: PODER EXECUTIVO
+Relator: PAULO GUEDES
+EMENDA DE ADEQUAÇÃO Nº 1/2026
+Os artigos 46, 48, 67 e 68, e Anexos X, XI, XII e XIII passam a vigorar com a seguinte redação:
+Art. 46. Fica estruturada a Carreira de Suporte às Atividades Tributárias e Aduaneiras da
+Secretaria da Receita Federal do Brasil, no Quadro de Pessoal da Secretaria da Receita Federal do
+Brasil, constituída pelo cargo de Analista-Técnico da Receita Federal do Brasil, de nível superior.
+(…)
+Art. 48. São atribuições do cargo de Analista-Técnico da Receita Federal do Brasil:
+I - Exercer e acompanhar a realização de atividades técnicas e especializadas, de nível
+superior e de atividades de atendimento ao cidadão, inclusive aquelas relativas à implementação de
+políticas em sua área de atuação;
+II - Auxiliar o exame de matérias e processos administrativos; e
+III - Realizar estudos e pesquisas.
+(…)
+Art. 67. Os cargos efetivos de nível intermediário relacionados no Anexo XIII, lotados e em
+exercício na Secretaria Especial da Receita Federal do Brasil até 31 de dezembro de 2025, serão
+enquadrados no cargo referido no artigo 46, mantidos os valores atuais das Classes e Padrões dos
+cargos originais de cada servidor, tanto do Vencimento Básico quanto da Gratificação de Desempenho
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+de Atividades de Suporte da Receita Federal do Brasil – GDRFB, em substituição à Gratificação de
+Desempenho de Atividade Fazendária – GDAFAZ.
+§ 1º O enquadramento previsto no caput será automático, exceto quando houver
+manifestação irretratável do servidor, a ser formalizada no prazo de sessenta dias, a contar da data de
+publicação desta Lei, na forma do Termo de Opção constante do Anexo XIV.
+§ 2º Os servidores que formalizarem a opção referida no § 1º permanecerão nos Planos em
+que se encontravam na data de publicação desta Lei, não fazendo jus aos vencimentos e as vantagens
+da Carreira de Suporte às Atividades Tributárias e Aduaneiras da Receita Federal do Brasil.
+§ 3º O prazo para exercer a opção referida no § 2º no caso de servidores afastados nos
+termos dos art. 81 e art. 102 da Lei nº 8.112, de 1990, estender-se-á em trinta dias contados a partir
+do término do afastamento do cargo.
+§ 4º O enquadramento não representa, para qualquer efeito legal, inclusive para efeito de
+aposentadoria, descontinuidade em relação ao cargo e às atribuições atuais desenvolvidas pelos seus
+titulares.
+§ 5º Aplica-se o disposto no caput aos aposentados e instituidores de pensão que se
+encontravam em efetivo exercício na Secretaria Especial da Receita Federal do Brasil na data da
+inativação e que não tenham optado com fundamento no § 4º do art. 12 da Lei nº 11.457, de 2007,
+por sua permanência no órgão de origem.
+§ 6º Será facultado aos servidores PECFAZ dos cargos efetivos relacionados no Anexo XIII
+lotados e em exercício nas atuais Superintendências Regionais de Administração do Ministério da
+Gestão e Inovação - SRAs/MGI (antigas SAMFs/MF) até 31 de dezembro de 2025 a opção de
+enquadramento com redistribuição para a Secretaria Especial da Receita Federal do Brasil, no mesmo
+prazo estabelecido no § 1º.
+Art. 68. Fica vedada a redistribuição dos servidores ocupantes dos cargos de Analista-Técnico
+da Receita Federal do Brasil da Secretaria da Receita Federal do Brasil para outros órgãos e entidades,
+bem como a redistribuição de cargos dos quadros de pessoal de quaisquer órgãos e entidades da
+administração pública federal direta, autárquica e fundacional para a Secretaria da Receita Federal do
+Brasil.
+ANEXO X
+ESTRUTURA DOS CARGOS DA CARREIRA DE SUPORTE ÀS ATIVIDADES TRIBUTÁRIAS E ADUANEIRAS
+DA SECRETARIA DA RECEITA FEDERAL DO BRASIL
+Tabela I: Cargo de Analista-Técnico da Receita Federal do Brasil.
+CARGO CLASSE PADRÃO
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Analista-Técnico da Receita Federal
+do Brasil
+ESPECIAL
+IV
+III
+II
+I
+C
+IV
+III
+II
+I
+B
+IV
+III
+II
+I
+A
+V
+IV
+III
+II
+I
+ANEXO XI
+VALORES DO VENCIMENTO BÁSICO DOS CARGOS DA CARREIRA DE SUPORTE ÀS ATIVIDADES
+TRIBUTÁRIAS E ADUANEIRAS DA SECRETARIA DA RECEITA FEDERAL DO BRASIL
+Tabela I: Cargo de Analista-Técnico da Receita Federal do Brasil
+CARGO CLASSE PADRÃO VENCIMENTO BÁSICO
+Analista-Técnico da Receita
+Federal do Brasil
+ESPECIAL IV 2.825,50
+III 2.790,62
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+II 2.756,17
+I 2.722,14
+C
+IV 2.688,53
+III 2.635,81
+II 2.603,27
+I 2.539,39
+B
+IV 2.508,04
+III 2.458,86
+II 2.428,50
+I 2.398,52
+A
+V 2.368,91
+IV 2.339,66
+III 2.293,78
+II 2.265,46
+I 2.237,49
+ANEXO XII
+VALORES DA GRATIFICAÇÃO DE DESEMPENHO DA RECEITA FEDERAL DO BRASIL - GDRFB DOS
+CARGOS DA CARREIRA DE SUPORTE ÀS ATIVIDADES TRIBUTÁRIAS E ADUANEIRAS DA SECRETARIA
+DA RECEITA FEDERAL DO BRASIL
+Tabela I: Cargo de Analista-Técnico da Receita Federal do Brasil
+CARGO CLASSE PADRÃO GDRFB 80 pontos GDRFB 20 pontos
+Analista-Técnico da
+Receita Federal do Brasil
+ESPECIAL
+IV 2.632,35 658,09
+III 2.616,78 654,20
+II 2.603,05 650,76
+I 2.583,82 645,96
+C IV 2.569,18 642,29
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+III 2.553,61 638,40
+II 2.538,96 634,74
+I 2.513,32 628,33
+B
+IV 2.495,93 623,98
+III 2.482,19 620,55
+II 2.471,21 617,80
+I 2.457,47 614,37
+A
+V 2.443,74 610,93
+IV 2.430,92 607,73
+III 2.421,76 605,44
+II 2.418,10 604,52
+I 2.415,35 603,84
+ANEXO XIII
+TABELA DE CORRELAÇÃO
+Tabela I: Cargos de Provimento Efetivo, Regidos Pela Lei Nº 8.112, de 11 de Dezembro de 1990,
+Enquadrados no Cargo de Analista-Técnico da Receita Federal do Brasil.
+CARGO ATUAL CLASSE PADRÃO PADRÃO CLASSE CARGO NOVO
+Cargos de nível
+intermediário integrantes do
+Plano Especial de Cargos do
+Ministério da Fazenda -
+PECFAZ, de que trata a Lei nº
+11.907, de 2009.
+S
+IV IV
+ESPECIAL
+Analista-Técnico da
+Receita Federal do
+Brasil
+III III
+II II
+I I
+C IV IV C
+III III
+II II
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+I I
+B
+IV IV
+B
+III III
+II II
+I I
+A
+V V
+A
+IV IV
+III III
+II II
+I I
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+JUSTIFICATIVA
+As presentes Emendas de Adequação nºs 1 e 2, de 2026, têm por objetivo adequar o Projeto
+de Lei nº 6.788, de 2017 — apresentado pelo Poder Executivo em 2017 e, desde então, sujeito a
+relevantes alterações legislativas supervenientes — aos requisitos constitucionais, legais e
+regimentais de adequação financeira e orçamentária, sem prejuízo da essência das demandas
+defendidas pelo PECFAZ quanto à estruturação da Carreira de Suporte às Atividades Tributárias e
+Aduaneiras da Secretaria da Receita Federal do Brasil. Entre essas alterações, destacam-se a Emenda
+Constitucional nº 103, de 2019, que modificou o regime previdenciário dos servidores públicos, e a
+Lei nº 15.141, de 2 de junho de 2025, que atualizou tabelas remuneratórias e reestruturou cargos
+efetivos no âmbito do Poder Executivo federal, tornando necessária a revisão dos dispositivos
+originalmente propostos para compatibilizá-los com o ordenamento atualmente vigente.
+A redação proposta em ambas busca, ainda, sanar os apontamentos relativos ao potencial
+aumento de despesa, especialmente quanto a enquadramentos, progressões, reposicionamentos,
+incorporações e demais efeitos automáticos, transferindo a implementação financeira para momento
+posterior, condicionada à existência de autorização orçamentária, disponibilidade fiscal e
+cumprimento da Lei de Responsabilidade Fiscal. O impacto correspondente será acomodado na
+programação orçamentária já destinada a pessoal e encargos sociais no PLOA 2027, mediante
+realocação interna de recursos, sem acréscimo ao montante global dessas despesas.
+Dessa forma, busca-se compatibilizar a matéria com a análise desta Comissão de Finanças e
+Tributação, reduzindo riscos de inadequação orçamentária sem descaracterizar os objetivos
+estruturantes defendidos pelos servidores do PECFAZ, preservando a relevância administrativa da
+estruturação da Carreira de Suporte às Atividades Tributárias e Aduaneiras da Secretaria da Receita
+Federal do Brasil.
+Sala da Comissão, em de de 2026.
+Deputado PAULO GUEDES
+Relator
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Projeto de Lei 6.788 de 2017
+Dispõe sobre o cargo de Analista em Tecnologia da
+Informação da Carreira de Tecnologia da Informação, cria
+o Plano Especial de Cargos de Apoio da Advocacia-Geral
+da União, estrutura a Carreira de Suporte às Atividades
+Tributárias e Aduaneiras da Secretaria da Receita Federal
+do Brasil, e dá outras providências.
+Autor: PODER EXECUTIVO
+Relator: PAULO GUEDES
+EMENDA DE ADEQUAÇÃO Nº 2/2026
+Inclua-se os seguintes artigos:
+Art. 68-A. Fica assegurada a continuidade do pagamento da Gratificação Temporária de
+Execução e Apoio a Atividades Técnicas e Administrativas (GTATA) aos servidores ativos integrantes da
+carreira instituída por esta Lei e que a percebam na data de sua publicação.
+§ 1º Não se aplica a restrição prevista no inciso I do art. 31 da Lei nº 15.367, de 2026, aos
+servidores referidos no caput.
+§ 2º A continuidade do pagamento da GTATA ocorrerá no período compreendido entre a data
+de promulgação desta Lei e a efetiva e integral incorporação da referida gratificação pelo vencimento
+básico.
+§ 3º A gratificação será paga como parcela autônoma decrescente, reduzida na mesma
+proporção em que o vencimento básico do servidor for majorado, até sua total extinção.
+§ 4º Considera-se incorporação no vencimento básico, para fins do disposto no § 2º, o
+aumento decorrente da revisão geral anual prevista no art. 37, inciso XV, da Constituição Federal,
+com a correspondente redução no valor da parcela da GTATA.
+Art. 68-B. A implementação das disposições desta Lei que impliquem repercussão financeira
+ficará condicionada:
+I – à existência de prévia dotação orçamentária específica;
+II – à autorização expressa na Lei Orçamentária Anual;
+III – ao respeito aos limites fiscais aplicáveis;
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+IV – à demonstração de neutralidade fiscal e compatibilidade com a Lei de Responsabilidade
+Fiscal.
+Parágrafo único. Os enquadramentos, progressões, reposicionamentos e alterações
+funcionais decorrentes desta Lei terão caráter organizacional e estruturante, vedada a produção
+automática de efeitos remuneratórios imediatos.
+(…)
+JUSTIFICATIVA
+As presentes Emendas de Adequação nºs 1 e 2, de 2026, têm por objetivo adequar o Projeto
+de Lei nº 6.788, de 2017 — apresentado pelo Poder Executivo em 2017 e, desde então, sujeito a
+relevantes alterações legislativas supervenientes — aos requisitos constitucionais, legais e
+regimentais de adequação financeira e orçamentária, sem prejuízo da essência das demandas
+defendidas pelo PECFAZ quanto à estruturação da Carreira de Suporte às Atividades Tributárias e
+Aduaneiras da Secretaria da Receita Federal do Brasil. Entre essas alterações, destacam-se a Emenda
+Constitucional nº 103, de 2019, que modificou o regime previdenciário dos servidores públicos, e a
+Lei nº 15.141, de 2 de junho de 2025, que atualizou tabelas remuneratórias e reestruturou cargos
+efetivos no âmbito do Poder Executivo federal, tornando necessária a revisão dos dispositivos
+originalmente propostos para compatibilizá-los com o ordenamento atualmente vigente.
+A redação proposta em ambas busca, ainda, sanar os apontamentos relativos ao potencial
+aumento de despesa, especialmente quanto a enquadramentos, progressões, reposicionamentos,
+incorporações e demais efeitos automáticos, transferindo a implementação financeira para momento
+posterior, condicionada à existência de autorização orçamentária, disponibilidade fiscal e
+cumprimento da Lei de Responsabilidade Fiscal. O impacto correspondente será acomodado na
+programação orçamentária já destinada a pessoal e encargos sociais no PLOA 2027, mediante
+realocação interna de recursos, sem acréscimo ao montante global dessas despesas.
+Dessa forma, busca-se compatibilizar a matéria com a análise desta Comissão de Finanças e
+Tributação, reduzindo riscos de inadequação orçamentária sem descaracterizar os objetivos
+estruturantes defendidos pelos servidores do PECFAZ, preservando a relevância administrativa da
+estruturação da Carreira de Suporte às Atividades Tributárias e Aduaneiras da Secretaria da Receita
+Federal do Brasil.
+Sala da Comissão, em de de 2026.
+Deputado PAULO GUEDES
+Relator
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Projeto de Lei 6.788 de 2017
+Dispõe sobre o cargo de Analista em Tecnologia da
+Informação da Carreira de Tecnologia da
+Informação, cria o Plano Especial de Cargos de
+Apoio da Advocacia-Geral da União, estrutura a
+Carreira de Suporte às Atividades Tributárias e
+Aduaneiras da Secretaria da Receita Federal do
+Brasil, e dá outras providências. 
+Autor: PODER EXECUTIVO 
+Relator: PAULO GUEDES 
+EMENDA DE ADEQUAÇÃO Nº 3/2026 
+Ficam excluídos os Anexos VIII e IX.
+O Capítulo II e os Anexos III a VII passam a vigorar com a seguinte redação:
+CAPÍTULO II
+DA CARREIRA TÉCNICA DA ADVOCACIA-GERAL DA UNIÃO 
+Seção I
+Disposições gerais
+Art. 20. Fica criada a Carreira Técnica da Advocacia-Geral da União, voltada para o exercício
+de atividades de gestão administrativa e estratégica especializada, de suporte às carreiras de
+Advogado da União, Procurador da Fazenda Nacional e Procurador Federal, e outras atividades
+técnicas vinculadas às competências da Advocacia- Geral da União. 
+Art. 21. A Carreira Técnica é composta por cargos de provimento efetivo de:
+I - Analista da Advocacia-Geral da União – AAGU, de nível superior; e 
+II - Técnico da Advocacia-Geral da União – TEC-AGU, de nível intermediário.
+Art. 22. A jornada de trabalho dos ocupantes dos cargos de Analista da Advocacia-Geral da
+União – AAGU e de Técnico da Advocacia-Geral da União – TEC-AGU é de quarenta horas semanais,
+ressalvadas as hipóteses em que a especialidade ou a área de atuação destes tenha regramento
+próprio, disciplinado em legislação específica. 
+Parágrafo único. Na hipótese de jornada de trabalho inferior a quarenta horas semanais, os
+valores do vencimento básico e das demais parcelas remuneratórias vinculadas à jornada serão
+reduzidos proporcionalmente à carga horária estabelecida.
+Art. 23. Os cargos integrantes da Carreira Técnica da Advocacia-Geral da União são
+estruturados em classes e padrões, na forma do Anexo III desta Lei. 
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Art. 24. São atribuições dos cargos da Carreira Técnica da Advocacia-Geral da União: 
+I - Analista da Advocacia-Geral da União – AAGU: desempenhar atividades técnicas
+especializadas de suporte às atribuições das carreiras de Advogado da União, de Procurador da
+Fazenda Nacional e de Procurador Federal, relativas à gestão administrativa e estratégica da
+Advocacia-Geral da União e outras atividades relacionadas às competências institucionais do órgão,
+ressalvadas as atribuições privativas dos membros das carreiras jurídicas. 
+II - Técnico da Advocacia-Geral da União – TEC-AGU: realizar atividades de nível
+intermediário de apoio à atividade jurídica e de suporte técnico e administrativo às funções de
+gestão de pessoas, gestão documental, gestão material e patrimônio, licitações e contratos,
+orçamentária e financeira, auditoria e controle, gestão da informação, entre outras.
+Parágrafo único. É vedado aos servidores integrantes da Carreira Técnica da Advocacia-
+Geral da União o exercício das atribuições privativas dos membros das carreiras de Advogado da
+União, Procurador da Fazenda Nacional, Procurador Federal e Procurador do Banco Central do Brasil.
+Art. 25. As especialidades, as áreas de atuação e as atribuições específicas dos Cargos de
+Analista e de Técnico da Advocacia-Geral da União serão estabelecidas em ato do Advogado-Geral da
+União, conforme a necessidade institucional, a formação acadêmica, a habilitação profissional e a
+natureza das atribuições, respeitados os requisitos estabelecidos no edital do concurso público e na
+legislação profissional específica correspondente.
+Seção II
+Do enquadramento
+Art. 26. Ficam enquadrados automaticamente, observadas a situação funcional do servidor
+na data de entrada em vigor desta Lei e a correlação estabelecida na forma do Anexo IV:
+I - no cargo de Analista da Advocacia-Geral da União – AAGU da Carreira Técnica da
+Advocacia-Geral da União, os ocupantes de cargos de provimento efetivo de nível superior:
+a) do Quadro de Pessoal da Advocacia-Geral da União que desempenhem atividades
+equivalentes às atribuições referidas no art. 24, inciso I; 
+b) de Analista Técnico do Poder Executivo Federal - ATE, integrante da Carreira de Analista
+Técnico do Poder Executivo Federal - ATPE, que antes da entrada em vigor da Lei nº 15.367, de 30 de
+março de 2026, pertencessem ao Quadro de Pessoal da Advocacia-Geral da União; e
+c) de Analista Técnico do Poder Executivo Federal - ATE, integrante da Carreira de Analista
+Técnico do Poder Executivo Federal - ATPE, prevista pela Lei nº 15.367, de 30 de março de 2026, cujo
+provimento ocorra para composição do Quadro Técnico-Administrativo da Advocacia-Geral da União.
+II - no cargo de Técnico da Advocacia-Geral da União – TEC-AGU da Carreira Técnica da
+Advocacia-Geral da União, os ocupantes de cargos de provimento efetivo de nível intermediário do
+Quadro de Pessoal da Advocacia-Geral da União que desempenhem atividades equivalentes às
+atribuições referidas no art. 24, inciso II.
+§ 1º O enquadramento de que trata o caput aplica-se exclusivamente aos ocupantes de
+cargos de provimento efetivo regidos pela Lei nº 8.112, de 11 de dezembro de 1990, cujo ingresso no
+serviço público federal tenha sido decorrente de aprovação em concurso público. 
+§2º O enquadramento de que trata o caput:
+I - produzirá efeitos financeiros a partir da data de entrada em vigor desta Lei;
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+II - não importará, para qualquer efeito legal, inclusive para efeito de aposentadoria,
+descontinuidade em relação ao cargo e às atribuições desenvolvidas pelos seus titulares; e 
+III - não poderá produzir efeitos prejudiciais aos ocupantes dos cargos abrangidos por esta
+Lei. 
+§3º É vedado o enquadramento em cargo de nível de escolaridade diverso do cargo
+originalmente ocupado pelo servidor.
+§ 4º Aos aposentados ou aos beneficiários de pensão cujos benefícios previdenciários sejam
+amparados pela paridade e decorram de cargo de provimento efetivo de que trata o caput deste
+artigo em que a investidura do servidor tenha ocorrido mediante aprovação em concurso público
+serão aplicadas as vantagens de natureza permanente e geral concedidas aos servidores efetivos da
+Carreira Técnica da Advocacia-Geral da União, inclusive aquelas advindas da transformação ou da
+reclassificação do cargo efetivo em que tenha ocorrido a aposentadoria ou a instituição da pensão.
+§ 5º O posicionamento dos aposentados e dos pensionistas nas tabelas remuneratórias desta
+Lei será referenciado à situação em que o servidor se encontrava na data da aposentadoria ou em
+que se originou a pensão, respeitadas as alterações relativas a posicionamento decorrentes de
+legislação específica.
+Art. 27. O servidor público poderá apresentar termo de opção pelo não enquadramento na
+Carreira Técnica da Advocacia-Geral da União, na forma do Anexo V, no prazo improrrogável de
+sessenta dias, contado da data de publicação desta Lei, com efeitos retroativos à data do
+enquadramento automático.
+§ 1º A opção de que trata o caput terá caráter irretratável.
+§ 2º O servidor, o aposentado ou o beneficiário de pensão que formalizar a opção nos
+termos do caput deste artigo permanecerá na situação funcional em que se encontrava na data de
+publicação desta Lei, não fazendo jus ao enquadramento, aos vencimentos e às vantagens
+estabelecidos para a Carreira Técnica da Advocacia-Geral da União.
+§ 3º Na hipótese de servidor afastado nos termos do art. 81 ou do art. 102 da Lei nº 8.112,
+de 11 de dezembro de 1990, o prazo de que trata o caput será estendido por trinta dias, contados a
+partir da data de término do afastamento, com efeitos retroativos à data do enquadramento
+automático.
+Art. 28. Os servidores enquadrados na Carreira Técnica da Advocacia-Geral da União que, na
+data de entrada em vigor desta Lei, encontrem-se movimentados para outro órgão ou entidade
+permanecerão nessa condição, sem prejuízo dos direitos e das vantagens de natureza permanente e
+geral atribuídos aos servidores efetivos da Carreira, enquanto for de interesse da administração.
+Art. 29. O servidor ocupante de cargo efetivo que não preencher os requisitos para o
+enquadramento previsto no art. 26 permanecerá no cargo em que se encontra investido, sem
+alteração de sua situação funcional, e não fará jus à remuneração e vantagens aplicáveis à Carreira
+Técnica da Advocacia-Geral da União.
+Seção III
+Da Carreira Técnica
+Subseção I
+Da criação de cargos e do ingresso na Carreira Técnica
+Art. 30. Ficam criados na Carreira Técnica da Advocacia-Geral da União:
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+I - quatro mil Cargos de Analista da Advocacia-Geral da União – AAGU, de nível superior; e
+II – mil e quinhentos cargos de Técnico da Advocacia-Geral da União – TEC-AGU. 
+Parágrafo único. Os cargos de que trata o caput serão providos de forma gradual,
+observado o § 1º do art. 169 da Constituição Federal. 
+Art. 31. O ingresso no cargo de Analista da Advocacia-Geral da União – AAGU e de Técnico
+da Advocacia-Geral da União – TEC-AGU dar-se-á por meio de concurso público de provas ou de
+provas e títulos, com uma ou mais fases, observando-se como requisito de escolaridade o diploma de
+conclusão de curso superior, em nível de graduação. 
+§ 1º O concurso público poderá ser realizado por especialidade ou área de atuação,
+podendo ser exigido registro profissional ou habilitação específica, conforme ato do Advogado-Geral
+da União. 
+§ 2º O ingresso dar-se-á no padrão e classe iniciais do cargo.
+Subseção II
+Do desenvolvimento na Carreira 
+Art. 32. O desenvolvimento do servidor na Carreira Técnica da Advocacia-Geral da União
+ocorrerá mediante progressão funcional e promoção. 
+§ 1º Para os fins desta Lei, progressão funcional é a passagem do servidor de um padrão
+para outro imediatamente superior, em uma mesma classe, e promoção é a passagem do servidor do
+último padrão de uma classe para o padrão inicial da classe imediatamente superior, observando-se
+os seguintes requisitos: 
+I - para a progressão funcional: 
+a) interstício mínimo de doze meses de efetivo exercício no padrão; e 
+b) resultado médio superior a setenta por cento do limite máximo de pontuação nas
+avaliações de desempenho individual, realizadas no interstício considerado para progressão
+funcional; 
+II - para a promoção: 
+a) interstício mínimo de doze meses de efetivo exercício no último padrão de cada classe; 
+b) resultado médio superior a oitenta por cento do limite máximo da pontuação nas
+avaliações de desempenho individual, realizadas no interstício considerado para a promoção; e 
+c) participação em eventos de capacitação com carga horária mínima estabelecida em ato
+do Advogado-Geral da União. 
+§ 2º O interstício de doze meses de efetivo exercício para a progressão funcional e para a
+promoção, conforme estabelecidos nos incisos I e II, alínea ‘a’, § 1º, do caput, será: 
+I - computado em dias, descontados os afastamentos remunerados que não forem
+legalmente considerados de efetivo exercício; e 
+II - suspenso, quando o servidor se afastar sem remuneração, sendo retomado o cômputo a
+partir do retorno à atividade. 
+§ 3º Os procedimentos específicos para fins de progressão funcional e promoção serão
+estabelecidos em ato do Advogado-Geral da União 
+§4º O interstício será contado:
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+I - na primeira progressão funcional do servidor, a partir da data de entrada em efetivo
+exercício no cargo; e
+II - para os servidores enquadrados de que trata o art. 26 desta Lei, a partir da última
+progressão funcional ou promoção. 
+§ 5º O ato de que trata o § 3º disporá sobre os critérios gerais e específicos, bem como
+sobre os procedimentos a serem observados para a realização das avaliações de desempenho
+individual, para fins de progressão funcional e promoção de que trata o caput. 
+§ 6º Enquanto não for editado o ato a que se refere o §4º, as progressões funcionais e
+promoções dos ocupantes de cargos integrantes da Carreira Técnica serão concedidas segundo as
+normas aplicáveis aos respectivos planos e cargos a que pertenciam os servidores, até a data de
+publicação desta Lei. 
+Subseção III
+Da remuneração
+Art. 33. A remuneração dos cargos integrantes da Carreira Técnica da Advocacia-Geral da
+União é composta pelas seguintes parcelas: 
+I - vencimento básico, conforme os valores estabelecidos no Anexo VI; e 
+II - Gratificação de Desempenho de Atividades Técnicas da Advocacia-Geral da União -
+GDAGU, conforme os valores estabelecidos no Anexo VII. 
+Art. 34. Fica instituída a Gratificação de Desempenho de Atividades Técnicas da Advocacia-
+Geral da União - GDAGU devida aos ocupantes de cargos da Carreira Técnica da Advocacia-Geral da
+União quando no exercício das atividades inerentes às atribuições do respectivo cargo, em função do
+desempenho individual do servidor e do alcance de metas de desempenho institucional, ressalvado o
+disposto no art. 42. 
+§ 1º Os critérios e procedimentos das avaliações de desempenho individual e institucional e
+de atribuição da Gratificação de Desempenho referida no caput serão estabelecidos em ato do
+Advogado-Geral da União. 
+§ 2º A GDAGU será paga observando o limite máximo de cem pontos e o mínimo de trinta
+pontos por servidor, correspondendo cada ponto, em seus respectivos níveis, classes e padrões, ao
+valor estabelecido no Anexo VII desta Lei. 
+§ 3º A pontuação máxima da GDAGU será assim distribuída: 
+I - até vinte pontos em decorrência dos resultados da avaliação de desempenho individual;
+e 
+II - até oitenta pontos em decorrência do resultado da avaliação de desempenho
+institucional. 
+§ 4º Os valores a serem pagos a título de GDAGU serão calculados multiplicando-se o
+somatório dos pontos auferidos nas avaliações de desempenho individual e institucional pelo valor
+do ponto constante do Anexo VII, conforme o nível, a classe e o padrão do cargo em que se encontra
+posicionado o servidor. 
+Art. 35. A avaliação de desempenho institucional visa a aferir o desempenho do órgão no
+alcance dos objetivos organizacionais, podendo considerar projetos e atividades prioritárias,
+conforme ato do Advogado-Geral da União. 
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Art. 36. A avaliação de desempenho individual visa a aferir o desempenho do servidor no
+exercício das atribuições do cargo, com foco na contribuição individual para o alcance das metas
+organizacionais, conforme ato do Advogado-Geral da União. 
+§ 1º A avaliação de desempenho individual terá efeito financeiro apenas se o servidor
+permanecer em exercício e executando atividades inerentes ao respectivo cargo por, no mínimo,
+dois terços de um período completo de avaliação. 
+§ 2º O servidor beneficiário da GDAGU que obtiver na avaliação de desempenho individual
+pontuação inferior a cinquenta por cento da pontuação máxima estabelecida para essa parcela será
+submetido a processo de capacitação ou de análise da adequação funcional, conforme o caso, sob
+responsabilidade da Advocacia-Geral da União. 
+Art. 37. As avaliações referentes aos desempenhos individual e institucional serão apuradas
+anualmente e produzirão efeitos financeiros mensais por igual período. 
+Parágrafo único. O período avaliativo e os efeitos financeiros decorrentes da avaliação
+poderão ter duração diferente da prevista no caput, conforme definido em ato do Advogado-Geral
+da União, para fins de unificação dos ciclos de avaliação de diversas gratificações de desempenho. 
+Art. 38. Até que seja processada a primeira avaliação individual e institucional dos
+servidores enquadrados na Carreira Técnica da Advocacia-Geral da União, os servidores continuarão a
+fazer jus à última pontuação obtida, a título de gratificação de desempenho, que tenha gerado efeitos
+financeiros anteriormente à data de entrada em vigor desta Lei até a realização de sua primeira
+avaliação da GDAGU. 
+Art. 39. Até o início dos efeitos financeiros de sua primeira avaliação de desempenho
+individual, o servidor nomeado para cargo efetivo e aquele que, no decurso do ciclo de avaliação,
+tenha retornado de licença sem vencimento ou de cessão sem direito à percepção da GDAGU
+receberá a gratificação no valor correspondente a oitenta pontos. 
+Art. 40. Nos casos de afastamentos e licenças considerados pela Lei nº 8.112, de 1990,
+como de efetivo exercício, sem prejuízo da remuneração e com direito à percepção da GDAGU, o
+servidor continuará percebendo a GDAGU no valor correspondente ao da última pontuação
+atribuída, até o início dos efeitos financeiros de sua primeira avaliação após o retorno. 
+Parágrafo único. O disposto no caput deste artigo não se aplica aos casos de requisição e
+cessão.
+Art. 41. Os servidores ocupantes dos cargos da Carreira Técnica da Advocacia-Geral da
+União, em efetivo exercício nos órgãos da Advocacia-Geral da União, quando investidos em Funções
+Comissionadas Executivas - FCE ou Cargos Comissionados Executivos - CCE, farão jus à GDAGU da
+seguinte forma:
+I - os investidos em Cargo Comissionado Executivo - CCE ou Função Comissionada Executiva
+- FCE de nível igual ou inferior a 12, ou equivalente, perceberão a GDAGU calculada conforme o
+disposto no art. 34, § § 2º a 4º, desta Lei; e
+II - os investidos em Cargo Comissionado Executivo - CCE ou Função Comissionada Executiva
+- FCE de nível igual ou superior a 13, ou equivalente, farão jus à GDAGU calculada com base no valor
+máximo da parcela individual somado ao resultado da avaliação institucional do período. 
+Art. 42. O servidor que não se encontrar em exercício nos órgãos da Advocacia-Geral da
+União e desempenhando as atividades inerentes ao cargo, somente fará jus à GDAGU quando: 
+I - requisitado pela Presidência ou Vice-Presidência da República ou nas hipóteses de
+requisição previstas em lei, situação em virtude da qual perceberá a GDAGU calculada com base nas
+regras aplicáveis como se estivesse em efetivo exercício na Advocacia-Geral da União; ou 
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+II - quando cedido para órgão ou entidade da União distinto dos indicados no inciso I deste
+parágrafo e investido em função de confiança ou cargo em comissão equivalente aos Cargos
+Comissionados Executivos – CCE e Funções Comissionadas Executivas - FCE de nível igual ou superior
+a 13 ou equivalente, situação em virtude da qual perceberá a GDAGU situação na qual perceberá a
+GDAGU calculada com base no resultado da avaliação institucional do período. 
+§ 1º A avaliação institucional dos servidores que de que trata os incisos I e II do caput será: 
+I - do órgão ou entidade em que o servidor: 
+a) permaneceu em exercício por maior tempo; 
+b) estiver em exercício ao término do ciclo, caso ele tenha permanecido pelo mesmo
+número de dias em diferentes órgãos ou entidades; ou 
+II - do órgão de origem, quando requisitado ou cedido para órgão diverso da administração
+pública federal direta, autárquica ou fundacional. 
+§ 2º A avaliação individual do servidor alcançado pelos incisos I e III do § 1º será realizada
+somente pelo próprio servidor e pela chefia imediata quando a sistemática para avaliação de
+desempenho regulamentada para o órgão ou entidade de lotação não for igual à aplicável ao órgão
+ou entidade de exercício do servidor.
+Art. 43. A GDAGU não servirá de base de cálculo para quaisquer outros benefícios ou
+vantagens, e não poderá ser paga cumulativamente com quaisquer outras gratificações ou vantagens,
+de natureza pública, que tenham como fundamento o desempenho profissional, individual, coletivo
+ou institucional ou a produção ou superação de metas, independentemente da sua denominação ou
+base de cálculo. 
+Art. 44. Para fins de incorporação da GDAGU aos proventos de aposentadoria, serão
+adotados os seguintes critérios:
+I – quando o benefício de aposentadoria tiver como critérios a integralidade e a paridade de
+que tratam as Emendas Constitucionais nºs 41, de 19 de dezembro de 2003, e 47, de 5 de julho de
+2005, a gratificação corresponderá:
+a) a cinquenta pontos, considerados o nível, a classe e o padrão do servidor; ou
+b) à média dos pontos das gratificações de desempenho recebidos nos últimos 60
+(sessenta) meses de atividade, para aqueles que perceberam as gratificações por período igual ou
+superior a 60 (sessenta) meses; e
+II – quando o benefício de aposentadoria tiver como critérios a integralidade e a paridade
+de que trata a Emenda Constitucional nº 103, de 12 de novembro de 2019, será observado o
+disposto no inciso II do § 8º do art. 4º da referida Emenda Constitucional.
+§ 1º Para os benefícios de aposentadoria e de pensão instituídos até 19 de fevereiro de
+2004, a gratificação corresponderá a cinquenta pontos, considerados o nível, a classe e o padrão do
+servidor.
+§ 2º Aos benefícios não abrangidos pelo disposto nos incisos I e II do caput e no § 1º deste
+artigo, será aplicado o disposto na Lei nº 10.887, de 18 de junho de 2004, ou no art. 26 da Emenda
+Constitucional nº 103, de 12 de novembro de 2019, conforme a data de cumprimento dos
+respectivos requisitos, observado o disposto na Lei nº 12.618, de 30 de abril de 2012.
+Seção IV
+Disposições Finais
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Art. 45. A aplicação das disposições desta Lei aos servidores ativos, aposentados e
+pensionistas não poderá acarretar redução de remuneração, provento ou pensão.
+§ 1º Para cumprimento do disposto no caput, eventual diferença será paga a título de
+Vantagem Pessoal Nominalmente Identificada - VPNI, de natureza provisória, que será
+gradativamente absorvida por ocasião do desenvolvimento no cargo por progressão funcional ou
+promoção, ordinária ou extraordinária, da reorganização ou da reestruturação dos cargos ou das
+remunerações previstas nesta Lei, da concessão de reajuste ou vantagem de qualquer natureza e da
+implantação dos valores constantes do Anexo VI e do Anexo VII.
+§ 2º A VPNI estará sujeita exclusivamente à atualização decorrente da revisão geral da
+remuneração dos servidores públicos federais. 
+§ 3º Os cargos de nível superior de que trata o art. 26, caput, inciso I, alínea “a”, que
+estejam vagos na data de publicação desta Lei, ficam transformados em cargos de Analista da
+Advocacia-Geral da União - AAGU.
+§ 4º Os cargos de nível superior de que trata o art. 26, caput, inciso I, alínea “a”, que
+permaneçam nos respectivos planos de cargos ou carreiras após a data de publicação desta Lei, serão
+transformados, mediante ato do Poder Executivo federal, quando vierem a vagar, em cargos de
+Analista da Advocacia-Geral da União – AAGU.
+§ 5º Os cargos de nível intermediário de que trata o art. 26, caput, inciso II, que estejam
+vagos na data da publicação desta Lei ficam transformados em cargos de Técnico da Advocacia-Geral
+da União - TEC-AGU.
+§ 6º Os cargos de nível intermediário de que trata o art. 26, caput, inciso II, que
+permaneçam nos respectivos planos de cargos ou carreiras após a data de publicação desta Lei serão
+transformados, mediante ato do Poder Executivo federal, quando vierem a vagar, em cargos de
+Técnico da Advocacia-Geral da União - TECAGU.
+§ 7º Os cargos de nível auxiliar do Quadro de Pessoal da Advocacia-Geral da União que
+estiverem vagos na data da publicação desta Lei ou que vagarem posteriormente serão extintos. 
+§ 8º O Advogado-Geral da União publicará, no prazo de até noventa dias contado da data de
+entrada em vigor desta Lei, a relação dos servidores enquadrados nos termos do art. 26. 
+§ 9º O Advogado-Geral da União poderá expedir atos complementares para a execução
+desta Lei. 
+§ 10 A implementação dos efeitos financeiros previstos no Capítulo II desta Lei fica
+condicionada à expressa autorização da despesa em anexo específico da Lei Orçamentária Anual do
+ano de sua publicação, com a demonstração de dotação suficiente para o atendimento da despesa,
+pela Advocacia-Geral da União, nos termos do § 1º do art. 169 da Constituição Federal, e aos limites
+individualizados previstos na Lei Complementar nº 200, de 30 de agosto de 2023.
+ANEXO III
+ESTRUTURA DE CLASSES E PADRÕES DA CARREIRA DE ANALISTA DA ADVOCACIA-GERAL DA UNIÃO 
+a) Cargos nível superior
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+CARGO CLASSE PADRÃO
+Analista da Advocacia-Geral da União – AAGU
+ESPECIAL
+V
+IV
+III
+II
+I
+C
+V
+IV
+III
+II
+I
+B
+V
+IV
+III
+II
+I
+A
+V
+IV
+III
+II
+I
+b) Cargos de nível intermediário
+Cargo Classe Padrão
+Técnico da Advocacia-Geral da União – TEC-AGU
+ESPECIAL
+V
+IV
+III
+II
+I
+C
+V
+IV
+III
+II
+I
+B
+V
+IV
+III
+II
+I
+A V
+IV
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+III
+II
+I
+ANEXO IV
+TABELA DE CORRELAÇÃO DE CLASSE E PADRÃO DOS CARGOS
+a) Tabela A - Cargos de nível superior e intermediário originários do Plano de Classificação de 
+Cargos - PCC do Quadro de Pessoal da Advocacia-Geral da União:
+Situação atual - cargos Situação nova - padrão
+CARGOS CLASSE PADRÃO PADRÃO CLASSE CARGOS
+Cargos de nível superior e
+intermediário integrantes do
+Plano de Classificação de
+Cargos, de que trata a Lei nº
+5.645, de 1970, e planos
+correlatos, pertencentes ao
+Quadro de Pessoal da
+Advocacia-Geral da União
+A
+III V
+ESPECIAL
+Cargos de
+Analista da
+Advocacia-
+Geral da União
+– AAGU e de
+Técnico da
+Advocacia-
+Geral da União
+– TEC-AGU da
+Carreira
+Técnica da
+Advocacia-
+Geral da União
+II IV
+I III
+B
+VI II
+V I
+IV V
+C
+III IV
+II III
+I II
+C
+VI I
+V V
+B
+IV IV
+III III
+II II
+I I
+D
+V V
+A
+IV IV
+III III
+II II
+I I
+b) Tabela B - Cargos de nível superior e intermediário integrantes dos demais planos de cargos
+pertencentes ao Quadro de Pessoal da AGU, exceto PCCTAE:
+Situação atual - cargos Situação nova - padrão
+CARGOS CLASSE PADRÃO PADRÃO CLASSE CARGO
+Cargos de nível superior e
+intermediário integrantes dos
+demais planos pertencentes
+ao Quadro de Pessoal da AGU
+ESPECIAL
+V V
+ESPECIAL
+Cargos de
+Analista da
+Advocacia-Geral
+da União – AAGU
+IV IV
+III III
+II II
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+e de Técnico da
+Advocacia-Geral
+da União – TEC-
+AGU da Carreira
+Técnica da
+Advocacia-Geral
+da União
+I I
+C
+V V
+C
+IV IV
+III III
+II II
+I I
+B
+V V
+B
+IV IV
+III III
+II II
+I I
+A
+V V
+A
+IV IV
+III III
+II II
+I I
+c) Tabela C - Cargos de nível de classificação “E” originários do PCCTAE de que trata a Lei nº 11.091,
+de 12 de janeiro de 2005, pertencentes ao Quadro de Pessoal da Advocacia-Geral da União, por força
+do art. 329 da Lei nº 11.907, de 2 de fevereiro de 2009:
+Situação atual - cargos Situação nova - padrão
+CARGOS PISO PADRÃO PADRÃO CLASSE CARGOS
+Cargos de nível de
+classificação “E”
+P49 19 V
+ESPECIAL
+Cargo de
+Analista da
+Advocacia-Geral
+da União –
+AAGU
+P48 18 IV
+P47 17 III
+P46 16 II
+P45 15 I
+P44 14 V
+C
+P43 13 IV
+P42 12 III
+P41 11 II
+P40 10 I
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+P39 9 V
+B
+P38 8 IV
+P37 7 III
+P36 6 II
+P35 5 I
+P34 4 V
+A
+P33 3 IV
+P32 2 III
+P31 1 II
+I
+d) Tabela D - Cargos de nível de classificação “D” originários do PCCTAE de que trata a Lei nº 11.091,
+de 12 de janeiro de 2005, pertencentes ao Quadro de Pessoal da Advocacia-Geral da União, por força
+do art. 329 da Lei nº 11.907, de 2 de fevereiro de 2009:
+Situação atual - cargos Situação nova - padrão
+CARGOS PISO PADRÃO PADRÃO CLASSE CARGOS
+Cargos de nível de
+classificação “D”
+P35 19 V
+ESPECIAL
+Cargos de
+Técnico da
+Advocacia-
+Geral da União
+– TEC-AGU da
+Carreira
+Técnica da
+Advocacia-
+Geral da União
+P34 18 IV
+P33 17 III
+P32 16 II
+P31 15 I
+P30 14 V
+C
+P29 13 IV
+P28 12 III
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+P27 11 II
+P26 10 I
+P25 9 V
+B
+P24 8 IV
+P23 7 III
+P22 6 II
+P21 5 I
+P20 4 V
+A
+P19 3 IV
+P18 2 III
+P17 1 II
+I
+e) Tabela E - Cargos de nível de classificação “C” originários do PCCTAE de que trata a Lei nº 11.091,
+de 12 de janeiro de 2005, pertencentes ao Quadro de Pessoal da Advocacia-Geral da União, por força
+do art. 329 da Lei nº 11.907, de 2 de fevereiro de 2009:
+Situação atual - cargos Situação nova - padrão
+CARGOS PISO PADRÃO PADRÃO CLASSE CARGOS
+Cargos de nível de
+classificação “C”
+P29 19 V
+ESPECIAL
+Cargos de
+Técnico da
+Advocacia-Geral
+da União – TEC-
+AGU da Carreira
+Técnica da
+Advocacia-Geral
+da União
+P28 18 IV
+P27 17 III
+P26 16 II
+P25 15 I
+P24 14 V C
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+P23 13 IV
+P22 12 III
+P21 11 II
+P20 10 I
+P19 9 V
+B
+P18 8 IV
+P17 7 III
+P16 6 II
+P15 5 I
+P14 4 V
+A
+P13 3 IV
+P12 2 III
+P11 1 II
+I
+ANEXO V
+TERMO DE OPÇÃO PARA A RECUSA AO ENQUADRAMENTO NA CARREIRA TÉCNICA DA
+ADVOCACIA-GERAL DA UNIÃO
+CARREIRA TÉCNICA DA ADVOCACIA-GERAL DA UNIÃO
+Nome: Cargo atual: Carreira/Plano de cargo atual:
+Nível de Escolaridade do Cargo:
+Nível Superior ( ) Nível Intermediário ( )
+Matrícula SIAPE: Unidade de Lotação: Unidade de Exercício:
+Município: Estado: ( ) Servidor Ativo ( ) Aposentado ( ) Beneficiário de
+pensão
+Venho, nos termos da Lei XXX, DE XX DE XXXXX DE XXXX, e observado o disposto no art. X,
+optar, de forma irretratável, pelo não enquadramento na Carreira Técnica da Advocacia-
+Geral da União, permanecendo submetido ao regime jurídico e remuneratório do cargo
+anteriormente ocupado, nos termos do art. 27 desta Lei.
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Local e Data: , de de .
+Assinatura:
+Recebido em / / .
+Assinatura/Matrícula do Servidor da unidade de Gestão de Pessoas
+ANEXO VI
+TABELA DE VENCIMENTO BÁSICO 
+a) Tabela A: Dos Cargos de ANALISTA DA ADVOCACIA-GERAL DA UNIÃO 
+Classe Padrão
+Vencimento Básico com efeitos
+financeiros a partir da publicação
+desta Lei
+Vencimento Básico com efeitos
+financeiros a partir de 1º de
+fevereiro de 2028
+ESPECIAL
+V R$ 12.739,19 R$ 15.553,13
+IV R$ 12.538,51 R$ 15.308,13
+III R$ 12.341,12 R$ 15.067,14
+II R$ 12.052,07 R$ 14.714,24
+I R$ 11.863,92 R$ 14.484,52
+C
+V R$ 11.678,03 R$ 14.257,58
+IV R$ 11.496,07 R$ 14.035,42
+III R$ 11.316,30 R$ 13.815,95
+II R$ 11.138,68 R$ 13.599,09
+I R$ 10.880,28 R$ 13.283,61
+B
+V R$ 10.612,91 R$ 12.957,18
+IV R$ 10.352,55 R$ 12.639,31
+III R$ 10.099,16 R$ 12.329,95
+II R$ 9.850,19 R$ 12.025,98
+I R$ 9.609,78 R$ 11.732,47
+A
+V R$ 9.386,13 R$ 11.459,42
+IV R$ 9.156,11 R$ 11.178,59
+III R$ 8.932,84 R$ 10.906,01
+II R$ 8.714,63 R$ 10.639,59
+I R$ 8.501,46 R$ 10.379,34
+b) Tabela B: Dos Cargos de Técnico da Advocacia-Geral da União – TEC-AGU:
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+Classe Padrão
+Vencimento Básico com efeitos
+financeiros a partir da publicação
+desta Lei
+Vencimento Básico com efeitos
+financeiros a partir de 1º de
+fevereiro de 2028
+ESPECIAL
+V R$ 7.319,03 R$ 8.935,72
+IV R$ 7.137,74 R$ 8.714,39
+III R$ 6.959,98 R$ 8.497,36
+II R$ 6.644,35 R$ 8.112,01
+I R$ 6.479,55 R$ 7.910,81
+C
+V R$ 6.318,05 R$ 7.713,64
+IV R$ 6.162,26 R$ 7.523,44
+III R$ 6.008,80 R$ 7.336,07
+II R$ 5.860,06 R$ 7.154,48
+I R$ 5.594,18 R$ 6.829,87
+B
+V R$ 5.437,20 R$ 6.638,21
+IV R$ 5.283,94 R$ 6.451,10
+III R$ 5.134,29 R$ 6.268,40
+II R$ 4.989,07 R$ 6.091,10
+I R$ 4.848,22 R$ 5.919,14
+A
+V R$ 4.629,81 R$ 5.652,48
+IV R$ 4.498,88 R$ 5.492,63
+III R$ 4.371,29 R$ 5.336,86
+II R$ 4.247,82 R$ 5.186,12
+I R$ 4.128,46 R$ 5.040,39
+ANEXO VII
+TABELA DE VALOR DO PONTO DA GRATIFICAÇÃO DE DESEMPENHO DE ATIVIDADES TÉCNICAS
+DA ADVOCACIA-GERAL DA UNIÃO - GDAGU
+a) Tabela A: para os Cargos de ANALISTA DA ADVOCACIA-GERAL DA UNIÃO 
+Classe Padrão
+GDAGU - Valor do Ponto a
+partir da data de entrada em
+vigor desta Lei
+GDAGU - Valor do Ponto a
+partir de 1º fevereiro de 2028
+ESPECIAL
+V 83,52 104,40
+IV 79,15 98,94
+III 76,10 95,12
+II 72,28 90,35
+I 69,82 87,27
+C
+V 67,49 84,36
+IV 65,23 81,54
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+III 63,01 78,76
+II 60,86 76,07
+I 57,86 72,33
+B
+V 55,91 69,89
+IV 54,00 67,50
+III 53,26 66,58
+II 53,25 66,56
+I 53,22 66,52
+A
+V 53,19 66,49
+IV 53,18 66,47
+III 53,16 66,45
+II 53,14 66,43
+I 53,13 66,41
+d) Tabela B: para os Cargos Técnico da Advocacia-Geral da União – TEC-AGU:
+Classe Padrão
+GDAGU - Valor do Ponto a
+partir da data de entrada em
+vigor desta Medida Provisória
+GDAGU - Valor do Ponto a
+partir de 1º fevereiro de 2028
+ESPECIAL
+V 48,54 60,67
+IV 47,77 59,71
+III 47,02 58,77
+II 45,91 57,39
+I 45,19 56,49
+C
+V 44,50 55,62
+IV 43,79 54,74
+III 43,11 53,89
+II 42,43 53,04
+I 41,45 51,81
+B
+V 40,43 50,54
+IV 39,44 49,30
+III 38,47 48,09
+II 37,52 46,90
+I 36,61 45,76
+A
+V 35,76 44,70
+IV 34,89 43,61
+III 34,03 42,54
+II 33,20 41,50
+I 32,39 40,49
+C
+P AP PP C P C P 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+JUSTIFICATIVA
+A presente emenda tem por objetivo atualizar a disciplina da Carreira Técnica da Advocacia-
+Geral da União, constante do Capítulo II do Projeto de Lei nº 6.788, de 2017, em articulação com as
+Emendas de Adequação nºs 1 e 2, de 2026, já apresentadas por este Relator. O Projeto foi
+apresentado pelo Poder Executivo em 3 de janeiro de 2017, acompanhado da Exposição de Motivos
+nº 00384/2016-MP, que já reconhecia a necessidade de fortalecer a estrutura técnico-administrativa
+da AGU. Passados quase dez anos, o modelo então concebido o Plano Especial de Cargos de Apoio
+da Advocacia-Geral da União (PEC-AGU) não mais reflete a realidade normativa, funcional e
+remuneratória da Instituição.
+Nesse período, sobrevieram alterações legislativas que modificaram substancialmente a
+composição do Quadro de Pessoal da AGU e exigem a atualização do texto original. A Lei nº 15.141,
+de 2 de junho de 2025, por seu art. 162, integrou ao Quadro de Pessoal da AGU os cargos de
+provimento efetivo do Plano Especial de Cargos do Ministério da Fazenda (PECFAZ) em exercício na
+Procuradoria-Geral da Fazenda Nacional, atribuindo à AGU a responsabilidade pelo provimento da
+força de trabalho técnico-administrativa da PGFN; o art. 164 da mesma Lei atualizou os critérios e
+valores da Gratificação Específica de Apoio Técnico-Administrativo da AGU (GEATA), instituída pela
+Lei nº 10.907, de 2004. Já a Lei nº 15.367, de 30 de março de 2026, criou a Carreira de Analista
+Técnico do Poder Executivo Federal (ATPE) e transferiu ao Ministério da Gestão e da Inovação em
+Serviços Públicos a governabilidade sobre servidores de nível superior antes pertencentes ao Quadro
+da AGU, reduzindo a capacidade da Instituição de reter e alocar parte de sua força técnica.
+O diagnóstico institucional mais recente evidencia que o modelo de 2016 não solucionou o
+problema estrutural da força de trabalho da AGU: o quadro técnico-administrativo permanece
+fragmentado em 83 cargos efetivos distintos, e o Dimensionamento da Força de Trabalho – DFT 2025
+apontou déficit de 1.312 servidores (necessidade de 4.992 ante força efetiva de 3.680), com 77% das
+unidades em situação deficitária. O Tribunal de Contas da União já apontava, desde 2008, a
+necessidade de solução permanente para a força de trabalho da AGU, tendo o Acórdão nº
+2.138/2017-TCU registrado deficiências de lotação em 76% das unidades. Some-se a isso o perfil
+etário médio de 52 anos e 21 anos de serviço público dos servidores, e a elevada rotatividade
+observada em 2025 (496 saídas e apenas 303 provimentos efetivos entre 636 nomeações), fatores
+que comprometem a preservação do conhecimento institucional e a continuidade do suporte
+técnico-administrativo às atividades finalísticas da Advocacia Pública Federal.
+Diante desse quadro, a presente emenda substitui o modelo do PEC-AGU pela instituição da
+Carreira Técnica da Advocacia-Geral da União, composta pelos cargos de Analista da Advocacia-Geral
+da União – AAGU, de nível superior, e de Técnico da Advocacia-Geral da União – TEC-AGU, de nível
+intermediário, com a criação de 4.000 e 1.500 cargos, respectivamente, a serem providos
+gradualmente mediante concurso público, observadas as condicionantes constitucionais e
+orçamentárias aplicáveis. A nova disciplina estabelece estrutura remuneratória própria vencimento
+básico e Gratificação de Desempenho de Atividades Técnicas e Administrativas da AGU (GDAGU) e
+regras de progressão e promoção vinculadas a desempenho e capacitação, de modo a assegurar
+solução estrutural e permanente, e não apenas pontual, para a força de trabalho técnico-
+administrativa da Instituição.
+Por fim, para viabilizar essa atualização sem conflito de numeração, as disposições finais
+relativas à Carreira Técnica da AGU antes distribuídas nos arts. 45 a 51 foram consolidadas em um
+único artigo (art. 45), com os preceitos remanescentes convertidos em parágrafos (§§ 1º a 10), nos
+DC
+PRL AP PP CFT PRL CFT PL 
+A D P G
+P PCD
+CÂMARA DOS DEPUTADOS
+Comissão de Finanças e Tributação
+termos da técnica legislativa prevista na Lei Complementar nº 95, de 26 de fevereiro de 1998, sem
+supressão ou alteração de conteúdo. A medida evita sobreposição de numeração com o Capítulo
+referente à Carreira de Suporte às Atividades Tributárias e Aduaneiras da Receita Federal do Brasil,
+cujo texto, já protocolado por meio das Emendas de Adequação nºs 1 e 2/2026, inicia-se no art. 46,
+assegurando a compatibilidade do texto final a ser consolidado no substitutivo.
+Sala da Comissão, em de de 2026.
+Deputado PAULO GUEDES
+Relator
+C
+P AP PP C P C P 
+A D P G
+P PCD
