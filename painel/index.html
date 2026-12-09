@@ -15,7 +15,7 @@ window.VERSAO = '';
     return fetch('versao.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; })
       .then(function (t) { t = t.trim(); return /^\d+$/.test(t) && +t > +window.VERSAO ? t : ''; }).catch(function () { return ''; });
   };
-  window.abrirVersao = function (v) { var q = new URLSearchParams(location.search); q.set('v', v); location.replace(location.pathname + '?' + q); };
+  window.abrirVersao = function (v) { var q = new URLSearchParams(location.search); q.set('v', v); location.replace(location.pathname + '?' + q + location.hash); };
   window.versaoNova().then(function (v) { if (v && new URLSearchParams(location.search).get('v') !== v) window.abrirVersao(v); });
 })();
 </script>
@@ -55,10 +55,23 @@ window.VERSAO = '';
   </nav>
 
   <section class="filtros" aria-label="Filtros">
+    <form class="linha-busca" id="formBusca" role="search">
     <div class="busca">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.9 10.6l4.7 4.7 1.4-1.4-4.7-4.7A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
       <input id="fBusca" type="search" placeholder='Buscar por palavra, número, autor ou documento (use "aspas" para frase exata)' autocomplete="off">
     </div>
+    <label class="escopo">Pesquisar em
+      <select id="fEscopo">
+        <option value="todos">Todos em tramitação</option>
+        <option value="aprovados">Só aprovados</option>
+        <option value="arquivados">Só arquivados</option>
+        <option value="tudo">Tudo (em tramitação, aprovados e arquivados)</option>
+        <option value="seguidos">Só os que acompanho (★)</option>
+      </select>
+    </label>
+    <button type="submit" class="btn" id="btnPesquisar">Pesquisar</button>
+    </form>
+    <div id="avisoBusca" class="aviso-busca" hidden></div>
     <label class="chk integral-chk"><input type="checkbox" id="fIntegral"> buscar também no <b>texto integral</b> dos documentos <span id="escopoIntegral">(projetos, emendas, vetos…)</span> <span id="statusTexto" class="status-txt"></span></label>
     <div class="linha-filtros">
       <label id="lblAno" hidden>Ano do desfecho
@@ -118,6 +131,7 @@ window.VERSAO = '';
       <span id="contagem" class="contagem"></span>
       <label class="chk" id="lblInativos"><input type="checkbox" id="fInativos"> incluir os que saíram de tramitação</label>
       <span id="acoesSeguidos" hidden>
+        <button type="button" class="btn" id="btnLinkSeg" title="Copia um link que abre o painel com esta lista de projetos acompanhados, em qualquer computador">Copiar link da minha lista</button>
         <button type="button" class="btn-link escuro" id="btnExpSeg" title="Salva a lista de projetos acompanhados num arquivo (cópia de segurança ou para outro computador)">Salvar lista</button> ·
         <button type="button" class="btn-link escuro" id="btnImpSeg" title="Carrega uma lista salva anteriormente">Carregar lista</button>
         <input type="file" id="arqSeg" accept=".json,application/json" hidden>
@@ -131,7 +145,12 @@ window.VERSAO = '';
     </div>
   </section>
 
-  <section id="lista" class="lista" aria-live="polite"></section>
+  <div id="resumoBusca" class="resumo-busca" role="status" aria-live="polite" hidden></div>
+  <div id="avisoLista" class="aviso-lista" hidden>
+    <div id="listaPorCasa"></div>
+    <b>Sua lista fica guardada só neste navegador.</b> Para usá-la em outro computador, ou se este navegador apaga os dados ao fechar, clique em <b>Copiar link da minha lista</b> e salve o link nos favoritos. Depois de marcar ou desmarcar projetos, copie o link de novo.
+  </div>
+  <section id="lista" class="lista"></section>
   <div class="mais"><button type="button" class="btn sec" id="btnMais" hidden>Mostrar mais</button></div>
 </main>
 
@@ -158,7 +177,8 @@ window.VERSAO = '';
       <li><b>Relevância para a PGM.</b> Ementa e títulos dos documentos são comparados com regras que identificam relação <b>direta</b> (PGM, procuradores, LC 701/2012, Leis 11.979/2015, 13.474/2023, 9.877/2005, honorários, FURPGM…) ou <b>indireta</b> (dívida ativa, execução fiscal, precatórios, desapropriação, regularização fundiária, transação, matéria tributária…). As regras ficam em <code>config\regras-pgm.json</code> e podem ser editadas.</li>
       <li><b>Texto integral.</b> O texto dos documentos (projeto, emendas, substitutivos, vetos, redação final; pareceres não) é lido automaticamente. Matérias sobre <b>honorários advocatícios</b> encontradas no texto são marcadas como relação direta, com o trecho exibido. Marque "buscar também no texto integral" para pesquisar dentro dos documentos. PDFs digitalizados (imagem) não podem ser lidos. Na Câmara dos Deputados e no Senado, são lidos todos os documentos (inclusive pareceres e requerimentos) das proposições em tramitação e da lista de acompanhamento. Os documentos com relação direta ou indireta com a PGM aparecem destacados em cada projeto, no bloco "Documentos de interesse da PGM".</li>
       <li><b>Aprovados e arquivados.</b> A aba "Aprovados" reúne os projetos aprovados em plenário, com o número da lei (ou resolução) e o link para o texto publicado, ou a indicação "aguardando sanção/promulgação". A aba "Arquivados" reúne os encerrados sem virar norma (arquivados, rejeitados, retirados, vetados totalmente). Abrangem os processos protocolados desde 2024.</li>
-      <li><b>Acompanhar projetos.</b> Clique na estrela ☆ ao lado do número de um projeto para acompanhá-lo na aba "Acompanhando". A lista fica guardada neste navegador; use "Salvar lista" para fazer uma cópia de segurança ou levar a outro computador.</li>
+      <li><b>Acompanhar projetos.</b> Clique na estrela ☆ ao lado do número de um projeto para acompanhá-lo na aba "Acompanhando". A lista fica guardada só neste navegador (não em janela anônima). Para abri-la em outro computador, use "Copiar link da minha lista" na aba "Acompanhando" e abra ou salve esse link nos favoritos; depois de mudar a lista, copie o link de novo.</li>
+      <li><b>Pesquisar.</b> Digite os termos e clique em <b>Pesquisar</b> (ou Enter). A pesquisa abrange todos os projetos em tramitação da casa aberta; em "Pesquisar em" você pode restringi-la aos aprovados, aos arquivados ou aos que acompanha. Os filtros de espécie, relevância e tema, se escolhidos, também valem. A faixa acima dos resultados confirma o que foi pesquisado, onde e quantos projetos foram encontrados.</li>
       <li><b>Links.</b> Clique no número do projeto para abrir a página do processo na Câmara, ou no nome do documento para abrir o PDF.</li>
       <li><b>Atualização.</b> A coleta roda automaticamente de segunda a sexta, às 09:00 (horário de Brasília), no computador onde o sistema está instalado, e o painel online é republicado em seguida. Para forçar uma atualização, use <code>Atualizar-agora.bat</code> nesse computador. O indicador colorido no alto da página mostra a situação: <b>verde</b> = atualizado; <b>amarelo</b> = coleta do dia ainda não publicada; <b>vermelho</b> = dias úteis sem coleta. Clique nele para ver detalhes, os textos integrais pendentes e as últimas execuções.</li>
     </ol>

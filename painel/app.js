@@ -144,10 +144,10 @@
   }
 
   // ------------------------------------------------------------------ estado da UI
-  const st = { aba: 'alteracoes', limite: POR_PAGINA };
+  const st = { aba: 'alteracoes', limite: POR_PAGINA, q: '' };  // q = pesquisa aplicada (botão Pesquisar)
   const F = {
     busca: $('#fBusca'), periodo: $('#fPeriodo'), alteracao: $('#fAlteracao'), tipo: $('#fTipo'),
-    relev: $('#fRelev'), tema: $('#fTema'), ordem: $('#fOrdem'), inativos: $('#fInativos'), integral: $('#fIntegral'), ano: $('#fAno'),
+    relev: $('#fRelev'), tema: $('#fTema'), ordem: $('#fOrdem'), escopo: $('#fEscopo'), inativos: $('#fInativos'), integral: $('#fIntegral'), ano: $('#fAno'),
   };
   [...new Set(procs.filter((p) => p.cat === 'aprovado' || p.cat === 'arquivado').map((p) => (p.dataDesfecho || p.ultTram || '').slice(0, 4)).filter(Boolean))]
     .sort().reverse().forEach((a) => F.ano.insertAdjacentHTML('beforeend', `<option value="${a}">${a}</option>`));
@@ -253,7 +253,7 @@
     return e.tipo === v;
   }
   function termos() {
-    const q = F.busca.value.trim(); const out = [];
+    const q = st.q; const out = [];
     q.replace(/"([^"]+)"|(\S+)/g, (m, a, b) => { const t = norm(a || b); if (t.length) out.push(t); });
     return out;
   }
@@ -262,7 +262,27 @@
   const CHAVE_SEG = 'monitorLegSeguidos';
   let seguidos = new Set();
   try { seguidos = new Set(JSON.parse(localStorage.getItem(CHAVE_SEG) || '[]').map(String)); } catch (e) { /* ignorado */ }
-  const salvarSeguidos = () => { try { localStorage.setItem(CHAVE_SEG, JSON.stringify([...seguidos])); } catch (e) { /* ignorado */ } };
+  // devolve false se o navegador não permitir gravar (ex.: armazenamento bloqueado)
+  const salvarSeguidos = () => {
+    try {
+      localStorage.setItem(CHAVE_SEG, JSON.stringify([...seguidos]));
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});  // pede ao navegador que não descarte a lista
+      return true;
+    } catch (e) { return false; }
+  };
+  // link pessoal: a lista vai depois do "#", parte do endereço que o navegador não envia ao servidor
+  const linkSeguidos = () => `${location.origin === 'null' || location.protocol === 'file:' ? 'https://cesilveira.github.io/monitor-legislativo-cmpa/' : location.origin + location.pathname}#lista=${[...seguidos].join(',')}`;
+  let importados = 0;
+  function importarDoLink() {
+    const m = /^#lista=([\w,-]+)$/.exec(decodeURIComponent(location.hash || '')); if (!m) return false;
+    // o mesmo link só é aplicado uma vez por navegador, para não devolver projetos já desmarcados
+    try { if (localStorage.getItem('monitorLegLink') === m[1] && localStorage.getItem(CHAVE_SEG)) return false; localStorage.setItem('monitorLegLink', m[1]); } catch (e) { /* ignorado */ }
+    m[1].split(',').filter((id) => /^((cd|sf)-)?\d+$/.test(id)).forEach((id) => { if (!seguidos.has(id)) { seguidos.add(id); importados++; } });
+    salvarSeguidos();
+    return true;
+  }
+  importarDoLink();
+  window.addEventListener('hashchange', () => { if (importarDoLink()) { toast(`${importados} projeto(s) recebido(s) pelo link.`); setAba('seguidos'); } });
   const segue = (p) => seguidos.has(String(p.id));
   const nSeg = () => procs.filter(segue).length;  // só os desta casa legislativa
 
@@ -312,7 +332,11 @@
     }
     const o = F.ordem.value;
     const ultEv = (p) => (p.evPeriodo[0] && p.evPeriodo[0].data) || (p.eventos[0] && p.eventos[0].data) || '';
+    // pesquisa por número (ex.: PL 2318/2026): o próprio projeto vem antes dos que apenas o citam
+    const num = (/\b0*(\d+)\/(\d{4}|\d{2})\b/.exec(st.q) || []).slice(1);
+    const exato = (p) => { if (!num.length) return 0; const m = /0*(\d+)\/(\d+)/.exec(p.materia || ''); const n = /0*(\d+)\/(\d+)/.exec(p.proc || ''); return [m, n].some((x) => x && x[1] === num[0] && x[2].slice(-2) === num[1].slice(-2)) ? 1 : 0; };
     res.sort((a, b) => {
+      if (num.length) { const d = exato(b) - exato(a); if (d) return d; }
       if (encerradoAba && o === 'alteracao') return desc(a.ultTram, b.ultTram) || b.numOrd - a.numOrd;
       if (o === 'relevancia') return (ordRelev[b.relev.nivel] - ordRelev[a.relev.nivel]) || (b.relev.score - a.relev.score) || desc(ultEv(a), ultEv(b));
       if (o === 'tramitacao') return desc(a.ultTram, b.ultTram);
@@ -473,8 +497,34 @@
     $('#lblInativos').hidden = encAba || st.aba === 'seguidos';
     $('#lblAno').hidden = !encAba; $('#lblPeriodo').hidden = encAba; $('#lblAlteracao').hidden = encAba;
     $('#acoesSeguidos').hidden = st.aba !== 'seguidos';
+    $('#avisoLista').hidden = st.aba !== 'seguidos' || !seguidos.size;
+    const porCasa = { cmpa: 0, cd: 0, sf: 0 }; seguidos.forEach((id) => { porCasa[/^(cd|sf)-/.test(id) ? id.slice(0, 2) : 'cmpa']++; });
+    $('#listaPorCasa').innerHTML = 'Você acompanha: ' + Object.keys(porCasa).map((k) => (k === CASA ? `<b>${porCasa[k]} – ${esc(CASAS[k].nome)} (esta aba)</b>` : `<a href="?casa=${k}">${porCasa[k]} – ${esc(CASAS[k].nome)}</a>`)).join(' · ');
+    resumoPesquisa(res.length);
+    avisoPendente();
     renderKpis();
     salvarFiltros();
+  }
+
+  // texto digitado e ainda não pesquisado
+  function avisoPendente() {
+    const q = F.busca.value.trim(); const pend = q !== st.q && q !== '';
+    $('#avisoBusca').hidden = !pend;
+    $('#avisoBusca').innerHTML = pend ? 'Clique em <b>Pesquisar</b> ou tecle Enter para fazer a pesquisa.' : '';
+  }
+  // confirma o que foi pesquisado, onde e quantos projetos foram encontrados
+  function resumoPesquisa(n) {
+    const el = $('#resumoBusca'); el.hidden = !st.q; if (!st.q) return;
+    const onde = { todos: F.inativos.checked ? 'em todos os projetos (em tramitação, aprovados e arquivados)' : 'em todos os projetos em tramitação', aprovados: 'só nos projetos aprovados', arquivados: 'só nos projetos arquivados',
+      seguidos: 'só nos projetos que você acompanha', pgm: 'só nos projetos relevantes à PGM', alteracoes: 'só nos projetos com alterações no período' }[st.aba];
+    const txt = (s) => s.options[s.selectedIndex].text;
+    const filtros = [F.tipo.value && 'espécie: ' + txt(F.tipo), F.relev.value && 'relevância: ' + txt(F.relev), F.tema.value && 'tema: ' + F.tema.value,
+      F.alteracao.value && 'alteração: ' + txt(F.alteracao), (st.aba === 'aprovados' || st.aba === 'arquivados') && F.ano.value && 'ano: ' + F.ano.value].filter(Boolean);
+    const nomes = { todos: 'todos em tramitação', aprovados: 'aprovados', arquivados: 'arquivados', tudo: 'tudo' };
+    const atual = ['pgm', 'alteracoes'].includes(st.aba) ? '' : F.escopo.value;
+    el.innerHTML = `<div><b>Pesquisa feita:</b> “${esc(st.q)}” ${onde} – ${esc(C.nome)}${F.integral.checked ? ', inclusive no texto integral' : ''}.
+      <b>${n.toLocaleString('pt-BR')} projeto${n === 1 ? '' : 's'} encontrado${n === 1 ? '' : 's'}.</b>${filtros.length ? `<br>Filtros aplicados: ${esc(filtros.join(' · '))}.` : ''}</div>
+      <div class="rb-acoes">Pesquisar em: ${Object.keys(nomes).filter((k) => k !== atual).map((k) => `<button type="button" class="btn-link escuro" data-escopo="${k}">${nomes[k]}</button>`).join(' · ')} · <button type="button" class="btn-link escuro" data-limpar>limpar pesquisa</button></div>`;
   }
 
   function renderKpis() {
@@ -503,12 +553,33 @@
   // ------------------------------------------------------------------ eventos
   function setAba(a) {
     st.aba = a;
+    sincronizarEscopo();
     document.querySelectorAll('.abas button').forEach((b) => b.classList.toggle('ativa', b.dataset.aba === a));
     render();
   }
   document.querySelectorAll('.abas button').forEach((b) => b.addEventListener('click', () => setAba(b.dataset.aba)));
-  let tBusca;
-  F.busca.addEventListener('input', () => { clearTimeout(tBusca); tBusca = setTimeout(() => render(), 200); });
+  // a pesquisa só é feita no botão Pesquisar (ou Enter) e abrange o escopo escolhido, não a aba em que se está
+  function pesquisar() {
+    const esc0 = F.escopo.value;
+    st.q = F.busca.value.trim();
+    F.alteracao.value = '';
+    F.inativos.checked = esc0 === 'tudo';
+    if (esc0 === 'aprovados' || esc0 === 'arquivados') F.ano.value = '';
+    setAba(esc0 === 'tudo' ? 'todos' : esc0);
+    if (st.q) $('#resumoBusca').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  function sincronizarEscopo() {
+    F.escopo.value = st.aba === 'todos' && F.inativos.checked ? 'tudo' : ['aprovados', 'arquivados', 'seguidos'].includes(st.aba) ? st.aba : 'todos';
+  }
+  function limparPesquisa() { F.busca.value = ''; st.q = ''; render(); }
+  $('#formBusca').addEventListener('submit', (ev) => { ev.preventDefault(); pesquisar(); });
+  F.busca.addEventListener('input', () => { if (!F.busca.value.trim() && st.q) limparPesquisa(); else avisoPendente(); });
+  F.escopo.addEventListener('change', () => { if (F.busca.value.trim()) pesquisar(); else { F.inativos.checked = F.escopo.value === 'tudo'; setAba(F.escopo.value === 'tudo' ? 'todos' : F.escopo.value); } });
+  F.inativos.addEventListener('change', sincronizarEscopo);
+  $('#resumoBusca').addEventListener('click', (ev) => {
+    if (ev.target.closest('[data-limpar]')) limparPesquisa();
+    const b = ev.target.closest('[data-escopo]'); if (b) { F.escopo.value = b.dataset.escopo; pesquisar(); }
+  });
   ['periodo', 'alteracao', 'tipo', 'relev', 'tema', 'ordem', 'inativos', 'ano'].forEach((k) => F[k].addEventListener('change', () => render()));
   F.integral.addEventListener('change', () => { if (F.integral.checked && !TEXTOS) carregarTextos(); else render(); });
 
@@ -517,10 +588,16 @@
     const b = ev.target.closest('.estrela'); if (!b) return;
     const id = String(b.dataset.seguir);
     if (seguidos.has(id)) seguidos.delete(id); else seguidos.add(id);
-    salvarSeguidos();
+    const gravou = salvarSeguidos();
     const p = porId.get(id);
-    toast(seguidos.has(id) ? `${p ? p.materia : 'Projeto'} adicionado aos acompanhados.` : `${p ? p.materia : 'Projeto'} removido dos acompanhados.`);
+    toast(!gravou ? 'Atenção: este navegador não permite guardar a lista. Use "Copiar link da minha lista" na aba Acompanhando.' : seguidos.has(id) ? `${p ? p.materia : 'Projeto'} adicionado aos acompanhados.` : `${p ? p.materia : 'Projeto'} removido dos acompanhados.`);
     render(true);
+  });
+  $('#btnLinkSeg').addEventListener('click', async () => {
+    if (!seguidos.size) { toast('Marque ao menos um projeto com a estrela antes de copiar o link.'); return; }
+    const l = linkSeguidos();
+    try { await navigator.clipboard.writeText(l); toast(`Link copiado, com ${seguidos.size} projeto(s) das três casas. Salve nos favoritos ou abra no outro computador.`); }
+    catch (e) { prompt('Copie o link abaixo:', l); }
   });
   // cópia de segurança da lista (o navegador guarda a lista localmente; exporte para levar a outro computador)
   $('#btnExpSeg').addEventListener('click', () => {
@@ -542,7 +619,7 @@
   });
   $('#btnMais').addEventListener('click', () => { st.limite += POR_PAGINA; render(true); });
   $('#btnLimpar').addEventListener('click', () => {
-    F.busca.value = ''; F.periodo.value = '7'; F.alteracao.value = ''; F.tipo.value = ''; F.relev.value = ''; F.tema.value = ''; F.ordem.value = 'alteracao'; F.inativos.checked = false; F.ano.value = '';
+    F.busca.value = ''; st.q = ''; F.periodo.value = '7'; F.alteracao.value = ''; F.tipo.value = ''; F.relev.value = ''; F.tema.value = ''; F.ordem.value = 'alteracao'; F.inativos.checked = false; F.ano.value = '';
     render();
   });
   $('#lista').addEventListener('click', (ev) => {
@@ -573,7 +650,7 @@
     if (F.tipo.value) partes.push('Espécie: ' + F.tipo.value);
     if (F.relev.value) partes.push('Relevância PGM: ' + F.relev.options[F.relev.selectedIndex].text);
     if (F.tema.value) partes.push('Tema: ' + F.tema.value);
-    if (F.busca.value.trim()) partes.push('Busca: ' + F.busca.value.trim());
+    if (st.q) partes.push('Pesquisa: ' + st.q + (F.integral.checked ? ' (inclusive no texto integral)' : ''));
     return { titulo: nomeAba, partes };
   }
   function toast(msg) {
