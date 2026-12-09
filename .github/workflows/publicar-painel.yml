@@ -37,6 +37,10 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           powershell -NoProfile -ExecutionPolicy Bypass -File coletor/coletor-federal.ps1 -SoReclassificar
 
+      - name: Numerar a publicação (evita cópias antigas guardadas pelos navegadores)
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File coletor/numerar-publicacao.ps1 -Versao ${{ github.run_number }}
+
       - name: Preparar publicação
         uses: actions/upload-pages-artifact@v3
         with:

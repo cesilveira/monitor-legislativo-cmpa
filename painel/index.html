@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monitor Legislativo – Municipal e Federal</title>
 <link rel="stylesheet" href="estilo.css">
+<script>
+// número da publicação (preenchido pelo GitHub Actions); vazio quando o painel é aberto direto da pasta
+window.VERSAO = '';
+// se o navegador ou a rede entregou uma cópia antiga da página, abre a publicação atual
+(function () {
+  if (!window.VERSAO || !window.fetch) return;
+  window.versaoNova = function () {
+    return fetch('versao.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (t) { t = t.trim(); return /^\d+$/.test(t) && +t > +window.VERSAO ? t : ''; }).catch(function () { return ''; });
+  };
+  window.abrirVersao = function (v) { var q = new URLSearchParams(location.search); q.set('v', v); location.replace(location.pathname + '?' + q); };
+  window.versaoNova().then(function (v) { if (v && new URLSearchParams(location.search).get('v') !== v) window.abrirVersao(v); });
+})();
+</script>
 </head>
 <body>
 <header class="topo">
@@ -161,7 +175,7 @@
 (function () {
   var c = new URLSearchParams(location.search).get('casa');
   if (!c) { try { c = localStorage.getItem('monitorLegCasa'); } catch (e) { c = ''; } }
-  if (c === 'cd' || c === 'sf') document.write('<script src="catalogo-' + c + '.js"><\/script>');
+  if (c === 'cd' || c === 'sf') document.write('<script src="catalogo-' + c + '.js' + (window.VERSAO ? '?v=' + window.VERSAO : '') + '"><\/script>');
 })();
 </script>
 <script src="exportar.js"></script>

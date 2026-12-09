@@ -3,6 +3,7 @@
   'use strict';
   const $ = (s) => document.querySelector(s);
   const arr = (x) => (Array.isArray(x) ? x : []);
+  const SUFIXO = window.VERSAO ? '?v=' + window.VERSAO : '';  // evita cópias antigas guardadas pelo navegador
 
   // ------------------------------------------------------------------ casa legislativa (Câmara Municipal, Câmara dos Deputados, Senado)
   const CASAS = {
@@ -270,7 +271,7 @@
   function carregarTextos() {
     if (TEXTOS || carregandoTextos) return;
     carregandoTextos = true; $('#statusTexto').textContent = 'carregando textos…';
-    const s = document.createElement('script'); s.src = FED ? 'textos-federal.js' : 'textos.js';
+    const s = document.createElement('script'); s.src = (FED ? 'textos-federal.js' : 'textos.js') + SUFIXO;
     s.onload = () => { TEXTOS = window.TEXTOS || {}; carregandoTextos = false; $('#statusTexto').textContent = `${Object.keys(TEXTOS).length} projetos com texto`; render(); };
     s.onerror = () => { carregandoTextos = false; $('#statusTexto').textContent = 'textos ainda não disponíveis'; F.integral.checked = false; };
     document.head.appendChild(s);
@@ -611,9 +612,24 @@
   document.querySelectorAll('.abas button').forEach((b) => b.classList.toggle('ativa', b.dataset.aba === st.aba));
   render();
 
+  // página deixada aberta: avisa quando sair uma publicação nova
+  if (window.versaoNova) {
+    let avisado = false; let ultima = Date.now();
+    const conferir = () => {
+      if (avisado || Date.now() - ultima < 300000) return; ultima = Date.now();
+      window.versaoNova().then((v) => {
+        if (!v || avisado) return; avisado = true;
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'aviso-versao'; b.textContent = 'Há dados novos. Clique para atualizar.';
+        b.addEventListener('click', () => window.abrirVersao(v)); document.body.appendChild(b);
+      });
+    };
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) conferir(); });
+    setInterval(conferir, 600000);
+  }
+
   // palavras-chave oficiais (indexação) do catálogo: arquivo à parte, para a página abrir mais rápido
   if (CAT) setTimeout(() => {
-    const s = document.createElement('script'); s.src = `catalogo-${CASA}-indexacao.js`;
+    const s = document.createElement('script'); s.src = `catalogo-${CASA}-indexacao.js${SUFIXO}`;
     s.onload = () => {
       const X = window.CATALOGO_INDEXACAO || {};
       procs.forEach((p) => {
