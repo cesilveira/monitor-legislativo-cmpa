@@ -32,7 +32,10 @@ jobs:
 
       - name: Montar os dados federais (Câmara dos Deputados e Senado)
         shell: powershell
-        run: powershell -NoProfile -ExecutionPolicy Bypass -File coletor/coletor-federal.ps1 -SoReclassificar
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File coletor/coletor-catalogo.ps1 -SoReclassificar
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          powershell -NoProfile -ExecutionPolicy Bypass -File coletor/coletor-federal.ps1 -SoReclassificar
 
       - name: Preparar publicação
         uses: actions/upload-pages-artifact@v3

@@ -3,6 +3,7 @@ painel/dados.js
 painel/textos.js
 painel/dados-federal.js
 painel/textos-federal.js
+painel/catalogo-*.js
 # registros locais
 dados/logs/
 *.bak

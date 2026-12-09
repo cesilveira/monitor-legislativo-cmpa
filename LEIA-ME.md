@@ -52,23 +52,26 @@ A lista de projetos "Acompanhando" fica guardada no navegador de cada pessoa
 ## Monitoramento federal (Câmara dos Deputados e Senado Federal)
 
 No alto do painel há três abas: **Projetos da Câmara Municipal**, **Câmara dos Deputados** e
-**Senado Federal**. As federais são coletadas por `coletor\coletor-federal.ps1` (na mesma tarefa
-diária, logo após a coleta municipal, ~3 min), pelos serviços oficiais de dados abertos
-(`dadosabertos.camara.leg.br` e `legis.senado.leg.br/dadosabertos`). Entram no painel:
+**Senado Federal**. As federais vêm dos serviços oficiais de dados abertos
+(`dadosabertos.camara.leg.br` e `legis.senado.leg.br/dadosabertos`), na mesma tarefa diária, logo
+após a coleta municipal, em duas camadas:
 
-- as proposições da **lista de acompanhamento** de `config\federal.json` (sempre, mesmo encerradas);
-- as encontradas pelas **buscas por palavra-chave** do mesmo arquivo (procurador, advocacia pública,
-  honorários, sucumbência, teto remuneratório…) que estejam em tramitação e cuja ementa ou indexação
-  atenda às regras federais (relação direta: procuradores municipais, advocacia pública – inclusive
-  AGU, PGEs e PGFN –, honorários;
-  indireta: teto/verbas indenizatórias, sindicalização de servidores, dívida
-  ativa, precatórios, transação).
-
+1. **Catálogo completo** (`coletor\coletor-catalogo.ps1`, ~5 min): todas as proposições em
+   tramitação nas duas casas (cerca de 53 mil na Câmara e 8 mil no Senado) e as encerradas desde
+   01/01/2024, com ementa, autoria, situação, último andamento e link para o inteiro teor. As
+   espécies e a data ficam em `catalogo_*` no `config\federal.json`. Dados em `dados\catalogo\`.
+   Os arquivos da Câmara são atualizados por ela toda madrugada; o que ocorre durante o dia aparece
+   na coleta seguinte.
+2. **Leitura detalhada** (`coletor\coletor-federal.ps1`): documentos, tramitação completa e texto
+   integral das proposições da **lista de acompanhamento** e das que atendem às regras federais
+   (relação direta: procuradores municipais, advocacia pública – inclusive AGU, PGEs e PGFN –,
+   honorários; indireta: teto/verbas indenizatórias, sindicalização de servidores, dívida ativa,
+   precatórios, transação). Dados em `dados\estado-federal.json`.
 Para acompanhar outra proposição federal, acrescente uma linha em `"acompanhar"` no
 `config\federal.json` (ex.: `{ "casa": "cd", "sigla": "PL", "numero": 1234, "ano": 2026, "nota": "…" }`;
-`cd` = Câmara dos Deputados, `sf` = Senado). Dados ficam em `dados\estado-federal.json`.
+`cd` = Câmara dos Deputados, `sf` = Senado).
 
-O texto integral (PDF) de todos os documentos das proposições em tramitação ou da lista é extraído
+O texto integral (PDF) de todos os documentos das proposições com leitura detalhada é extraído
 uma única vez (`dados\textos-federal\`). As regras de relação direta são procuradas nele, e os
 documentos encontrados aparecem destacados em cada projeto ("Documentos de interesse da PGM").
 

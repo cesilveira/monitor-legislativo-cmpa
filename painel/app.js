@@ -10,10 +10,10 @@
       sub: 'Projetos em tramitação, alterações recentes e matérias de interesse da Procuradoria-Geral do Município de Porto Alegre',
       fonte: 'Dados extraídos de <a href="https://www.camarapoa.rs.gov.br/processos" target="_blank" rel="noopener">camarapoa.rs.gov.br/processos</a>.' },
     cd: { nome: 'Câmara dos Deputados', arq: 'Camara-dos-Deputados', site: 'no site da Câmara dos Deputados',
-      sub: 'Proposições federais de interesse da PGM (procuradores municipais, advocacia pública, honorários…) – lista de acompanhamento e buscas por palavra-chave',
+      sub: 'Todas as proposições em tramitação, alterações recentes e matérias de interesse da Procuradoria-Geral do Município de Porto Alegre',
       fonte: 'Dados obtidos do serviço de <a href="https://dadosabertos.camara.leg.br" target="_blank" rel="noopener">Dados Abertos da Câmara dos Deputados</a>.' },
     sf: { nome: 'Senado Federal', arq: 'Senado', site: 'no site do Senado Federal',
-      sub: 'Proposições federais de interesse da PGM (procuradores municipais, advocacia pública, honorários…) – lista de acompanhamento e buscas por palavra-chave',
+      sub: 'Todas as proposições em tramitação, alterações recentes e matérias de interesse da Procuradoria-Geral do Município de Porto Alegre',
       fonte: 'Dados obtidos do serviço de <a href="https://legis.senado.leg.br/dadosabertos" target="_blank" rel="noopener">Dados Abertos do Senado Federal</a>.' },
   };
   const qsCasa = new URLSearchParams(location.search).get('casa');
@@ -24,10 +24,38 @@
   const C = CASAS[CASA];
   const DF = window.DADOS_FEDERAL;
   const daCasa = (p) => (p.casa || 'cmpa') === CASA;
-  const D = !FED ? window.DADOS : (DF && Object.assign({}, DF, {
-    processos: arr(DF.processos).filter(daCasa),
-    eventos: arr(DF.eventos).filter((e) => String(e.id).startsWith(CASA + '-')),
-  }));
+  // catálogo completo da casa federal: todas as proposições, com os dados essenciais. As de interesse da PGM
+  // têm também a leitura detalhada (documentos, tramitação, textos) em DADOS_FEDERAL, que prevalece.
+  const CAT = FED && window.CATALOGO && window.CATALOGO.casa === CASA ? window.CATALOGO : null;
+  function doCatalogo(l) {
+    const [cod, tipo, numero, ano, ementa, autores, situacao, orgao, ultTram, andamento, abertura, teor, cat, lei, temas, codMateria, docUlt] = l;
+    const sf = CASA === 'sf';
+    const url = sf ? `https://www25.senado.leg.br/web/atividade/materias${codMateria ? '/-/materia/' + codMateria : ''}`
+      : `https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=${cod}`;
+    const urlDoc = (x) => (!x || /^http/.test(x) ? x : (sf ? 'https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/' : 'https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=') + x);
+    const materia = `${tipo} ${numero}/${ano}`; const docs = [];
+    if (docUlt && docUlt !== teor) docs.push({ tipo: 'Último andamento', t: andamento, u: urlDoc(docUlt), data: ultTram });
+    if (teor) docs.push({ tipo: 'Proposição', t: `Inteiro teor – ${materia}`, u: urlDoc(teor), data: abertura });
+    const r = CAT.relev[cod]; const enc = cat === 'A' || cat === 'X';
+    return { id: `${CASA}-${cod}`, casa: CASA, catalogo: true, tipo, numero, ano, materia, proc: `${numero}/${ano}`, ementa, autores, situacao, localizacao: orgao,
+      ultTram, abertura, url, docs, tram: andamento && !sf ? [{ data: ultTram, orgao, desc: andamento }] : [], temas: temas ? temas.split('|') : [], natureza: '', indexacao: '',
+      ativo: !enc, aguardando: cat === 'G', cat: cat === 'T' ? 'tramitacao' : cat === 'X' ? 'arquivado' : 'aprovado',
+      lei: lei ? { t: lei, u: url } : null, dataDesfecho: enc ? ultTram : '',
+      desfecho: cat === 'A' ? 'Aprovado' + (lei ? ' – ' + lei : '') : cat === 'G' ? 'Aprovado – aguardando sanção/promulgação' : cat === 'X' ? situacao : '',
+      relev: r ? { nivel: r[0], score: r[1], motivos: r.slice(2).map((m) => ({ motivo: m[0], termo: m[1], fonte: 'ementa' })) } : undefined };
+  }
+  function juntarCatalogo() {
+    const processos = arr(DF && DF.processos).filter(daCasa);
+    let evs = arr(DF && DF.eventos).filter((e) => String(e.id).startsWith(CASA + '-'));
+    if (CAT) {
+      const detalhados = new Set(processos.map((p) => String(p.id)));
+      CAT.linhas.forEach((l) => { if (!detalhados.has(`${CASA}-${l[0]}`)) processos.push(doCatalogo(l)); });
+      evs = evs.concat(CAT.eventos.filter((e) => !detalhados.has(e[2])).map((e) => ({ data: e[0], coleta: e[1], id: e[2], tipo: e[3], desc: e[4], inicial: !!e[5],
+        url: e[6] ? (/^http/.test(e[6]) ? e[6] : 'https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=' + e[6]) : undefined })));
+    }
+    return Object.assign({}, DF || { ultimaColeta: CAT.coleta }, { processos, eventos: evs });
+  }
+  const D = !FED ? window.DADOS : ((DF || CAT) && juntarCatalogo());
   document.querySelectorAll('.casas a').forEach((a) => {
     a.classList.toggle('ativa', a.dataset.casa === CASA);
     a.addEventListener('click', () => { try { localStorage.setItem('monitorLegCasa', a.dataset.casa); } catch (e) { /* ignorado */ } });
@@ -35,7 +63,8 @@
   (function contarCasas() {
     const emTr = (p) => p.ativo && (!p.cat || p.cat === 'tramitacao' || p.aguardando);
     const n = { cmpa: window.DADOS ? arr(window.DADOS.processos).filter(emTr).length : 0 };
-    ['cd', 'sf'].forEach((k) => { n[k] = DF ? arr(DF.processos).filter((p) => p.casa === k && emTr(p)).length : 0; });
+    const R = window.CATALOGO_RESUMO || {};
+    ['cd', 'sf'].forEach((k) => { n[k] = R[k] || (DF ? arr(DF.processos).filter((p) => p.casa === k && emTr(p)).length : 0); });
     Object.keys(n).forEach((k) => { const el = document.getElementById('nCasa-' + k); if (el) el.textContent = n[k] ? `(${n[k].toLocaleString('pt-BR')})` : ''; });
   })();
   document.title = `Monitor Legislativo – ${C.nome}`;
@@ -43,6 +72,7 @@
   $('#fonteDados').innerHTML = C.fonte;
   if (FED) {
     $('#optPrevio').remove();
+    $('#escopoIntegral').textContent = '(das proposições de interesse da PGM)';
     $('#fBusca').placeholder = 'Buscar por palavra, número, autor, órgão ou documento (use "aspas" para frase exata)';
   }
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -59,11 +89,15 @@
   }
 
   // ------------------------------------------------------------------ preparação
+  // ordem decrescente de textos (datas ISO), bem mais rápida que localeCompare
+  function desc(a, b) { a = a || ''; b = b || ''; return a < b ? 1 : a > b ? -1 : 0; }
+  function preguicoso(o, campo, calc) {
+    Object.defineProperty(o, campo, { configurable: true, enumerable: true, get() { const v = calc(); Object.defineProperty(o, campo, { value: v, writable: true, configurable: true, enumerable: true }); return v; } });
+  }
   const procs = arr(D.processos).map((p) => {
     p.docs = arr(p.docs); p.tram = arr(p.tram); p.vot = arr(p.vot); p.temas = arr(p.temas);
     p.relev = p.relev || { nivel: 'nenhuma', score: 0, motivos: [] };
     p.relev.motivos = arr(p.relev.motivos);
-    p.ementaFmt = fraseado(p.ementa);
     p.eventos = [];
     return p;
   });
@@ -71,11 +105,13 @@
   const eventos = arr(D.eventos);
   eventos.forEach((e) => { const p = porId.get(String(e.id)); if (p) p.eventos.push(e); });
   procs.forEach((p) => {
-    p.eventos.sort((a, b) => (b.data || '').localeCompare(a.data || ''));
-    p.busca = norm([p.materia, p.proc, p.tipo, p.sei, p.ementa, p.autores, p.situacao, p.localizacao, p.natureza, p.indexacao,
+    if (p.eventos.length > 1) p.eventos.sort((a, b) => desc(a.data, b.data));
+    // calculados só quando usados: no Congresso são dezenas de milhares de proposições
+    preguicoso(p, 'ementaFmt', () => fraseado(p.ementa));
+    preguicoso(p, 'busca', () => norm([p.materia, p.proc, p.tipo, p.sei, p.ementa, p.autores, p.situacao, p.localizacao, p.natureza, p.indexacao,
       p.tram.map((t) => t.desc || '').join(' '),
       p.temas.join(' '), p.relev.motivos.map((m) => m.motivo).join(' '), p.docs.map((d) => d.t + ' ' + d.tipo).join(' '),
-      p.eventos.map((e) => e.desc).join(' '), p.desfecho, p.lei ? p.lei.t : ''].join(' | '));
+      p.eventos.map((e) => e.desc).join(' '), p.desfecho, p.lei ? p.lei.t : ''].join(' | ')));
     p.numOrd = ordNumero(p.proc);
     // em tramitação = ativo e não encerrado (aprovados aguardando sanção continuam em tramitação)
     p.emTram = p.cat ? (p.ativo && (p.cat === 'tramitacao' || p.aguardando)) : p.ativo;
@@ -118,7 +154,7 @@
   // opções dinâmicas
   const tipos = [...new Set(procs.map((p) => p.tipo).filter(Boolean))].sort();
   const NOMES_TIPO = FED
-    ? { PEC: 'PEC – Proposta de Emenda à Constituição', PL: 'PL – Projeto de Lei', PLP: 'PLP – Projeto de Lei Complementar', PLS: 'PLS – Projeto de Lei do Senado', PDL: 'PDL – Projeto de Decreto Legislativo', MPV: 'MPV – Medida Provisória', PLV: 'PLV – Projeto de Lei de Conversão', PLN: 'PLN – Projeto de Lei do Congresso Nacional' }
+    ? { PEC: 'PEC – Proposta de Emenda à Constituição', PL: 'PL – Projeto de Lei', PLP: 'PLP – Projeto de Lei Complementar', PLS: 'PLS – Projeto de Lei do Senado', PDL: 'PDL – Projeto de Decreto Legislativo', MPV: 'MPV – Medida Provisória', PLV: 'PLV – Projeto de Lei de Conversão', PLN: 'PLN – Projeto de Lei do Congresso Nacional', PLC: 'PLC – Projeto de Lei da Câmara', PDC: 'PDC – Projeto de Decreto Legislativo (até 2019)', PDS: 'PDS – Projeto de Decreto Legislativo (Senado)', PRC: 'PRC – Projeto de Resolução da Câmara', PRS: 'PRS – Projeto de Resolução do Senado', PDN: 'PDN – Projeto de Decreto Legislativo (Congresso)', PRN: 'PRN – Projeto de Resolução do Congresso', SUG: 'SUG – Sugestão Legislativa' }
     : { PLL: 'PLL – Projeto de Lei do Legislativo', PLCL: 'PLCL – Lei Complementar do Legislativo', PLE: 'PLE – Projeto de Lei do Executivo', PLCE: 'PLCE – Lei Complementar do Executivo', PR: 'PR – Projeto de Resolução', PELO: 'PELO – Emenda à Lei Orgânica', PDL: 'PDL – Decreto Legislativo' };
   tipos.forEach((t) => F.tipo.insertAdjacentHTML('beforeend', `<option value="${esc(t)}">${esc(NOMES_TIPO[t] || t)}</option>`));
   const temas = [...new Set(procs.flatMap((p) => p.temas))].sort();
@@ -276,11 +312,11 @@
     const o = F.ordem.value;
     const ultEv = (p) => (p.evPeriodo[0] && p.evPeriodo[0].data) || (p.eventos[0] && p.eventos[0].data) || '';
     res.sort((a, b) => {
-      if (encerradoAba && o === 'alteracao') return (b.ultTram || '').localeCompare(a.ultTram || '') || b.numOrd - a.numOrd;
-      if (o === 'relevancia') return (ordRelev[b.relev.nivel] - ordRelev[a.relev.nivel]) || (b.relev.score - a.relev.score) || ultEv(b).localeCompare(ultEv(a));
-      if (o === 'tramitacao') return (b.ultTram || '').localeCompare(a.ultTram || '');
+      if (encerradoAba && o === 'alteracao') return desc(a.ultTram, b.ultTram) || b.numOrd - a.numOrd;
+      if (o === 'relevancia') return (ordRelev[b.relev.nivel] - ordRelev[a.relev.nivel]) || (b.relev.score - a.relev.score) || desc(ultEv(a), ultEv(b));
+      if (o === 'tramitacao') return desc(a.ultTram, b.ultTram);
       if (o === 'numero') return b.numOrd - a.numOrd;
-      return ultEv(b).localeCompare(ultEv(a)) || (ordRelev[b.relev.nivel] - ordRelev[a.relev.nivel]);
+      return desc(ultEv(a), ultEv(b)) || (ordRelev[b.relev.nivel] - ordRelev[a.relev.nivel]) || desc(a.ultTram, b.ultTram);
     });
     return res;
   }
@@ -368,7 +404,7 @@
       <div class="meta">
         <span><b>Autoria:</b> ${realcar(p.autores, tt)}</span>
         ${FED ? '' : `<span><b>Natureza:</b> ${esc(p.natureza || '')}</span>`}
-        <span><b>${FED ? 'Órgão atual' : 'Localização'}:</b> ${esc(p.localizacao || '')}</span>
+        ${FED && !p.localizacao ? '' : `<span><b>${FED ? 'Órgão atual' : 'Localização'}:</b> ${esc(p.localizacao || '')}</span>`}
         <span><b>Últ. tramitação:</b> ${fmtData(p.ultTram)}</span>
         <span><b>${FED ? 'Apresentação' : 'Abertura'}:</b> ${fmtData(p.abertura)}</span>
       </div>${FED && p.indexacao ? `<div class="meta"><span><b>Indexação:</b> ${realcar(p.indexacao, tt)}</span></div>` : ''}`;
@@ -394,6 +430,11 @@
         : `<div class="dm">${esc(m.motivo)} <span class="termo">— no título: “${esc(m.termo)}”</span></div>`).join('');
       h += `<div class="bloco docpgm${altos ? '' : ' m'}"><h4>Documentos de interesse da PGM (${docsPgm.length})</h4><ul class="docs">${docsPgm.slice(0, MAX).map((d) =>
         `<li><span class="tp">${esc(d.tipo)}</span><a href="${esc(d.u)}" target="_blank" rel="noopener">${realcar(d.t, tt)}</a>${seloDocPgm(d.pgm)}${docsNovos.has(d.u) ? '<span class="nv">NOVO</span>' : ''}${motivosDoc(d)}</li>`).join('')}</ul>${docsPgm.length > MAX ? `<div class="ini">… e mais ${docsPgm.length - MAX}, destacados na lista de documentos abaixo.</div>` : ''}</div>`;
+    }
+    if (p.catalogo) {
+      const t = p.tram[0];
+      return `${h}${t ? `<div class="meta"><span><b>Último andamento:</b> ${fmtData(t.data)} – ${realcar(t.desc, tt)}</span></div>` : ''}
+        <div class="links-cat">${p.docs.map((d) => `<a href="${esc(d.u)}" target="_blank" rel="noopener">${d.tipo === 'Proposição' ? 'Inteiro teor' : 'Documento do último andamento'}</a>`).join(' · ')}${p.docs.length ? ' · ' : ''}<a href="${esc(p.url)}" target="_blank" rel="noopener">Tramitação completa ${C.site}</a></div></article>`;
     }
     h += `<details><summary>Documentos (${p.docs.length}${docsPgm.length ? ` · <span class="sum-pgm">${docsPgm.length} de interesse da PGM</span>` : ''})</summary><ul class="docs">${p.docs.map((d) =>
       `<li${d.pgm ? ` class="doc-pgm ${d.pgm.n}"` : ''}><span class="tp">${esc(d.tipo)}</span><a href="${esc(d.u)}" target="_blank" rel="noopener">${realcar(d.t, tt)}</a>${seloDocPgm(d.pgm)}${docsNovos.has(d.u) ? '<span class="nv">NOVO</span>' : ''}${d.txt === 'vazio' ? '<span class="semtxt" title="Documento digitalizado (imagem): o texto não pôde ser lido automaticamente">sem texto legível</span>' : ''}</li>`).join('') || '<li>Nenhum documento publicado.</li>'}</ul></details>`;
@@ -422,11 +463,11 @@
       lista.innerHTML = res.slice(0, st.limite).map((p) => cartao(p, tt)).join('');
     }
     $('#btnMais').hidden = res.length <= st.limite;
-    $('#btnMais').textContent = `Mostrar mais (${res.length - st.limite} restantes)`;
-    $('#contagem').textContent = `${res.length} projeto${res.length === 1 ? '' : 's'}`;
+    $('#btnMais').textContent = `Mostrar mais (${(res.length - st.limite).toLocaleString('pt-BR')} restantes)`;
+    $('#contagem').textContent = `${res.length.toLocaleString('pt-BR')} projeto${res.length === 1 ? '' : 's'}`;
     $('#nSeguidos').textContent = nSeg() ? `(${nSeg()})` : '';
-    $('#nAprovados').textContent = `(${nAprov})`;
-    $('#nArquivados').textContent = `(${nArq})`;
+    $('#nAprovados').textContent = `(${nAprov.toLocaleString('pt-BR')})`;
+    $('#nArquivados').textContent = `(${nArq.toLocaleString('pt-BR')})`;
     const encAba = st.aba === 'aprovados' || st.aba === 'arquivados';
     $('#lblInativos').hidden = encAba || st.aba === 'seguidos';
     $('#lblAno').hidden = !encAba; $('#lblPeriodo').hidden = encAba; $('#lblAlteracao').hidden = encAba;
@@ -448,10 +489,10 @@
     const segAlt = procs.filter((p) => segue(p) && p.eventos.some(noP)).length;
     $('#kpis').innerHTML = [
       ['seguidos', nSeg() ? `${segAlt}<small> / ${nSeg()}</small>` : '0', nSeg() ? `acompanhados com alterações (${per})` : 'projetos acompanhados (clique ☆ nos projetos)', 'k-seg'],
-      ['todos', ativos.length, 'projetos em tramitação', ''],
-      ['alterados', alterados, `com alterações (${per})`, ''],
+      ['todos', ativos.length.toLocaleString('pt-BR'), 'projetos em tramitação', ''],
+      ['alterados', alterados.toLocaleString('pt-BR'), `com alterações (${per})`, ''],
       ['novos', novos, `novos projetos (${per})`, ''],
-      ['docs', docs, `novos documentos (${per})`, ''],
+      ['docs', docs.toLocaleString('pt-BR'), `novos documentos${FED ? ' em projetos de interesse da PGM' : ''} (${per})`, ''],
       ['alta', alta, 'relação direta com a PGM', 'k-alta'],
       ['media', media, 'relação indireta com a PGM', 'k-media'],
       ['pgmalt', altaAlt, `de interesse da PGM com alterações`, 'k-alta'],
@@ -542,10 +583,15 @@
     if (!ultimoResultado.length) { toast('Nada a exportar com os filtros atuais.'); return; }
     const info = descricaoFiltros();
     const ctx = { processos: ultimoResultado, filtros: info, ultimaColeta: D.ultimaColeta, rotuloRelev: ROTULO_RELEV, classeEvento, fmtData, segue, casaNome: C.nome, casaArq: C.arq };
+    const LIM = { docx: 1500, xlsx: 60000 }[tipo];
+    if (ctx.processos.length > LIM) {
+      if (!confirm(`A lista tem ${ctx.processos.length.toLocaleString('pt-BR')} projetos. ${tipo === 'docx' ? 'O relatório em Word' : 'A planilha'} comporta até ${LIM.toLocaleString('pt-BR')}; serão incluídos os primeiros, na ordem atual.\n\nPara um arquivo menor, use os filtros antes de exportar. Continuar?`)) return;
+      ctx.processos = ctx.processos.slice(0, LIM);
+    }
     const btn = tipo === 'xlsx' ? $('#btnExcel') : $('#btnWord'); btn.disabled = true;
     try {
       if (tipo === 'xlsx') await window.Exportar.excel(ctx); else await window.Exportar.word(ctx);
-      toast(`${tipo === 'xlsx' ? 'Planilha' : 'Relatório'} gerado com ${ultimoResultado.length} projetos.`);
+      toast(`${tipo === 'xlsx' ? 'Planilha' : 'Relatório'} gerado com ${ctx.processos.length.toLocaleString('pt-BR')} projetos.`);
     } catch (e) { console.error(e); alert('Falha ao gerar o arquivo: ' + e.message); }
     finally { btn.disabled = false; }
   }
@@ -564,4 +610,21 @@
   } catch (e) { /* ignorado */ }
   document.querySelectorAll('.abas button').forEach((b) => b.classList.toggle('ativa', b.dataset.aba === st.aba));
   render();
+
+  // palavras-chave oficiais (indexação) do catálogo: arquivo à parte, para a página abrir mais rápido
+  if (CAT) setTimeout(() => {
+    const s = document.createElement('script'); s.src = `catalogo-${CASA}-indexacao.js`;
+    s.onload = () => {
+      const X = window.CATALOGO_INDEXACAO || {};
+      procs.forEach((p) => {
+        const k = p.catalogo && X[p.id.slice(CASA.length + 1)]; if (!k) return;
+        p.indexacao = k;
+        const antes = Object.getOwnPropertyDescriptor(p, 'busca');
+        if ('value' in antes) p.busca += ' | ' + norm(k);
+      });
+      window.CATALOGO_INDEXACAO = null;
+      if (termos().length) render(true);
+    };
+    document.head.appendChild(s);
+  }, 300);
 })();

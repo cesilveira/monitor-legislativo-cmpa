@@ -5,7 +5,7 @@
 #
 # Sem opções, roda em duas etapas, publicando ao fim de cada uma:
 #   1) leitura dos processos da Câmara Municipal (~20 min) e das proposições federais
-#      (Câmara dos Deputados e Senado, ~3 min)  -> painel atualizado
+#      (catálogo completo da Câmara dos Deputados e do Senado + leitura detalhada, ~10 min)  -> painel atualizado
 #   2) extração dos textos integrais pendentes (pode demorar) -> painel atualizado de novo
 param([switch]$SemEnviar, [switch]$SemTextos, [switch]$SoTextos)
 
@@ -55,6 +55,8 @@ if (-not $SoTextos) {
   if ($codigo -ne 0) { Registrar "A coleta terminou com erro (código $codigo). Nada foi enviado."; exit $codigo }
   # proposições federais (APIs da Câmara dos Deputados e do Senado); uma falha aqui não impede a publicação municipal
   Registrar 'Etapa 1b: lendo as proposições da Câmara dos Deputados e do Senado...'
+  $codigoCat = Executar @() 'coletor-catalogo.ps1'
+  if ($codigoCat -ne 0) { Registrar "O catálogo federal completo terminou com erro (código $codigoCat); os dados anteriores foram mantidos." }
   $codigoFed = Executar @() 'coletor-federal.ps1'
   if ($codigoFed -ne 0) { Registrar "A coleta federal terminou com erro (código $codigoFed); os dados federais anteriores foram mantidos." }
   $ok = (Enviar 'Coleta') -and $ok

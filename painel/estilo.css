@@ -233,3 +233,5 @@ dialog .obs { font-size: 13px; color: var(--texto-2); background: var(--fundo); 
 .bloco.docpgm .dm { flex-basis: 100%; }
 .bloco.docpgm .dm .trecho { margin: 4px 0 2px 0; }
 .sum-pgm { color: #b42318; font-weight: 600; }
+
+.links-cat { margin-top: 8px; font-size: .86rem; color: #52606d; }

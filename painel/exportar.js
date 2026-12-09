@@ -56,13 +56,13 @@
   function planilha(cabecalho, larguras, linhas) {
     // linhas: arrays de células {v, link, s}
     const links = []; let rows = '';
-    const celula = (ref, c, estilo) => `<c r="${ref}" t="inlineStr" s="${estilo}"><is><t xml:space="preserve">${x(c)}</t></is></c>`;
+    const celula = (ref, c, estilo) => `<c r="${ref}" t="inlineStr" s="${estilo}"><is><t xml:space="preserve">${x(String(c == null ? '' : c).slice(0, 32000))}</t></is></c>`;
     rows += `<row r="1" ht="30" customHeight="1">${cabecalho.map((h, i) => celula(colNome(i) + '1', h, 1)).join('')}</row>`;
     linhas.forEach((l, li) => {
       const r = li + 2;
       rows += `<row r="${r}">${l.map((c, ci) => {
         const ref = colNome(ci) + r;
-        if (c && typeof c === 'object' && typeof c.link === 'string' && c.link) { links.push({ ref, url: c.link }); return celula(ref, c.v, 3); }
+        if (c && typeof c === 'object' && typeof c.link === 'string' && c.link && links.length < 65000) { links.push({ ref, url: c.link }); return celula(ref, c.v, 3); }
         return celula(ref, c && typeof c === 'object' ? c.v : c, 2);
       }).join('')}</row>`;
     });

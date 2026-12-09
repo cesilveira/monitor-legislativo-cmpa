@@ -431,6 +431,9 @@ if ($SoReclassificar) {
   foreach ($p in $antigos.Values) { Classificar $p; $procs[$p['id']] = $p }
 } else {
   Log "=== Coleta federal ($Agora) ==="
+  # proposições que o catálogo completo (coletor-catalogo.ps1) identificou como de interesse da PGM
+  $PgmCat = @{ cd = @(); sf = @() }; $arqPgm = Join-Path $DirDados 'catalogo\pgm.json'
+  if (Test-Path $arqPgm) { $PgmCat = $Json.DeserializeObject([IO.File]::ReadAllText($arqPgm, $Utf8)) }
   # 1) Câmara dos Deputados
   $idsCD = [ordered]@{}
   foreach ($a in @($Cfg['acompanhar'] | Where-Object { $_['casa'] -eq 'cd' })) {
@@ -442,6 +445,7 @@ if ($SoReclassificar) {
     try { $r = BuscarCD $k; $achadosCD += $r.Count; foreach ($i in $r) { if (-not $idsCD.Contains($i)) { $idsCD[$i] = 'busca' } }; Log "  Câmara – busca '$k': $($r.Count) proposições" }
     catch { $falhas++; Log "  falha na busca '$k' da Câmara: $($_.Exception.Message)" }
   }
+  foreach ($i in @($PgmCat['cd'])) { if ($i -and -not $idsCD.Contains([string]$i)) { $idsCD[[string]$i] = 'catalogo' } }
   foreach ($p in $antigos.Values) { if ($p['casa'] -eq 'cd' -and $p['ativo'] -and -not $idsCD.Contains($p['codigo'])) { $idsCD[$p['codigo']] = 'estado' } }
   Log "Câmara dos Deputados: $($idsCD.Count) proposições a verificar"
   $n = 0
@@ -471,6 +475,10 @@ if ($SoReclassificar) {
       foreach ($it in $r) { if (-not $itensSF.Contains([string]$it.id)) { $itensSF[[string]$it.id] = $it } }
       Log "  Senado – busca '$k': $($r.Count) proposições"
     } catch { $falhas++; Log "  falha na busca '$k' do Senado: $($_.Exception.Message)" }
+  }
+  foreach ($i in @($PgmCat['sf'])) {
+    if (-not $i -or $itensSF.Contains([string]$i) -or $antigos.ContainsKey("sf-$i")) { continue }
+    try { foreach ($it in (ListaSF "idProcesso=$i")) { $itensSF[[string]$it.id] = $it } } catch { $falhas++; Log "  falha ao localizar sf-$i : $($_.Exception.Message)" }
   }
   foreach ($p in $antigos.Values) {
     if ($p['casa'] -eq 'sf' -and $p['ativo'] -and -not $itensSF.Contains($p['codigo'])) {

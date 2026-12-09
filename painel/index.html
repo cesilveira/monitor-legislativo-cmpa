@@ -45,7 +45,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.9 10.6l4.7 4.7 1.4-1.4-4.7-4.7A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
       <input id="fBusca" type="search" placeholder='Buscar por palavra, número, autor ou documento (use "aspas" para frase exata)' autocomplete="off">
     </div>
-    <label class="chk integral-chk"><input type="checkbox" id="fIntegral"> buscar também no <b>texto integral</b> dos documentos (projetos, emendas, vetos…) <span id="statusTexto" class="status-txt"></span></label>
+    <label class="chk integral-chk"><input type="checkbox" id="fIntegral"> buscar também no <b>texto integral</b> dos documentos <span id="escopoIntegral">(projetos, emendas, vetos…)</span> <span id="statusTexto" class="status-txt"></span></label>
     <div class="linha-filtros">
       <label id="lblAno" hidden>Ano do desfecho
         <select id="fAno"><option value="">Todos</option></select>
@@ -139,7 +139,7 @@
     <h2>Como funciona</h2>
     <ol>
       <li><b>Três casas legislativas.</b> Use as abas no alto da página para alternar entre os <b>projetos da Câmara Municipal</b> de Porto Alegre, a <b>Câmara dos Deputados</b> e o <b>Senado Federal</b>. Filtros, busca, exportações e a estrela ☆ funcionam da mesma forma nas três.</li>
-      <li><b>Coleta diária.</b> Na Câmara Municipal, o coletor lê no site todos os processos <i>em tramitação</i>, com seus documentos, tramitações e votações. Na Câmara dos Deputados e no Senado, lê pelos serviços oficiais de dados abertos as proposições da <b>lista de acompanhamento</b> (PEC 28/2023, PEC 17/2024, PEC 82/2007, PL 1893/2026, PL 6099/2026, PL 3544/2025, PL 2318/2026…) e as encontradas pelas <b>buscas por palavra-chave</b> (procuradores, advocacia pública, honorários, sucumbência, teto remuneratório…) que tenham relação com a PGM. A lista, as buscas e as regras federais ficam em <code>config\federal.json</code> e podem ser editadas.</li>
+      <li><b>Coleta diária.</b> Na Câmara Municipal, o coletor lê no site todos os processos <i>em tramitação</i>, com seus documentos, tramitações e votações. Na Câmara dos Deputados e no Senado, lê nos serviços oficiais de dados abertos <b>todas as proposições em tramitação</b> (PEC, PLP, PL, projetos de decreto legislativo e de resolução, medidas provisórias) e as encerradas desde 2024, com ementa, autoria, situação, último andamento e link para o inteiro teor. As que têm relação com a PGM, além das da <b>lista de acompanhamento</b>, recebem leitura detalhada: todos os documentos, a tramitação completa e o texto integral. A lista, as espécies e as regras federais ficam em <code>config\federal.json</code> e podem ser editadas.</li>
       <li><b>Detecção de alterações.</b> A cada coleta, o sistema compara com a anterior e registra: novos projetos, novos documentos (pareceres de comissão, parecer prévio da Procuradoria da Câmara, emendas, vetos etc.), novas tramitações, mudança de situação, votações e processos que saíram de tramitação.</li>
       <li><b>Relevância para a PGM.</b> Ementa e títulos dos documentos são comparados com regras que identificam relação <b>direta</b> (PGM, procuradores, LC 701/2012, Leis 11.979/2015, 13.474/2023, 9.877/2005, honorários, FURPGM…) ou <b>indireta</b> (dívida ativa, execução fiscal, precatórios, desapropriação, regularização fundiária, transação, matéria tributária…). As regras ficam em <code>config\regras-pgm.json</code> e podem ser editadas.</li>
       <li><b>Texto integral.</b> O texto dos documentos (projeto, emendas, substitutivos, vetos, redação final; pareceres não) é lido automaticamente. Matérias sobre <b>honorários advocatícios</b> encontradas no texto são marcadas como relação direta, com o trecho exibido. Marque "buscar também no texto integral" para pesquisar dentro dos documentos. PDFs digitalizados (imagem) não podem ser lidos. Na Câmara dos Deputados e no Senado, são lidos todos os documentos (inclusive pareceres e requerimentos) das proposições em tramitação e da lista de acompanhamento. Os documentos com relação direta ou indireta com a PGM aparecem destacados em cada projeto, no bloco "Documentos de interesse da PGM".</li>
@@ -155,6 +155,15 @@
 
 <script src="dados.js"></script>
 <script src="dados-federal.js"></script>
+<script src="catalogo-resumo.js"></script>
+<script>
+// catálogo completo só da casa federal aberta (arquivo grande)
+(function () {
+  var c = new URLSearchParams(location.search).get('casa');
+  if (!c) { try { c = localStorage.getItem('monitorLegCasa'); } catch (e) { c = ''; } }
+  if (c === 'cd' || c === 'sf') document.write('<script src="catalogo-' + c + '.js"><\/script>');
+})();
+</script>
 <script src="exportar.js"></script>
 <script src="app.js"></script>
 </body>
