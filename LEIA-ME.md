@@ -16,7 +16,7 @@ e pode ser aberto de qualquer lugar (computador ou celular).
 GitHub (testado em 04/12/2026). Por isso a **coleta roda neste computador**: de segunda a sexta, às
 **09:00** a tarefa do Windows "Monitor Legislativo CMPA" executa `coletar-e-publicar.ps1`, que
 coleta os dados, extrai os textos e envia a pasta `dados/` ao GitHub; o GitHub então monta e
-republica o painel em ~3 minutos. Se o computador estiver desligado às 09:00, a coleta roda
+republica o painel em ~3 minutos. Se a internet ainda não estiver disponível, a rotina espera até 1 hora, e cada etapa que falhar é tentada até 3 vezes. Se o computador estiver desligado às 09:00, a coleta roda
 assim que ele for ligado (o painel online continua acessível, só não atualiza nesse intervalo).
 
 | O que fazer | Como |

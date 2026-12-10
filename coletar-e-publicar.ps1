@@ -43,6 +43,33 @@ function Executar([string[]]$opcoes, [string]$script = 'coletor.ps1') {
   return [int]$LASTEXITCODE
 }
 
+# O notebook pode ter acabado de sair do repouso, sem internet ainda: espera a conexão voltar.
+function EsperarInternet([int]$minutos = 60, [string[]]$servidores = @('www.camarapoa.rs.gov.br', 'github.com'), [int]$pausa = 15) {
+  $limite = (Get-Date).AddMinutes($minutos); $avisou = $false
+  while ($true) {
+    $fora = @($servidores | Where-Object {
+      $c = New-Object Net.Sockets.TcpClient
+      try { -not ($c.ConnectAsync($_, 443).Wait(10000) -and $c.Connected) } catch { $true } finally { $c.Close() }
+    })
+    if ($fora.Count -eq 0) { if ($avisou) { Registrar 'Conexão restabelecida.' }; return $true }
+    if ((Get-Date) -ge $limite) { Registrar "Sem conexão com $($fora -join ', ') após $minutos minutos de espera."; return $false }
+    if (-not $avisou) { Registrar "Sem conexão com $($fora -join ', '); aguardando por até $minutos minutos..."; $avisou = $true }
+    Start-Sleep -Seconds $pausa
+  }
+}
+
+# Executa um coletor e, se falhar, espera a conexão e tenta de novo (até 3 vezes).
+function ExecutarComRepeticao([string[]]$opcoes, [string]$script = 'coletor.ps1', [int]$pausa = 180) {
+  for ($tent = 1; $tent -le 3; $tent++) {
+    $codigo = Executar $opcoes $script
+    if ($codigo -eq 0 -or $tent -eq 3) { return $codigo }
+    Registrar "$script terminou com erro (código $codigo) na tentativa $tent de 3; nova tentativa em instantes."
+    Start-Sleep -Seconds $pausa
+    [void](EsperarInternet 30)
+  }
+}
+
+[void](EsperarInternet)
 if (-not $SemEnviar) {
   Registrar 'Atualizando cópia local (git pull)...'
   $o = git pull --rebase --autostash -q 2>&1; if ($LASTEXITCODE -ne 0) { Registrar "Aviso no git pull: $o" }
@@ -51,19 +78,19 @@ if (-not $SemEnviar) {
 $ok = $true
 if (-not $SoTextos) {
   Registrar 'Etapa 1: lendo os processos no site da Câmara...'
-  $codigo = Executar @('-SemTextos')
+  $codigo = ExecutarComRepeticao @('-SemTextos')
   if ($codigo -ne 0) { Registrar "A coleta terminou com erro (código $codigo). Nada foi enviado."; exit $codigo }
   # proposições federais (APIs da Câmara dos Deputados e do Senado); uma falha aqui não impede a publicação municipal
   Registrar 'Etapa 1b: lendo as proposições da Câmara dos Deputados e do Senado...'
-  $codigoCat = Executar @() 'coletor-catalogo.ps1'
+  $codigoCat = ExecutarComRepeticao @() 'coletor-catalogo.ps1'
   if ($codigoCat -ne 0) { Registrar "O catálogo federal completo terminou com erro (código $codigoCat); os dados anteriores foram mantidos." }
-  $codigoFed = Executar @() 'coletor-federal.ps1'
+  $codigoFed = ExecutarComRepeticao @() 'coletor-federal.ps1'
   if ($codigoFed -ne 0) { Registrar "A coleta federal terminou com erro (código $codigoFed); os dados federais anteriores foram mantidos." }
   $ok = (Enviar 'Coleta') -and $ok
 }
 if (-not $SemTextos) {
   Registrar 'Etapa 2: extraindo os textos integrais pendentes...'
-  $codigo = Executar @('-SoTextos')
+  $codigo = ExecutarComRepeticao @('-SoTextos')
   if ($codigo -ne 0) { Registrar "A extração de textos terminou com erro (código $codigo)." ; exit $codigo }
   $ok = (Enviar 'Extração de textos') -and $ok
 }
