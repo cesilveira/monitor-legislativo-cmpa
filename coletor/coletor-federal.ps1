@@ -98,7 +98,8 @@ foreach ($r in $Cfg['regras']) {
 $Md5 = [Security.Cryptography.MD5]::Create()
 function ArqTexto($p, $d) {
   $h = -join ($Md5.ComputeHash([Text.Encoding]::UTF8.GetBytes([string]$d['u'])) | ForEach-Object { $_.ToString('x2') })
-  return Join-Path (Join-Path $DirTextos ([string]$p['id'])) "$h.txt"
+  $pasta = if ($p['casa'] -eq 'cn') { "sf-$($p['codigo'])" } else { [string]$p['id'] }   # Congresso: pasta da época em que ficava no Senado
+  return Join-Path (Join-Path $DirTextos $pasta) "$h.txt"
 }
 $LimiarMedia = [int]$Cfg['limiar_media']
 $Acompanhar = @{}
@@ -152,6 +153,7 @@ function Classificar($p) {
     $motivos += @{ motivo = $k; termo = $t.x.termo; nivel = 'direta'; fonte = 'texto'; doc = "$($t.d['tipo']): $($t.d['t'])"; url = $t.d['u']; trecho = $t.x.trecho }
   }
   $chave = "$($p['casa'])|$($p['tipo'])|$($p['numero'])|$($p['ano'])".ToUpper()
+  if ($p['casa'] -eq 'cn' -and -not $Acompanhar.ContainsKey($chave)) { $chave = "SF|$($p['tipo'])|$($p['numero'])|$($p['ano'])".ToUpper() }
   $p['acompanhada'] = $Acompanhar.ContainsKey($chave)
   if ($p['acompanhada']) {
     $nota = $Acompanhar[$chave]['nota']
@@ -269,24 +271,26 @@ function CompletarCD($p) {
 }
 
 # ---------------------------------------------------------------- Senado Federal
-$TiposSF = @{}; foreach ($t in $Cfg['tipos_sf']) { $TiposSF[$t] = 1 }
+$TiposSF = @{}; foreach ($t in @($Cfg['tipos_sf']) + @($Cfg['catalogo_tipos_cn'])) { $TiposSF[$t] = 1 }   # inclui as matérias do Congresso Nacional
 function ListaSF([string]$consulta) {
   $r = ApiGet "$ApiSF/processo?$consulta"
   return @($r | Where-Object { $_ -and $_.id })
 }
 function SiglaDe([string]$identificacao) { if ($identificacao -match '^(\S+)\s+(\d+)(-\S+)?/(\d{4})') { return @($Matches[1], $Matches[2], $Matches[4]) } return @('', '', '') }
+# matérias do Congresso Nacional (casa identificadora CN) vêm do Senado, mas formam a casa 'cn'
+function CasaSF($item) { if ([string]$item.casaIdentificadora -eq 'CN') { return 'cn' } return 'sf' }
 function LerSF($item) {
   $sn = SiglaDe $item.identificacao
   $cod = [string]$item.codigoMateria
   $p = @{
-    id = "sf-$($item.id)"; casa = 'sf'; codigo = [string]$item.id; codigoMateria = $cod
+    id = "$(CasaSF $item)-$($item.id)"; casa = (CasaSF $item); codigo = [string]$item.id; codigoMateria = $cod
     tipo = $sn[0]; numero = $sn[1]; ano = $sn[2]; materia = Txt $item.identificacao; proc = "$($sn[1])/$($sn[2])"
     ementa = Txt $item.ementa; indexacao = ''; natureza = Txt $item.tipoDocumento; autores = Txt $item.autoria
     situacao = Frase $item.situacaoAtual; localizacao = ''; ultTram = Dia $item.dataSituacaoAtual; abertura = Dia $item.dataApresentacao
     url = $(if ($cod) { "https://www25.senado.leg.br/web/atividade/materias/-/materia/$cod" } else { "https://www25.senado.leg.br/web/atividade/materias" })
     urlTexto = [string]$item.urlDocumento; ativo = ([string]$item.tramitando -eq 'Sim'); vot = @(); temas = @(); docs = @(); tram = @()
   }
-  if ($item.casaIdentificadora -and $item.casaIdentificadora -ne 'SF') { $p['natureza'] = "$($p['natureza']) (origem: $($item.casaIdentificadora))" }
+  if ($item.casaIdentificadora -and $item.casaIdentificadora -notin @('SF', 'CN')) { $p['natureza'] = "$($p['natureza']) (origem: $($item.casaIdentificadora))" }
   Classificar $p
   return $p
 }
@@ -420,8 +424,16 @@ $estado = $null
 if (Test-Path $ArqEstado) { $estado = $Json.DeserializeObject([IO.File]::ReadAllText($ArqEstado, $Utf8)) }
 $antigos = @{}
 if ($estado) {
-  foreach ($p in $estado['processos']) { $antigos[$p['id']] = $p }
-  foreach ($e in $estado['eventos']) { [void]$eventos.Add($e) }
+  $migrar = @{}
+  foreach ($p in $estado['processos']) {
+    # matérias do Congresso Nacional que antes ficavam na aba do Senado passam para a casa 'cn'
+    if ($p['casa'] -eq 'sf' -and [string]$p['natureza'] -match '\(origem: CN\)$') {
+      $novoId = "cn-$($p['codigo'])"; $migrar[$p['id']] = $novoId
+      $p['id'] = $novoId; $p['casa'] = 'cn'; $p['natureza'] = ([string]$p['natureza'] -replace '\s*\(origem: CN\)$', '')
+    }
+    $antigos[$p['id']] = $p
+  }
+  foreach ($e in $estado['eventos']) { if ($migrar.ContainsKey($e['id'])) { $e['id'] = $migrar[$e['id']] }; [void]$eventos.Add($e) }
 }
 $procs = @{}
 $falhas = 0
@@ -432,7 +444,7 @@ if ($SoReclassificar) {
 } else {
   Log "=== Coleta federal ($Agora) ==="
   # proposições que o catálogo completo (coletor-catalogo.ps1) identificou como de interesse da PGM
-  $PgmCat = @{ cd = @(); sf = @() }; $arqPgm = Join-Path $DirDados 'catalogo\pgm.json'
+  $PgmCat = @{ cd = @(); sf = @(); cn = @() }; $arqPgm = Join-Path $DirDados 'catalogo\pgm.json'
   if (Test-Path $arqPgm) { $PgmCat = $Json.DeserializeObject([IO.File]::ReadAllText($arqPgm, $Utf8)) }
   # 1) Câmara dos Deputados
   $idsCD = [ordered]@{}
@@ -465,7 +477,7 @@ if ($SoReclassificar) {
   }
   # 2) Senado Federal
   $itensSF = [ordered]@{}
-  foreach ($a in @($Cfg['acompanhar'] | Where-Object { $_['casa'] -eq 'sf' })) {
+  foreach ($a in @($Cfg['acompanhar'] | Where-Object { $_['casa'] -in @('sf', 'cn') })) {
     try { foreach ($it in (ListaSF "sigla=$($a['sigla'])&numero=$($a['numero'])&ano=$($a['ano'])")) { $itensSF[[string]$it.id] = $it } }
     catch { $falhas++; Log "  falha ao localizar $($a['sigla']) $($a['numero'])/$($a['ano']) no Senado: $($_.Exception.Message)" }
   }
@@ -476,18 +488,18 @@ if ($SoReclassificar) {
       Log "  Senado – busca '$k': $($r.Count) proposições"
     } catch { $falhas++; Log "  falha na busca '$k' do Senado: $($_.Exception.Message)" }
   }
-  foreach ($i in @($PgmCat['sf'])) {
-    if (-not $i -or $itensSF.Contains([string]$i) -or $antigos.ContainsKey("sf-$i")) { continue }
+  foreach ($i in @($PgmCat['sf']) + @($PgmCat['cn'])) {
+    if (-not $i -or $itensSF.Contains([string]$i) -or $antigos.ContainsKey("sf-$i") -or $antigos.ContainsKey("cn-$i")) { continue }
     try { foreach ($it in (ListaSF "idProcesso=$i")) { $itensSF[[string]$it.id] = $it } } catch { $falhas++; Log "  falha ao localizar sf-$i : $($_.Exception.Message)" }
   }
   foreach ($p in $antigos.Values) {
-    if ($p['casa'] -eq 'sf' -and $p['ativo'] -and -not $itensSF.Contains($p['codigo'])) {
+    if ($p['casa'] -in @('sf', 'cn') -and $p['ativo'] -and -not $itensSF.Contains($p['codigo'])) {
       try { foreach ($it in (ListaSF "idProcesso=$($p['codigo'])")) { $itensSF[[string]$it.id] = $it } } catch { $falhas++; $procs[$p['id']] = $p }
     }
   }
-  Log "Senado Federal: $($itensSF.Count) proposições a verificar"
+  Log "Senado Federal e Congresso Nacional: $($itensSF.Count) proposições a verificar"
   foreach ($id in @($itensSF.Keys)) {
-    $chave = "sf-$id"
+    $chave = "$(CasaSF $itensSF[$id])-$id"
     try {
       $p = LerSF $itensSF[$id]
       $conhecido = $antigos.ContainsKey($chave)
@@ -496,7 +508,7 @@ if ($SoReclassificar) {
       if (-not $conhecido -and -not $p['acompanhada'] -and -not $p['ativo']) { continue }
       Comparar $p $antigos[$chave]
       $procs[$chave] = $p
-    } catch { $falhas++; Log "  falha em sf-$id : $($_.Exception.Message)"; if ($antigos.ContainsKey($chave)) { $procs[$chave] = $antigos[$chave] } }
+    } catch { $falhas++; Log "  falha em $chave : $($_.Exception.Message)"; if ($antigos.ContainsKey($chave)) { $procs[$chave] = $antigos[$chave] } }
   }
   # proposições já encerradas continuam no histórico
   foreach ($p in $antigos.Values) { if (-not $procs.ContainsKey($p['id']) -and -not $p['ativo']) { $procs[$p['id']] = $p } }
@@ -504,7 +516,8 @@ if ($SoReclassificar) {
     Log "ERRO: foram lidas só $($procs.Count) proposições (antes: $($antigos.Count)). Os dados anteriores foram mantidos."
     exit 2
   }
-  Log ("Coleta federal: {0} proposições ({1} na Câmara, {2} no Senado), {3} falhas" -f $procs.Count, @($procs.Values | Where-Object { $_['casa'] -eq 'cd' }).Count, @($procs.Values | Where-Object { $_['casa'] -eq 'sf' }).Count, $falhas)
+  $porCasa = @{}; foreach ($c in 'cd', 'sf', 'cn') { $porCasa[$c] = @($procs.Values | Where-Object { $_['casa'] -eq $c }).Count }
+  Log ("Coleta federal: {0} proposições ({1} na Câmara, {2} no Senado, {3} no Congresso), {4} falhas" -f $procs.Count, $porCasa.cd, $porCasa.sf, $porCasa.cn, $falhas)
   if (-not $SemTextos) {
     ObterTextos @($procs.Values)
     foreach ($p in $procs.Values) { Classificar $p }   # reaplica as regras com os textos novos

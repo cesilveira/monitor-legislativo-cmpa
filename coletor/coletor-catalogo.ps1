@@ -1,9 +1,11 @@
 ﻿<#
   Monitor Legislativo – catálogo federal completo
-  Guarda TODAS as proposições em tramitação na Câmara dos Deputados e no Senado Federal (espécies definidas em
+  Guarda TODAS as proposições em tramitação na Câmara dos Deputados, no Senado Federal e no Congresso Nacional (espécies em
   config\federal.json) e as encerradas desde 'catalogo_encerradas_desde', detecta alterações e classifica a relevância.
 
   Fontes: arquivos anuais de dados abertos da Câmara (atualizados toda madrugada) e lista de processos do Senado.
+  As matérias do Congresso Nacional (medidas provisórias, PLN, PDN, PRN e vetos) vêm na mesma lista do Senado,
+  marcadas com a casa identificadora CN, e formam a casa 'cn'.
   Não lê os documentos de cada proposição: as que atendem às regras de relevância vão para dados\catalogo\pgm.json
   e são lidas em detalhe (documentos, tramitação e textos) pelo coletor-federal.ps1.
 
@@ -67,15 +69,15 @@ $LimiarMedia = [int]$Cfg['limiar_media']
 $Regras = @(foreach ($r in $Cfg['regras']) { @{ re = [regex]::new($r['padrao'], 'IgnoreCase, Compiled'); nivel = $r['nivel']; peso = [int]$r['peso']; motivo = $r['motivo'] } })
 
 # ---------------------------------------------------------------- dados anteriores
-$casas = @('cd', 'sf')
-$antes = @{ cd = @{}; sf = @{} }
+$casas = @('cd', 'sf', 'cn')
+$antes = @{ cd = @{}; sf = @{}; cn = @{} }
 foreach ($c in $casas) {
   foreach ($f in @(Get-ChildItem $Dir -Filter "$c-*.txt")) { foreach ($l in [Catalogo]::LerLinhas($f.FullName)) { $antes[$c][$l[0]] = $l } }
 }
 $eventos = New-Object 'System.Collections.Generic.List[string[]]'
 foreach ($e in [Catalogo]::LerLinhas($ArqEv)) { if ($e[0] -ge $Corte90) { $eventos.Add($e) } }
 $info = @{}; if (Test-Path $ArqInfo) { $info = $Json.DeserializeObject([IO.File]::ReadAllText($ArqInfo, $Utf8)) }
-$atual = @{ cd = @{}; sf = @{} }
+$atual = @{ cd = @{}; sf = @{}; cn = @{} }
 
 # evento: data | coleta | id | tipo | descrição | inicial | documento
 function Evento([string]$data, [string]$id, [string]$tipo, [string]$desc, [bool]$inicial, [string]$url) {
@@ -175,52 +177,78 @@ $PrefSF = 'https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/'
 function LinhaSF($x) {
   if ([string]$x['identificacao'] -notmatch '^(\S+)\s+(\d+)(-\S+)?/(\d{4})') { return $null }
   $tipo = $Matches[1]; $num = $Matches[2]; $ano = $Matches[4]
-  if (-not $TiposSF.Contains($tipo)) { return $null }
+  $casa = if ([string]$x['casaIdentificadora'] -eq 'CN') { 'cn' } else { 'sf' }
+  if (-not (@{ sf = $TiposSF; cn = $TiposCN }[$casa]).Contains($tipo)) { return $null }
   $sit = Frase $x['situacaoAtual']; $norma = [Catalogo]::Limpo($x['normaGerada'], 0)
   $tram = [string]$x['tramitando'] -eq 'Sim'
   $cat = if ($norma) { 'A' } elseif ((NormalizarMesmoTamanho $sit) -match 'AGUARDANDO (SANCAO|PROMULGACAO)|REMETIDA A SANCAO|ENVIADA A SANCAO') { 'G' } elseif ($tram) { 'T' } else { 'X' }
+  if ($tipo -eq 'VET') {
+    # no veto, a "norma gerada" é a lei vetada: o veto segue em tramitação até ser mantido ou derrubado
+    $cat = if ($tram) { 'T' } else { 'X' }
+    if (-not $sit -or $sit -eq 'Transformada em norma jurídica') { $sit = if ($tram) { 'Em tramitação' } else { 'Veto deliberado' } }
+  }
   if (-not $sit) { $sit = if ($norma) { 'Transformada em norma jurídica' } elseif ($tram) { 'Em tramitação' } else { 'Tramitação encerrada' } }
   $data = Dia $x['dataSituacaoAtual']; if (-not $data) { $data = Dia $x['dataDeliberacao'] }; if (-not $data) { $data = Dia $x['dataApresentacao'] }
   $doc = [string]$x['urlDocumento']; if ($doc.StartsWith($PrefSF)) { $doc = $doc.Substring($PrefSF.Length) }
+  $script:CasaLinha = $casa
   return ,[string[]]@([string]$x['id'], $tipo, $num, $ano, [Catalogo]::Limpo($x['ementa'], 1500), [Catalogo]::Limpo($x['autoria'], 300), $sit, '', $data, $sit,
     (Dia $x['dataApresentacao']), $doc, $cat, $norma, [Catalogo]::Limpo($x['apelido'], 200), [Catalogo]::Limpo($x['tipoConteudo'], 0), '', [string]$x['codigoMateria'], '')
 }
 $TiposSF = Conjunto $Cfg['catalogo_tipos_sf']
+$TiposCN = Conjunto $Cfg['catalogo_tipos_cn']
+# Senado e Congresso Nacional vêm da mesma lista; cada linha vai para a casa indicada em CasaLinha
 function ColetarSF {
-  $primeira = $antes.sf.Count -eq 0
+  $primeira = @{ sf = $antes.sf.Count -eq 0; cn = $antes.cn.Count -eq 0 }
   $consultas = @('tramitando=S') + @(2019..$AgoraDt.Year | ForEach-Object { "tramitando=N&ano=$_" })
   foreach ($q in $consultas) {
     foreach ($x in [Catalogo]::Ler([Catalogo]::Baixar("$ApiSF/processo?$q", 5), '', $null)) {
-      $n = LinhaSF $x; if (-not $n -or $atual.sf.ContainsKey($n[0])) { continue }
+      $n = LinhaSF $x; if (-not $n) { continue }
+      $c = $script:CasaLinha; if ($atual.sf.ContainsKey($n[0]) -or $atual.cn.ContainsKey($n[0])) { continue }
       if ('AX'.Contains($n[12]) -and $n[8] -lt $EncDesde) { continue }
-      $atual.sf[$n[0]] = $n
+      $atual[$c][$n[0]] = $n
     }
   }
   # as que saíram da lista de tramitação e não apareceram entre as encerradas são consultadas uma a uma
-  $sumidas = @($antes.sf.Keys | Where-Object { -not $atual.sf.ContainsKey($_) })
-  if ($sumidas.Count -gt 400) { throw "leitura incompleta do Senado ($($sumidas.Count) proposições desapareceram da lista)" }
-  foreach ($id in $sumidas) {
-    $n = $null
-    if ('TG'.Contains($antes.sf[$id][12])) { try { foreach ($x in [Catalogo]::Ler([Catalogo]::Baixar("$ApiSF/processo?idProcesso=$id", 2), '', $null)) { $n = LinhaSF $x } } catch { } }
-    $atual.sf[$id] = if ($n) { $n } else { $antes.sf[$id] }
+  # matérias do Congresso que antes ficavam no Senado: passam para a casa 'cn' com o histórico (sem gerar "novidade")
+  foreach ($id in @($atual.cn.Keys)) {
+    if (-not $antes.cn.ContainsKey($id) -and $antes.sf.ContainsKey($id)) {
+      $antes.cn[$id] = $antes.sf[$id]; [void]$antes.sf.Remove($id)
+      foreach ($e in $eventos) { if ($e[2] -eq "sf-$id") { $e[2] = "cn-$id" } }
+      $primeira.cn = $false
+    }
+  }
+  foreach ($c in @('sf', 'cn')) {
+    $sumidas = @($antes[$c].Keys | Where-Object { -not $atual.sf.ContainsKey($_) -and -not $atual.cn.ContainsKey($_) })
+    if ($sumidas.Count -gt 400) { throw "leitura incompleta do Senado ($($sumidas.Count) proposições desapareceram da lista)" }
+    foreach ($id in $sumidas) {
+      $n = $null
+      if ('TG'.Contains($antes[$c][$id][12])) { try { foreach ($x in [Catalogo]::Ler([Catalogo]::Baixar("$ApiSF/processo?idProcesso=$id", 2), '', $null)) { $n = LinhaSF $x } } catch { } }
+      $atual[$c][$id] = if ($n) { $n } else { $antes[$c][$id] }
+    }
   }
   if ($atual.sf.Count -eq 0) { throw 'a lista do Senado veio vazia' }
-  foreach ($n in @($atual.sf.Values)) { if ($n[16] -eq '') { Comparar 'sf' $n $primeira } }
-  Log "Senado Federal: $($atual.sf.Count) proposições no catálogo."
+  # espécie ainda não coletada (por exemplo, vetos na primeira coleta do Congresso): entra como linha de base
+  $tiposAntes = @{ sf = (Conjunto @($antes.sf.Values | ForEach-Object { $_[1] })); cn = (Conjunto @($antes.cn.Values | ForEach-Object { $_[1] })) }
+  foreach ($c in @('sf', 'cn')) { foreach ($n in @($atual[$c].Values)) { if ($n[16] -eq '') { Comparar $c $n ($primeira[$c] -or -not $tiposAntes[$c].Contains($n[1])) } } }
+  Log "Senado Federal: $($atual.sf.Count) proposições no catálogo. Congresso Nacional: $($atual.cn.Count)."
 }
 
 # ---------------------------------------------------------------- execução
 $erro = 0
 if ($SoReclassificar) {
-  if ($antes.cd.Count + $antes.sf.Count -eq 0) { Log 'Catálogo federal ainda não coletado.'; exit 0 }
+  if ($antes.cd.Count + $antes.sf.Count + $antes.cn.Count -eq 0) { Log 'Catálogo federal ainda não coletado.'; exit 0 }
   $atual = $antes
 } else {
   Log "=== Catálogo federal ($($AgoraDt.ToString('yyyy-MM-dd HH:mm'))) ==="
+  $falhouSF = $false
   foreach ($c in $casas) {
     $marca = $eventos.Count
     try {
-      if ($c -eq 'cd') { ColetarCD } else { ColetarSF }
-      foreach ($g in @($atual[$c].Values | Group-Object { $_[3] })) {
+      if ($c -eq 'cd') { ColetarCD } elseif ($c -eq 'sf') { ColetarSF } elseif ($falhouSF) { throw 'a lista do Senado não pôde ser lida' }
+      $grupos = @($atual[$c].Values | Group-Object { $_[3] })
+      # arquivos de anos que ficaram sem proposições desta casa (por exemplo, matérias que passaram para o Congresso)
+      foreach ($f in @(Get-ChildItem $Dir -Filter "$c-*.txt")) { if (-not ($grupos | Where-Object { "$c-$($_.Name).txt" -eq $f.Name })) { Remove-Item $f.FullName } }
+      foreach ($g in $grupos) {
         $ord = [string[][]]@($g.Group | Sort-Object { [long]$_[0] })
         [Catalogo]::GravarLinhas((Join-Path $Dir "$c-$($g.Name).txt"), $ord)
       }
@@ -228,6 +256,7 @@ if ($SoReclassificar) {
     } catch {
       $erro = 2; Log "ERRO no catálogo ($c): $($_.Exception.GetBaseException().Message). Os dados anteriores foram mantidos."
       $eventos.RemoveRange($marca, $eventos.Count - $marca); $atual[$c] = $antes[$c]
+      if ($c -eq 'sf') { $falhouSF = $true }
     }
   }
   [Catalogo]::GravarLinhas($ArqEv, $eventos)
@@ -236,7 +265,7 @@ if ($SoReclassificar) {
 }
 
 # ---------------------------------------------------------------- classificação e arquivos do painel
-$pgm = @{ cd = @(); sf = @() }; $resumo = @()
+$pgm = @{ cd = @(); sf = @(); cn = @() }; $resumo = @()
 foreach ($c in $casas) {
   $sb = New-Object Text.StringBuilder; $kw = New-Object Text.StringBuilder; $rl = New-Object Text.StringBuilder
   $nTram = 0; $n1 = $true; $k1 = $true; $r1 = $true
@@ -270,6 +299,7 @@ foreach ($c in $casas) {
 }
 [IO.File]::WriteAllText((Join-Path $Raiz 'painel\catalogo-resumo.js'), "window.CATALOGO_RESUMO = { $($resumo -join ', ') };", $Utf8)
 if (-not $SoReclassificar) {
-  [IO.File]::WriteAllText((Join-Path $Dir 'pgm.json'), "{`"cd`":[$((@($pgm.cd) | Sort-Object { [long]$_ }) -join ',')],`"sf`":[$((@($pgm.sf) | Sort-Object { [long]$_ }) -join ',')]}", $Utf8)
+  $lista = foreach ($c in $casas) { "`"$c`":[$((@($pgm[$c]) | Sort-Object { [long]$_ }) -join ',')]" }
+  [IO.File]::WriteAllText((Join-Path $Dir 'pgm.json'), "{$($lista -join ',')}", $Utf8)
 }
 exit $erro

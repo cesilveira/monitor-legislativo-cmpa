@@ -16,6 +16,9 @@
     sf: { nome: 'Senado Federal', arq: 'Senado', site: 'no site do Senado Federal',
       sub: 'Todas as proposições em tramitação, alterações recentes e matérias de interesse da Procuradoria-Geral do Município de Porto Alegre',
       fonte: 'Dados obtidos do serviço de <a href="https://legis.senado.leg.br/dadosabertos" target="_blank" rel="noopener">Dados Abertos do Senado Federal</a>.' },
+    cn: { nome: 'Congresso Nacional', arq: 'Congresso-Nacional', site: 'no site do Congresso Nacional',
+      sub: 'Medidas provisórias, projetos e vetos em tramitação no Congresso Nacional (sessões conjuntas), alterações recentes e matérias de interesse da Procuradoria-Geral do Município de Porto Alegre',
+      fonte: 'Dados obtidos do serviço de <a href="https://legis.senado.leg.br/dadosabertos" target="_blank" rel="noopener">Dados Abertos do Senado Federal</a>, que também publica as matérias do Congresso Nacional.' },
   };
   const qsCasa = new URLSearchParams(location.search).get('casa');
   let CASA = qsCasa || (function () { try { return localStorage.getItem('monitorLegCasa'); } catch (e) { return null; } })() || 'cmpa';
@@ -30,7 +33,7 @@
   const CAT = FED && window.CATALOGO && window.CATALOGO.casa === CASA ? window.CATALOGO : null;
   function doCatalogo(l) {
     const [cod, tipo, numero, ano, ementa, autores, situacao, orgao, ultTram, andamento, abertura, teor, cat, lei, temas, codMateria, docUlt] = l;
-    const sf = CASA === 'sf';
+    const sf = CASA === 'sf' || CASA === 'cn';   // o Congresso Nacional usa as páginas e documentos do Senado
     const url = sf ? `https://www25.senado.leg.br/web/atividade/materias${codMateria ? '/-/materia/' + codMateria : ''}`
       : `https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=${cod}`;
     const urlDoc = (x) => (!x || /^http/.test(x) ? x : (sf ? 'https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/' : 'https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=') + x);
@@ -65,7 +68,7 @@
     const emTr = (p) => p.ativo && (!p.cat || p.cat === 'tramitacao' || p.aguardando);
     const n = { cmpa: window.DADOS ? arr(window.DADOS.processos).filter(emTr).length : 0 };
     const R = window.CATALOGO_RESUMO || {};
-    ['cd', 'sf'].forEach((k) => { n[k] = R[k] || (DF ? arr(DF.processos).filter((p) => p.casa === k && emTr(p)).length : 0); });
+    ['cd', 'sf', 'cn'].forEach((k) => { n[k] = R[k] || (DF ? arr(DF.processos).filter((p) => p.casa === k && emTr(p)).length : 0); });
     Object.keys(n).forEach((k) => { const el = document.getElementById('nCasa-' + k); if (el) el.textContent = n[k] ? `(${n[k].toLocaleString('pt-BR')})` : ''; });
   })();
   document.title = `Monitor Legislativo – ${C.nome}`;
@@ -155,7 +158,7 @@
   // opções dinâmicas
   const tipos = [...new Set(procs.map((p) => p.tipo).filter(Boolean))].sort();
   const NOMES_TIPO = FED
-    ? { PEC: 'PEC – Proposta de Emenda à Constituição', PL: 'PL – Projeto de Lei', PLP: 'PLP – Projeto de Lei Complementar', PLS: 'PLS – Projeto de Lei do Senado', PDL: 'PDL – Projeto de Decreto Legislativo', MPV: 'MPV – Medida Provisória', PLV: 'PLV – Projeto de Lei de Conversão', PLN: 'PLN – Projeto de Lei do Congresso Nacional', PLC: 'PLC – Projeto de Lei da Câmara', PDC: 'PDC – Projeto de Decreto Legislativo (até 2019)', PDS: 'PDS – Projeto de Decreto Legislativo (Senado)', PRC: 'PRC – Projeto de Resolução da Câmara', PRS: 'PRS – Projeto de Resolução do Senado', PDN: 'PDN – Projeto de Decreto Legislativo (Congresso)', PRN: 'PRN – Projeto de Resolução do Congresso', SUG: 'SUG – Sugestão Legislativa' }
+    ? { PEC: 'PEC – Proposta de Emenda à Constituição', PL: 'PL – Projeto de Lei', PLP: 'PLP – Projeto de Lei Complementar', PLS: 'PLS – Projeto de Lei do Senado', PDL: 'PDL – Projeto de Decreto Legislativo', MPV: 'MPV – Medida Provisória', PLV: 'PLV – Projeto de Lei de Conversão', PLN: 'PLN – Projeto de Lei do Congresso Nacional', PLC: 'PLC – Projeto de Lei da Câmara', PDC: 'PDC – Projeto de Decreto Legislativo (até 2019)', PDS: 'PDS – Projeto de Decreto Legislativo (Senado)', PRC: 'PRC – Projeto de Resolução da Câmara', PRS: 'PRS – Projeto de Resolução do Senado', PDN: 'PDN – Projeto de Decreto Legislativo (Congresso)', PRN: 'PRN – Projeto de Resolução do Congresso', VET: 'VET – Veto', SUG: 'SUG – Sugestão Legislativa' }
     : { PLL: 'PLL – Projeto de Lei do Legislativo', PLCL: 'PLCL – Lei Complementar do Legislativo', PLE: 'PLE – Projeto de Lei do Executivo', PLCE: 'PLCE – Lei Complementar do Executivo', PR: 'PR – Projeto de Resolução', PELO: 'PELO – Emenda à Lei Orgânica', PDL: 'PDL – Decreto Legislativo' };
   tipos.forEach((t) => F.tipo.insertAdjacentHTML('beforeend', `<option value="${esc(t)}">${esc(NOMES_TIPO[t] || t)}</option>`));
   const temas = [...new Set(procs.flatMap((p) => p.temas))].sort();

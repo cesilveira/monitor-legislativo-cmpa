@@ -14,6 +14,8 @@
   "_catalogo": "Catálogo completo: TODAS as proposições destas espécies em tramitação, mais as encerradas a partir de 'catalogo_encerradas_desde'. As que atendem às 'regras' passam também pela leitura detalhada (documentos, tramitação e textos).",
   "catalogo_tipos_cd": ["PEC", "PLP", "PL", "PDL", "PDC", "PRC", "MPV", "PLV"],
   "catalogo_tipos_sf": ["PEC", "PLP", "PL", "PLS", "PLC", "PDL", "PDS", "PRS", "PLN", "PDN", "PRN", "MPV", "PLV", "SUG"],
+  "catalogo_tipos_cn": ["MPV", "PLN", "PDN", "PRN", "VET"],
+  "_catalogo_cn": "Congresso Nacional: matérias da lista do Senado com casa identificadora CN (medidas provisórias, projetos de lei, decreto legislativo e resolução do Congresso, vetos).",
   "catalogo_encerradas_desde": "2024-01-01",
   "buscas_cd": ["procurador", "procuradores", "procuradoria", "advocacia publica", "advogado publico", "honorarios", "sucumbencia", "teto remuneratorio", "verbas indenizatorias"],
   "buscas_sf": ["procurador", "advocacia pública", "honorários", "sucumbência", "teto remuneratório", "verba indenizatória"],

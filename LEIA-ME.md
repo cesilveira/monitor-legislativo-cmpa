@@ -128,3 +128,7 @@ dados\logs\                registro de cada coleta
 ## Registro de acessos (estatística, só para o responsável)
 
 O painel pode registrar cada acesso de forma anônima (código aleatório do navegador, sistema, navegador, aba aberta; sem nome, e-mail ou IP) em uma planilha do Google. O script da planilha está em `apps-script\registro-acessos.gs`. Depois de publicá-lo como App da Web, o endereço `.../exec` vai em `window.REGISTRO_ACESSOS`, no início de `painel\index.html`. Com o campo vazio, nada é enviado. A planilha mostra acessos e computadores distintos por dia, por mês, por aba e por computador. O código do navegador aparece em "Como funciona", para identificar o próprio computador.
+
+## Congresso Nacional
+
+A aba "Congresso Nacional" (`?casa=cn`) reúne as matérias das sessões conjuntas: medidas provisórias (MPV), projetos de lei, de decreto legislativo e de resolução do Congresso (PLN, PDN, PRN) e vetos (VET). Elas vêm da mesma lista de dados abertos do Senado, marcadas com a casa identificadora CN. As espécies ficam em `catalogo_tipos_cn`, em `config\federal.json`. Até 11/12/2026 essas matérias apareciam na aba do Senado. As medidas provisórias também aparecem na aba da Câmara dos Deputados, onde tramitam depois da comissão mista.
