@@ -61,6 +61,9 @@ function prepararPlanilha() {
 
 // (Re)monta as abas "Resumo" e "Por computador" e apaga as linhas de teste da instalação.
 // Executar à mão pelo editor depois de atualizar o script; os registros de acesso são preservados.
+// registros da instalação (linha vazia, teste manual e navegador usado no teste da página online)
+const TESTES = ['', 'TESTE000', '731W2T03'];
+
 function montarResumo() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   const sh = ss.getSheetByName('Acessos');
@@ -70,7 +73,7 @@ function montarResumo() {
       const cod = sh.getRange(2, 2, n, 1).getValues();
       for (let i = n - 1; i >= 0; i--) {
         const c = String(cod[i][0]);
-        if (c === '' || c === 'TESTE000') sh.deleteRow(i + 2);
+        if (TESTES.indexOf(c) >= 0) sh.deleteRow(i + 2);
       }
     }
   }
