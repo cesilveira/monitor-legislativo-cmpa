@@ -8,6 +8,8 @@
 <script>
 // número da publicação (preenchido pelo GitHub Actions); vazio quando o painel é aberto direto da pasta
 window.VERSAO = '';
+// endereço do registro anônimo de acessos (planilha do Google, ver apps-script\registro-acessos.gs); vazio = desligado
+window.REGISTRO_ACESSOS = '';
 // se o navegador ou a rede entregou uma cópia antiga da página, abre a publicação atual
 (function () {
   if (!window.VERSAO || !window.fetch) return;
@@ -182,6 +184,7 @@ window.VERSAO = '';
       <li><b>Links.</b> Clique no número do projeto para abrir a página do processo na Câmara, ou no nome do documento para abrir o PDF.</li>
       <li><b>Atualização.</b> A coleta roda automaticamente de segunda a sexta, às 09:00 (horário de Brasília), no computador onde o sistema está instalado, e o painel online é republicado em seguida. Para forçar uma atualização, use <code>Atualizar-agora.bat</code> nesse computador. O indicador colorido no alto da página mostra a situação: <b>verde</b> = atualizado; <b>amarelo</b> = coleta do dia ainda não publicada; <b>vermelho</b> = dias úteis sem coleta. Clique nele para ver detalhes, os textos integrais pendentes e as últimas execuções.</li>
     </ol>
+    <p class="obs">Para estatística de uso, cada acesso é registrado de forma anônima: um código aleatório deste navegador, o sistema, o navegador e a aba aberta, sem nome, e-mail ou endereço IP.<span id="codigoNavegador"></span></p>
     <p class="obs">Na primeira coleta (linha de base) não há histórico anterior; por isso, as "alterações" exibidas nesse dia são as tramitações dos últimos 30 dias registradas no próprio site. A partir da segunda coleta, novos documentos passam a ser detectados individualmente.</p>
     <div class="dlg-acoes"><button class="btn">Fechar</button></div>
   </form>

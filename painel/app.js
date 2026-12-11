@@ -704,6 +704,37 @@
     setInterval(conferir, 600000);
   }
 
+  // registro anônimo de acessos (planilha do Google do responsável); uma vez por aba do navegador e casa
+  (function registrarAcesso() {
+    const url = window.REGISTRO_ACESSOS;
+    let id = '';
+    try {
+      id = localStorage.getItem('monitorLegNavegador') || '';
+      if (!/^[A-Z0-9]{8}$/.test(id)) {
+        const b = new Uint8Array(5); (window.crypto || window.msCrypto).getRandomValues(b);
+        id = Array.from(b, (x) => x.toString(36).toUpperCase().padStart(2, '0')).join('').slice(0, 8).padEnd(8, '0');
+        localStorage.setItem('monitorLegNavegador', id);
+      }
+    } catch (e) { id = 'SEMMEMOR'; }
+    const el = document.getElementById('codigoNavegador');
+    if (el && url) el.textContent = ` Código deste navegador: ${id}.`;
+    if (!url || !window.fetch) return;
+    try { if (sessionStorage.getItem('monitorLegRegistrado-' + CASA)) return; sessionStorage.setItem('monitorLegRegistrado-' + CASA, '1'); } catch (e) { /* ignorado */ }
+    const ua = navigator.userAgent || '';
+    const sistema = /Windows/.test(ua) ? 'Windows' : /Android/.test(ua) ? 'Android' : /iPhone|iPad|iPod/.test(ua) ? 'iOS/iPadOS'
+      : /Mac OS X/.test(ua) ? 'macOS' : /CrOS/.test(ua) ? 'ChromeOS' : /Linux/.test(ua) ? 'Linux' : 'outro';
+    const navegador = /Edg\//.test(ua) ? 'Edge' : /OPR\/|Opera/.test(ua) ? 'Opera' : /Firefox\//.test(ua) ? 'Firefox'
+      : /SamsungBrowser/.test(ua) ? 'Samsung Internet' : /Chrome\//.test(ua) ? 'Chrome' : /Safari\//.test(ua) ? 'Safari' : 'outro';
+    const tipo = /iPad|Tablet/.test(ua) ? 'tablet' : /Mobi|iPhone|Android/.test(ua) ? 'celular' : 'computador';
+    const dados = {
+      dispositivo: id, casa: C.nome, sistema, navegador, tipo,
+      tela: `${screen.width}x${screen.height}`, versao: window.VERSAO || '',
+      origem: location.protocol === 'file:' ? 'cópia local' : 'online', idioma: navigator.language || ''
+    };
+    // text/plain e no-cors: o Google aceita sem consulta prévia; a resposta não é lida
+    fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(dados) }).catch(() => {});
+  })();
+
   // palavras-chave oficiais (indexação) do catálogo: arquivo à parte, para a página abrir mais rápido
   if (CAT) setTimeout(() => {
     const s = document.createElement('script'); s.src = `catalogo-${CASA}-indexacao.js${SUFIXO}`;

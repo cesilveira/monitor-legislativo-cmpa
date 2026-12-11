@@ -124,3 +124,7 @@ dados\estado.json          base completa (processos + histórico de alterações
 dados\historico\           alterações detectadas em cada dia (JSON)
 dados\logs\                registro de cada coleta
 ```
+
+## Registro de acessos (estatística, só para o responsável)
+
+O painel pode registrar cada acesso de forma anônima (código aleatório do navegador, sistema, navegador, aba aberta; sem nome, e-mail ou IP) em uma planilha do Google. O script da planilha está em `apps-script\registro-acessos.gs`. Depois de publicá-lo como App da Web, o endereço `.../exec` vai em `window.REGISTRO_ACESSOS`, no início de `painel\index.html`. Com o campo vazio, nada é enviado. A planilha mostra acessos e computadores distintos por dia, por mês, por aba e por computador. O código do navegador aparece em "Como funciona", para identificar o próprio computador.
