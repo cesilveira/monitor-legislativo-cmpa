@@ -192,14 +192,46 @@
     let perdidos = 0; if (ult) { let d = ult; while (d < esperada) { d = somaDias(d, 1); if (diaUtil(d)) perdidos++; } } else perdidos = 99;
     const minutos = (h) => +h.slice(0, 2) * 60 + +h.slice(3, 5);
     if (perdidos === 1 && esperada === a.data && minutos(a.hm) - minutos(HORA_COLETA) < 120) {
-      return { nivel: 'aguard', rotulo: 'Coleta de hoje pendente', texto: `A coleta de hoje (${HORA_COLETA}) ainda não foi publicada. Ela leva cerca de 20 a 40 minutos; se o computador estava desligado no horário, começa alguns minutos depois de ligado.`, proximaTxt };
+      return { nivel: 'aguard', rotulo: 'Coleta de hoje pendente', texto: `A coleta de hoje (${HORA_COLETA}) ainda não foi publicada. Ela leva de 40 minutos a 1 hora; se o computador estava desligado ou em repouso no horário, começa em até 30 minutos depois de ligado.`, proximaTxt };
     }
     return { nivel: 'atraso', rotulo: perdidos >= 99 ? 'Sem coleta' : `Atrasado · ${perdidos} dia${perdidos > 1 ? 's' : ''} út${perdidos > 1 ? 'eis' : 'il'}`,
       texto: `${perdidos >= 99 ? 'Nenhuma coleta registrada.' : `Faltam ${perdidos} coleta${perdidos > 1 ? 's' : ''} de dia útil desde ${fmtData(ult)}.`} Verifique se o computador onde o sistema está instalado está ligado e com internet, ou execute <code>Atualizar-agora.bat</code> nele.`, proximaTxt };
   }
 
+  // Andamento informado pelo computador da coleta (estado/atualizacao.json no GitHub), consultado a cada 2 minutos.
+  const URL_ANDAMENTO = 'https://raw.githubusercontent.com/cesilveira/monitor-legislativo-cmpa/main/estado/atualizacao.json';
+  let ANDAMENTO = null;
+  const horaBrasilia = (iso) => new Date(iso).toLocaleTimeString('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit' });
+  function andamento() {
+    const a = ANDAMENTO; if (!a || !a.inicio) return null;
+    const desde = (Date.now() - new Date(a.registrado || a.inicio).getTime()) / 60000;
+    const hoje = agoraBrasilia().data;
+    const diaInicio = new Date(a.inicio).toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
+    if (a.situacao === 'em andamento' && desde < 240) return { tipo: 'andamento', hora: horaBrasilia(a.inicio), etapa: a.etapa || '' };
+    if (a.situacao === 'falhou' && diaInicio === hoje) return { tipo: 'falhou', hora: horaBrasilia(a.inicio), etapa: a.etapa || '' };
+    return null;
+  }
+  function situacaoComAndamento() {
+    const s = situacaoAtualizacao(); const an = andamento();
+    if (an && an.tipo === 'andamento') return Object.assign({}, s, { nivel: 'andam', rotulo: `Atualizando agora · desde ${an.hora}`,
+      texto: `A atualização de hoje começou às ${an.hora} e está em andamento (etapa: ${esc(an.etapa)}). Ela costuma levar de 40 minutos a 1 hora. Quando os dados novos forem publicados, aparecerá aqui o aviso <b>Há dados novos</b>.` });
+    if (an && an.tipo === 'falhou' && s.nivel !== 'ok') return Object.assign({}, s, { texto: `${s.texto}<br>A tentativa de hoje, iniciada às ${an.hora}, não terminou (${esc(an.etapa)}). O computador da coleta tenta de novo automaticamente a cada 30 minutos.` });
+    return s;
+  }
+  function desenharPill() {
+    const s = situacaoComAndamento(); const b = $('#btnStatus');
+    const pend = (D.status && D.status.textosPendentes) || 0;
+    b.className = `pill-status st-${s.nivel}`;
+    b.innerHTML = `<span class="st-bola"></span>${esc(s.rotulo)}${pend && s.nivel !== 'andam' ? ` · ${pend.toLocaleString('pt-BR')} textos pendentes` : ''}`;
+    const dlg = $('#dlgStatus'); if (dlg && dlg.open) $('#statusCorpo').innerHTML = htmlStatus();
+  }
+  function consultarAndamento() {
+    fetch(`${URL_ANDAMENTO}?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null))
+      .then((j) => { ANDAMENTO = j; desenharPill(); }).catch(() => {});
+  }
+
   function htmlStatus() {
-    const s = situacaoAtualizacao(); const st0 = D.status || {};
+    const s = situacaoComAndamento(); const st0 = D.status || {};
     const uc = D.ultimaColeta || '';
     const tot = (st0.textosOk || 0) + (st0.textosVazios || 0) + (st0.textosPendentes || 0);
     const pct = tot ? Math.round(100 * ((st0.textosOk || 0) + (st0.textosVazios || 0)) / tot) : 100;
@@ -230,11 +262,9 @@
     let h = `Última coleta: <b>${fmtData(uc)} ${esc(uc.slice(11, 16))}</b>`;
     if (D.inicioMonitoramento) h += `<br>Monitorando desde ${fmtData(D.inicioMonitoramento)}`;
     $('#infoColeta').innerHTML = h;
-    const s = situacaoAtualizacao(); const b = $('#btnStatus');
-    const pend = (D.status && D.status.textosPendentes) || 0;
-    b.className = `pill-status st-${s.nivel}`;
-    b.innerHTML = `<span class="st-bola"></span>${esc(s.rotulo)}${pend ? ` · ${pend.toLocaleString('pt-BR')} textos pendentes` : ''}`;
-    b.addEventListener('click', () => { $('#statusCorpo').innerHTML = htmlStatus(); $('#dlgStatus').showModal(); });
+    desenharPill();
+    $('#btnStatus').addEventListener('click', () => { $('#statusCorpo').innerHTML = htmlStatus(); $('#dlgStatus').showModal(); });
+    consultarAndamento(); setInterval(consultarAndamento, 120000);
   })();
 
   // ------------------------------------------------------------------ filtros
