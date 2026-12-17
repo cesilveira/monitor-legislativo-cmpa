@@ -1,0 +1,142 @@
+PROJETO DE LEI Nº , DE 2026
+(Do Sr. JULIO LOPES e outros)
+Altera a Lei nº 6.830, de 22 de
+setembro de 1980, para dispor sobre o
+alcance da indisponibilidade de ativos na
+execução fiscal, o dever de resposta
+discriminada das instituições destinatárias
+das ordens e a responsabilidade pelo valor
+não tornado indisponível, e dispõe sobre a
+identificação do beneficiário final das
+pessoas jurídicas e das entidades sem
+personalidade jurídica.
+O Congresso Nacional decreta:
+Art. 1º Esta Lei dispõe sobre o alcance das ordens de
+indisponibilidade de ativos expedidas na execução fiscal, inclusive sobre ativos
+virtuais, sobre o dever de resposta discriminada das instituições destinatárias
+dessas ordens, sobre a responsabilidade pelo valor não tornado indisponível e
+sobre o dever de identificação do beneficiário final das pessoas jurídicas e das
+entidades sem personalidade jurídica.
+Art. 2º A Lei nº 6.830, de 22 de setembro de 1980, passa a
+vigorar acrescida do seguinte art. 7º-A:
+"Art. 7º-A. A ordem de indisponibilidade de ativos expedida na
+execução fiscal por meio do sistema eletrônico de que trata o
+art. 854 da Lei nº 13.105, de 16 de março de 2015 (Código de
+Processo Civil), alcançará os ativos virtuais custodiados por
+prestadoras de serviços de ativos virtuais autorizadas a
+funcionar nos termos da Lei nº 14.478, de 21 de dezembro de
+2022, as quais integrarão ao sistema os dados de saldo e de
+movimentação necessários ao cumprimento das ordens
+judiciais, observado o sigilo aplicável.
+§ 1º Sujeitam-se às ordens de indisponibilidade de que trata o
+caput deste artigo as instituições financeiras, as instituições de
+pagamento, os custodiantes, os administradores de fundos de
+investimento e as prestadoras de serviços de ativos virtuais.
+*CD262016389600*
+PL AP PP M
+A D J L 
+P PCD
+2
+§ 2º As instituições e as entidades referidas no § 1º deste artigo
+responderão às ordens de indisponibilidade de forma
+discriminada, com a informação dos saldos, das contas e dos
+ativos identificados, inclusive dos valores pertencentes ao
+executado mantidos em conta de titularidade da própria
+instituição ou em conta de custódia.
+§ 3º A instituição ou a entidade que descumprir o disposto
+neste artigo responderá pelo valor que, em razão do
+descumprimento, deixar de ser tornado indisponível, até o
+limite da ordem judicial, mediante decisão do juízo da execução
+fiscal proferida nos próprios autos, após a intimação da
+instituição ou entidade."
+Art. 3º As pessoas jurídicas e as entidades sem personalidade
+jurídica inscritas nos cadastros administrados pela Secretaria Especial da
+Receita Federal do Brasil identificarão e manterão atualizada a informação
+relativa a seus beneficiários finais, na forma do regulamento.
+Parágrafo único. Considera-se beneficiário final a pessoa
+natural que, em última instância, direta ou indiretamente, possui, controla ou
+influencia significativamente a entidade, ou em nome da qual são realizadas
+suas operações.
+Art. 4º Esta Lei entra em vigor na data de sua publicação.
+JUSTIFICAÇÃO
+No presente Projeto de Lei, fruto dos trabalhos da Comissão
+Externa sobre os atos de pirataria e a agenda do “Brasil Legal”, propomos, com
+este projeto de lei, o aperfeiçoamento da execução fiscal e do cadastro das
+pessoas jurídicas. O texto acrescenta o art. 7º-A à Lei nº 6.830, de 22 de
+setembro de 1980 (Lei de Execução Fiscal), para estender as ordens
+eletrônicas de indisponibilidade aos ativos virtuais, exigir resposta discriminada
+das instituições destinatárias e responsabilizar a instituição que descumprir a
+ordem. Além disso, institui o dever de identificação do beneficiário final das
+pessoas jurídicas e das entidades sem personalidade jurídica.
+A cobrança judicial do crédito tributário depende da capacidade
+de localizar e bloquear o patrimônio do devedor. O sistema eletrônico previsto
+PL AP PP M
+A D J L 
+P PCD
+3
+no art. 854 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo
+Civil), foi concebido para depósitos bancários, enquanto parte crescente dos
+recursos migrou para ativos virtuais, contas de pagamento e estruturas de
+custódia. Nesse cenário, a ordem judicial tende a alcançar contas vazias, e os
+valores permanecem em ativos que o sistema não consulta ou em contas
+mantidas em nome da própria instituição.
+Para enfrentar esse quadro, o caput do novo art. 7º-A estende
+a ordem de indisponibilidade aos ativos virtuais custodiados por prestadoras
+autorizadas a funcionar nos termos da Lei nº 14.478, de 21 de dezembro de
+2022. Essas prestadoras passam a integrar ao sistema os dados de saldo e de
+movimentação necessários ao cumprimento das ordens, observado o sigilo
+aplicável. O § 1º, por sua vez, explicita que se sujeitam às ordens as
+instituições financeiras, as instituições de pagamento, os custodiantes, os
+administradores de fundos de investimento e as prestadoras de serviços de
+ativos virtuais.
+Além disso, o § 2º exige que essas instituições respondam às
+ordens de forma discriminada, com a indicação dos saldos, das contas e dos
+ativos identificados. A exigência alcança os valores do executado mantidos em
+conta de titularidade da própria instituição ou em conta de custódia, situação
+que pode ocorrer nas instituições de pagamento e nas prestadoras de serviços
+de ativos virtuais, que reúnem recursos de clientes em contas agregadas.
+No que se refere ao descumprimento, o § 3º estabelece que a
+instituição que não cumprir a ordem responderá pelo valor que, em razão da
+omissão, deixar de ser tornado indisponível, até o limite da ordem judicial. A
+responsabilidade decorre do descumprimento de ordem judicial e tem natureza
+processual, razão pela qual a matéria cabe em lei ordinária, nos termos do art.
+22, I, da Constituição Federal. A decisão será proferida pelo juízo da execução
+nos próprios autos, após a intimação da instituição, o que assegura o
+contraditório sem retardar a cobrança.
+Por sua vez, o art. 3º obriga as pessoas jurídicas e as
+entidades sem personalidade jurídica inscritas nos cadastros administrados
+pela Secretaria Especial da Receita Federal do Brasil a identificar e manter
+PL AP PP 
+A D J L 
+P PCD
+4
+atualizada a informação sobre seus beneficiários finais. O conceito adotado
+segue o padrão internacional de prevenção à lavagem de dinheiro e alcança a
+pessoa natural que, em última instância, possui, controla ou influencia
+significativamente a entidade, ou em nome da qual são realizadas suas
+operações.
+A medida eleva ao nível legal uma exigência hoje disciplinada
+apenas em ato infralegal e, dessa forma, a administração tributária passa a
+dispor de base legal para identificar as pessoas que se ocultam atrás de
+sociedades interpostas, prática associada às estruturas que exploram o
+contrabando e a falsificação.
+Em razão da relevância da matéria para a defesa da
+concorrência leal, da arrecadação pública e da segurança dos consumidores,
+solicitamos o apoio das Senhoras e dos Senhores Parlamentares para a
+aprovação desta proposição.
+Sala das Sessões, em de de 2026.
+Deputado JULIO LOPES
+DCCC
+PL AP PP M
+A D J L 
+P PCD
+Projeto de Lei 
+Deputado(s) 
+2 
+2g22âepí2Julio2Lopes2xPPjRJç 
+2N22âepí2Vitor2Lippi2xPSâjSPç 
+CÂMARA DOS DEPUTADOS
+Infoleg - Autenticador
+PL AP PP 
+A D J L 
+P PCD
