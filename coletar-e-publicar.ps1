@@ -34,7 +34,9 @@ Registrar ('=== Início da atualização' + $(if ($Agendada) { ' (agendada)' } e
 # impede o Windows de entrar em repouso enquanto a atualização roda (vale só para este processo)
 try {
   Add-Type -Namespace Win32 -Name Energia -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);' -ErrorAction Stop
-  [void][Win32.Energia]::SetThreadExecutionState([uint32]'0x80000001')   # ES_CONTINUOUS | ES_SYSTEM_REQUIRED
+  # ES_CONTINUOUS | ES_SYSTEM_REQUIRED | ES_DISPLAY_REQUIRED: mantém também a tela acesa, porque neste notebook
+  # (repouso moderno) a tela apagar por inatividade já põe o computador em repouso e corta a internet.
+  [void][Win32.Energia]::SetThreadExecutionState([uint32]'0x80000003')
 } catch { }
 
 $git = Get-Command git -ErrorAction SilentlyContinue
@@ -84,8 +86,13 @@ function Sair([int]$codigo, [string]$motivo) {
 
 function Executar([string[]]$opcoes, [string]$script = 'coletor.ps1') {
   # a saída do coletor vai para a tela/registro (Out-Host), para não se misturar ao código de retorno
-  & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot "coletor\$script") @opcoes | Out-Host
-  return [int]$LASTEXITCODE
+  $ultimas = New-Object System.Collections.Generic.Queue[string]
+  & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot "coletor\$script") @opcoes 2>&1 | ForEach-Object {
+    $l = [string]$_; Write-Host $l; $ultimas.Enqueue($l); if ($ultimas.Count -gt 12) { [void]$ultimas.Dequeue() } }
+  $codigo = [int]$LASTEXITCODE
+  # registra o motivo da falha (últimas linhas exibidas pelo coletor)
+  if ($codigo -ne 0) { @($ultimas | Where-Object { $_.Trim() -and $_ -notmatch '^\s*(\+|~|No linha|At line)' } | Select-Object -Last 3) | ForEach-Object { Registrar "   ${script}: $($_.Trim())" } }
+  return $codigo
 }
 
 # O notebook pode ter acabado de sair do repouso, sem internet ainda: espera a conexão voltar.
