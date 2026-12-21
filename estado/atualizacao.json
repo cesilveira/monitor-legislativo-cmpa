@@ -1,6 +1,6 @@
 {
-    "situacao":  "em andamento",
-    "etapa":  "Câmara Municipal de Porto Alegre",
+    "situacao":  "falhou",
+    "etapa":  "Falha na leitura dos processos da Câmara Municipal",
     "inicio":  "2026-12-21T09:30:03-03:00",
-    "registrado":  "2026-12-21T09:30:05-03:00"
+    "registrado":  "2026-12-21T10:57:40-03:00"
 }
